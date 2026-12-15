@@ -79,8 +79,8 @@ Der Held verdreifacht den Schaden einer angesagten Nahkampfattacke.
 
 **Wirkung.** Die Schadenspunkte der Attacke werden mit 3 malgenommen. Sie werden multiplikativ mit den Faktoren aus der Bonusauswahl verrechnet ([[Wuerfeln-und-Proben]]).
 
-**Variante Stehen.**
-- In der Kampfrunde davor hat der Held keine Aktionskosten ausgegeben. Auch eine Parade oder ein Ausweichen kostet AK und bricht das Stehen.
+**Variante Warten.**
+- In der Kampfrunde davor hat der Held gewartet und die Warten-Runde mit 0 ausgegebenen AK abgeschlossen. Setzt er in dieser Runde eine Reaktion ein, also eine Parade oder ein defensives Ausweichen, kostet sie AK, und die Warten-Runde zählt nicht ([[Kampfrunde-Aktionen-Initiative-und-Sicht]]).
 - Der Schlag gilt nur in der folgenden Kampfrunde.
 
 **Variante Ansturm.**
@@ -89,9 +89,9 @@ Der Held verdreifacht den Schaden einer angesagten Nahkampfattacke.
 
 Beispiel: Die Attacke verursacht 10 Schadenspunkte, der Probenwert der nAT ist 16.
 
-- Stehen: Der Probenwert bleibt 16, die Schadenspunkte sind 30.
+- Warten: Der Probenwert bleibt 16, die Schadenspunkte sind 30.
 - Ansturm: Der Probenwert sinkt auf 8, die Schadenspunkte sind 30.
-- Stehen mit einer mAT und der Menüzeile „Schadenspunkte × 2“: 10 × 3 × 2 = 60.
+- Warten mit einer mAT und der Menüzeile „Schadenspunkte × 2“: 10 × 3 × 2 = 60.
 
 ### Gezielter Schlag (75 TaP)
 

@@ -8,7 +8,7 @@ status: entwurf
 
 KI ist innere Kraft, die sich für den Adepten wie eine jederzeit abrufbare besondere Stärke anfühlt. Der Held kann sie bewusst einsetzen, ohne Mana zu verbrauchen. Er wählt dazu eine KI-Fähigkeit, bestimmt eine Erschwerung, würfelt die KI-Probe und zahlt mit Mentaler Erschöpfung und mit Ausdauer.
 
-KI ist ausschließlich lebenden Wesen zugänglich. Nicht einmal Thaumaturgen in der Spielwelt sind sicher, ob KI überhaupt Magie ist. Deshalb schließt die Angst „Magie“ die KI ausdrücklich aus.
+KI ist ausschließlich lebenden Wesen zugänglich. Nicht einmal Thaumaturgen in der Spielwelt sind sicher, ob KI überhaupt Magie ist.
 
 ## Voraussetzung
 

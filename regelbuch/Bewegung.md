@@ -1,6 +1,6 @@
 ---
 title: Bewegung
-aliases: [Bewegung, Hexraster, Hexfeld, Gehen, Schnell Gehen, Dauerlauf, Sprint, Sprinten, Laufen, Hochsprung, Weitsprung, Springen, Sprung, Kampf-Sprung-Probe, Kriechen, Bewegungsgeschwindigkeit, Felder pro Kampfrunde, Ausdauerkosten Bewegung]
+aliases: [Bewegung, Hexraster, Hexfeld, Gehen, Sprint, Sprinten, Laufen, Hochsprung, Weitsprung, Springen, Sprung, Kampf-Sprung-Probe, Kriechen, Bewegungsgeschwindigkeit, Felder pro Kampfrunde, Ausdauerkosten Bewegung]
 status: entwurf
 ---
 
@@ -33,18 +33,17 @@ Eine Sprungweite wird ebenso auf eine ganze Zahl von Feldern aufgerundet.
 
 Zum Beispiel hat Langsam Schwimmen ([[Klettern-und-Schwimmen]]) den festen Wert 0,3 m/s und ergibt 1 Feld pro Kampfrunde.
 
-## Die vier Fortbewegungsarten
+## Die drei Fortbewegungsarten
 
-Gehen, Schnell Gehen, Dauerlauf und Sprint hängen alle vom Helden ab. In die Formeln gehen die vollen Werte der [[Eigenschaften]] ein, nicht die Eigenschaftsboni. Laufen ist eine [[Grundfertigkeiten|Grundfertigkeit]]; ihr Wert steht in der Formel.
+Gehen, Laufen und Sprint hängen alle vom Helden ab. Berechnet wird nur der Sprint-Wert. Gehen und Laufen sind Teile davon. In die Formel gehen die vollen Werte der [[Eigenschaften]] ein, nicht die Eigenschaftsboni. Laufen ist auch eine [[Grundfertigkeiten|Grundfertigkeit]]; ihr Wert steht in der Formel.
 
 ```text
-Sprint    = (Athletik + Schnelligkeit + Laufen) / 7 + 4     [m/s]
-Dauerlauf = (Konstitution + Athletik + Laufen) / 9 + 1      [m/s]
-Schnell Gehen = 2/3 des Sprint-Werts
-Gehen         = 1/3 des Sprint-Werts
+Sprint = (Athletik + Schnelligkeit + Grundfertigkeit Laufen) / 7 + 4     [m/s]
+Laufen = 2/3 des Sprint-Werts
+Gehen  = 1/3 des Sprint-Werts
 ```
 
-Sprint und Dauerlauf werden nach der Formel berechnet und wie oben gerundet. Für Gehen und Schnell Gehen gilt der bereits aufgerundete Sprint-Wert. Dessen Drittel beziehungsweise zwei Drittel wird einmal auf das nächste Viertel aufgerundet und danach wie jeder Wert auf Felder gebracht.
+Der Sprint wird nach der Formel berechnet und wie oben gerundet. Für Gehen und Laufen gilt der bereits aufgerundete Sprint-Wert. Dessen Drittel beziehungsweise zwei Drittel wird einmal auf das nächste Viertel aufgerundet und danach wie jeder Wert auf Felder gebracht.
 
 ## Sprünge
 
@@ -91,10 +90,10 @@ Welche Merkmale der Held hat, steht in [[Aussehen-Schlaf-Sinne-und-Koerper|Ausse
 |---|---|
 | Einarmigkeit oder Armlosigkeit | kein Einfluss auf die Geschwindigkeit |
 | Einbeinigkeit oder Beinlosigkeit, ohne Hilfsmittel (Kriechen) | fest 1 Feld pro Kampfrunde (1 m/s) |
-| mit einfacher Krücke oder Holzbein | alle vier Fortbewegungsarten, Geschwindigkeit mal 0,5 |
-| mit angepasster Gehhilfe oder tatkräftiger fremder Hilfe | alle vier Fortbewegungsarten, Geschwindigkeit mal 0,75 |
+| mit einfacher Krücke oder Holzbein | alle drei Fortbewegungsarten, Geschwindigkeit mal 0,5 |
+| mit angepasster Gehhilfe oder tatkräftiger fremder Hilfe | alle drei Fortbewegungsarten, Geschwindigkeit mal 0,75 |
 
-Kriechen ist die einzige Geschwindigkeit in diesem Zustand. Gehen, Schnell Gehen, Dauerlauf und Sprint stehen nicht zur Verfügung. Kriechen setzt mindestens zwei funktionsfähige Gliedmaßen voraus. Mit weniger bewegt der Held sich nicht selbst fort, er wird getragen oder geschoben.
+Kriechen ist die einzige Geschwindigkeit in diesem Zustand. Gehen, Laufen und Sprint stehen nicht zur Verfügung. Kriechen setzt mindestens zwei funktionsfähige Gliedmaßen voraus. Mit weniger bewegt der Held sich nicht selbst fort, er wird getragen oder geschoben.
 
 Die Faktoren 0,5 und 0,75 wirken auf die Geschwindigkeit in Metern pro Sekunde, nicht auf das Ergebnis in Feldern. Die Reihenfolge ist:
 
@@ -112,9 +111,8 @@ Jede Fortbewegung kostet Ausdauer ([[Ausdauer]]):
 
 | Art | Ausdauerkosten |
 |---|---|
-| Gehen | −2 pro Stunde |
-| Schnell Gehen | −1 pro 2 Minuten |
-| Dauerlauf | −1 pro Minute |
+| Gehen | −4 pro Stunde |
+| Laufen | −4 pro Minute |
 | Sprint (auch als Anlauf-Runde vor einem Sprung) | −4 pro Sekunde (also pro Kampfrunde) |
 | Hochsprung, Weitsprung aus dem Stand | −5, einmalig |
 | Weitsprung kurzer Anlauf | −5 für den Sprung, dazu −4 für die eine Anlauf-Runde, zusammen −9 |
@@ -132,8 +130,7 @@ Der Held hat Stärke, Athletik, Schnelligkeit und Konstitution 12, dazu Laufen 8
 
 ```text
 Sprint:        (12+12+8) / 7 + 4 = 8,5714    → 8,75 m/s   → 9 Felder pro Kampfrunde
-Dauerlauf:     (12+12+8) / 9 + 1 = 4,5556    → 4,75 m/s   → 5 Felder pro Kampfrunde
-Schnell Gehen: 8,75 × 2/3 = 5,8333           → 6,00 m/s   → 6 Felder pro Kampfrunde
+Laufen:        8,75 × 2/3 = 5,8333           → 6,00 m/s   → 6 Felder pro Kampfrunde
 Gehen:         8,75 / 3 = 2,9167             → 3,00 m/s   → 3 Felder pro Kampfrunde
 ```
 
@@ -158,4 +155,4 @@ Der Held hat ein Holzbein und geht. Seine Geschwindigkeit ist 3,00 × 0,5 = 1,50
 
 Sprintet er mit dem Holzbein, sind es 8,75 × 0,5 = 4,375, aufgerundet 4,50 m/s und damit 5 Felder pro Kampfrunde. Mit einer angepassten Gehhilfe gilt der Faktor 0,75: 8,75 × 0,75 = 6,5625, aufgerundet 6,75 m/s und damit 7 Felder pro Kampfrunde.
 
-Ein einbeiniger Held ohne Hilfsmittel kriecht mit festen 1 Feld pro Kampfrunde, gleich welche Werte er hat. Er hat dafür noch mindestens zwei funktionsfähige Gliedmaßen. Dauerlauf und Sprint sind ihm nicht möglich.
+Ein einbeiniger Held ohne Hilfsmittel kriecht mit festen 1 Feld pro Kampfrunde, gleich welche Werte er hat. Er hat dafür noch mindestens zwei funktionsfähige Gliedmaßen. Laufen und Sprint sind ihm nicht möglich.

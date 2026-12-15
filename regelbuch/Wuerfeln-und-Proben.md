@@ -250,12 +250,12 @@ Eine Ausnahme gilt nur für den genannten Wert. Alle anderen Werte derselben Rec
 
 **Waffenklasse ([[Glossar#WK|WK]]).** Sie rundet auf halbe Punkte, nach jedem Rechenschritt ihrer Formel. Das gilt für den Grundwert der Waffe, für den Zweihandgriff (WK × 1,5) und für den Kampf mit zwei Waffen (höhere WK × 1,5). Geht eine Waffenklasse in eine andere Formel ein, wird sie mit ihrem halben Punkt übernommen, und diese Formel rundet nach der Grundregel. Die Waffenklasse steht im Kapitel [[Nahkampf]].
 
-**Bewegung.** Hochsprung, Weitsprung aus dem Stand, Weitsprung mit kurzem Anlauf, Weitsprung mit weitem Anlauf, Dauerlauf, Sprint, Gehen, Schnell Gehen, Schnell Schwimmen, Freiklettern, Seil Klettern und Leiter Steigen runden auf Viertel (0,25). Gerundet wird in zwei Stufen:
+**Bewegung.** Hochsprung, Weitsprung aus dem Stand, Weitsprung mit kurzem Anlauf, Weitsprung mit weitem Anlauf, Sprint, Laufen, Gehen, Schnell Schwimmen, Freiklettern, Seil Klettern und Leiter Steigen runden auf Viertel (0,25). Gerundet wird in zwei Stufen:
 
 1. Die ganze Formel wird ausgerechnet, mit Division, Multiplikation und Addition, und erst das fertige Ergebnis wird auf das nächste Viertel gerundet. Das ist der Wert in Metern pro Sekunde oder in Metern. Er gilt für das Charakterblatt, die Reise über Land und die freie Sprungweite.
 2. Im Kampf wird dieser Wert auf ganze Felder gerundet: Felder je Kampfrunde = Meter pro Sekunde / Feldgröße 1 m. Sprungweiten werden ebenso auf ganze Felder gerundet.
 
-Gehen ist 1/3, Schnell Gehen 2/3 des schon gerundeten Sprint-Werts. Das Produkt wird einmal auf das nächste Viertel gerundet.
+Gehen ist 1/3, Laufen 2/3 des schon gerundeten Sprint-Werts. Das Produkt wird einmal auf das nächste Viertel gerundet.
 
 Ein Behinderungsfaktor (× 0,25, × 0,5 oder × 0,75) wirkt auf den Viertel-Wert aus Stufe 1 oder auf den festen Wert der Fortbewegungsart. Das Produkt wird sofort auf das nächste Viertel gerundet. Danach folgt die Rundung auf ganze Felder. Die Formeln stehen in den Kapiteln [[Bewegung]] und [[Klettern-und-Schwimmen|Klettern und Schwimmen]].
 
@@ -330,7 +330,7 @@ Ausdauerkosten mit WK 5,5: Die Attacke kostet 5 + 5,5 = 10,5, also 11, mindesten
 
 Ein negativer Wert: Eine erdachte Waffe hat WK −8. Die Parade kostet (5 + (−8)) / 2 = −1,5, also −2, mindestens aber 2. Das sind 2.
 
-**Bewegung.** Athletik 12, Schnelligkeit 12, Grundfertigkeit Laufen 8: Sprint = (12 + 12 + 8) / 7 + 4 = 4,5714 + 4 = 8,5714, also 8,75 m/s. Im Kampf sind das 9 Felder je Kampfrunde. Gehen = 8,75 / 3 = 2,9167, also 3,00 m/s und 3 Felder je Kampfrunde. Schnell Gehen = 8,75 × 2 / 3 = 5,8333, also 6,00 m/s und 6 Felder je Kampfrunde.
+**Bewegung.** Athletik 12, Schnelligkeit 12, Grundfertigkeit Laufen 8: Sprint = (12 + 12 + 8) / 7 + 4 = 4,5714 + 4 = 8,5714, also 8,75 m/s. Im Kampf sind das 9 Felder je Kampfrunde. Gehen = 8,75 / 3 = 2,9167, also 3,00 m/s und 3 Felder je Kampfrunde. Laufen = 8,75 × 2 / 3 = 5,8333, also 6,00 m/s und 6 Felder je Kampfrunde.
 
 Stärke 12, Schnelligkeit 12, Grundfertigkeit Springen 8: Hochsprung = 32 / 40 = 0,8, also 1,00 m und 1 Feld. Weitsprung aus dem Stand = 32 / 13 + 1 = 3,4615, also 3,50 m.
 

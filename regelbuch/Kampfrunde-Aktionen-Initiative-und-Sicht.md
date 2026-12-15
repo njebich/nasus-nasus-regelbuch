@@ -133,7 +133,7 @@ Nahkampf-Attacke, Parade und offensives Ausweichen sind jeweils die letzte Aktio
 
 **In Deckung gehen.** Das ist eine Haltungsänderung und keine Bewegung. Sie lässt sich mit einer Laufen-Aktion in Richtung Deckung verbinden. Je Kampfrunde ist sie höchstens einmal möglich, entweder hinein oder heraus. Das Herausgehen kann teilweise sein: Schießt der Held aus Volldeckung mit einer einhändigen Waffe, liegen nur Kopf, Brust und Arme frei, die unteren Trefferzonen bleiben gedeckt ([[Deckung]]).
 
-**Fliehen.** Fliehen ist die eine Laufen-Aktion der Kampfrunde. Die Bewegung entspricht dem Dauerlauf. Wie sich der Held damit aus einem Nahkampf löst, steht in [[NK-Ini-Bubbles-und-das-Meisterscreen-Gitter]].
+**Fliehen.** Fliehen ist die eine Laufen-Aktion der Kampfrunde. Die Bewegung entspricht dem Laufen. Wie sich der Held damit aus einem Nahkampf löst, steht in [[NK-Ini-Bubbles-und-das-Meisterscreen-Gitter]].
 
 **Gegenstände.**
 
@@ -191,7 +191,11 @@ Der Verteidiger wählt bei jedem Angriff eine von drei Antworten: Parade, defens
 
 ### Warten
 
-Warten kostet keine AK. Der Wartende darf als Reaktion trotzdem defensives Ausweichen (1 AK), offensives Ausweichen (3) oder eine Parade (2) einsetzen. Er bezahlt sie aus seinem zurückbehaltenen Budget von 3 AK.
+Warten kostet keine AK. Eine Warten-Runde erlaubt alle Aktionen, die in der Aktionsliste 0 AK kosten, zum Beispiel die Drehung um 60 Grad, Rufen, Warnen, Orientierung und Waffe ziehen mit Schnell ziehen. Es zählen die ursprünglichen Aktionskosten der Liste, nicht die durch eine Probe auf 0 gesenkten: Eine Laufen-Aktion, deren Kosten die Kampf-Laufen-Probe auf 0 senkt, ist in einer Warten-Runde nicht erlaubt. Eine Extra-Aktion setzt eine Aktion voraus und ist in einer Warten-Runde nicht möglich.
+
+Der Wartende darf als Reaktion defensives Ausweichen (1 AK) oder eine Parade (2) einsetzen. Er bezahlt sie aus seinem zurückbehaltenen Budget von 3 AK. Offensives Ausweichen ist keine Reaktion. Wer eine Reaktion einsetzt, hat die Warten-Runde nicht mit 0 AK abgeschlossen. Wer nur getroffen wird, zahlt nichts, denn Getroffenwerden kostet keine AK.
+
+Wurde die Warten-Runde mit 0 AK abgeschlossen, ist in der nächsten Kampfrunde Zerschmettern möglich ([[Kampf-Talente]]).
 
 ### Aktionskosten von Zaubern
 
@@ -320,7 +324,7 @@ Jede Kampfrunde läuft in dieser Reihenfolge ab:
 
 ### Bewegungs-Rampe
 
-In der 1. Kampfrunde ist die Höchstgeschwindigkeit Dauerlauf, ab der 2. Kampfrunde Sprint. Darunter ist die Geschwindigkeit frei wählbar. Wie die Bewegung auf dem Raster gezählt wird, steht in [[Bewegung]].
+In der 1. Kampfrunde ist die Höchstgeschwindigkeit Laufen, ab der 2. Kampfrunde Sprint. Darunter ist die Geschwindigkeit frei wählbar. Wie die Bewegung auf dem Raster gezählt wird, steht in [[Bewegung]].
 
 ### Die Todesschwelle (Schritt 9)
 
