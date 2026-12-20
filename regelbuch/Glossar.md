@@ -46,7 +46,7 @@ Die Abkürzungen des Regelbuchs, alphabetisch. Jeder Eintrag sagt in einem Satz,
 
 **Ges (Geschicklichkeit).** Eine körperliche Eigenschaft. Siehe [[Eigenschaften]].
 
-**Ini (Initiative).** Die Rangfolge der Teilnehmer in einer Kampfrunde. Gewürfelt wird W30 − W12. Siehe Runden und Initiative.
+**Initiative (Initiative).** Die Rangfolge der Teilnehmer in einer Kampfrunde. Gewürfelt wird W30 − W12. Siehe Runden und Initiative.
 
 **Int (Intelligenz).** Eine geistige Eigenschaft. Siehe [[Eigenschaften]].
 

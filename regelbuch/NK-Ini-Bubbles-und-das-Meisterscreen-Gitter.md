@@ -1,40 +1,40 @@
 ---
-title: NK-Ini-Bubbles und das Meisterscreen-Gitter
-aliases: [NK-Ini-Bubbles und das Meisterscreen-Gitter, NK-Ini-Bubbles, NK-Ini-Bubble, Nahkampf-Ini-Bubble, Bubble, Ini-Paar, Ini-Paare, Nahkampf-Ini-Differenz, Waffen-Modifikator, Ini-Letzter, Nahkampf-Austausch, Verzichten, Mut-Probe, Sammelplatz, Meisterscreen-Gitter, Nahkampf-Gitter, Gitter, Ini bestimmen, Ini-Wechsel, Angreifer behält Ini, Konter-EA, Rest-Parade, reaktive Parade, Flucht möglich, Fluchtversuch, Fliehen, Fliehen-Probe, Diagonal-Band-Modell, pariert Bruchtest, meisterlicher Treffer]
+title: NK-Initiative-Bubbles und das Meisterscreen-Gitter
+aliases: [NK-Ini-Bubbles und das Meisterscreen-Gitter, NK-Ini-Bubbles, NK-Ini-Bubble, Nahkampf-Ini-Bubble, Bubble, Ini-Paar, Ini-Paare, Nahkampf-Ini-Differenz, Waffen-Modifikator, Ini-Letzter, Nahkampf-Austausch, Verzichten, Mut-Probe, Sammelplatz, Meisterscreen-Gitter, Nahkampf-Gitter, Gitter, Ini bestimmen, Ini-Wechsel, Angreifer behält Ini, Konter-EA, Rest-Parade, reaktive Parade, Flucht möglich, Fluchtversuch, Fliehen, Fliehen-Probe, Diagonal-Band-Modell, pariert Bruchtest, meisterlicher Treffer, NK-Initiative-Bubbles und das Meisterscreen-Gitter, NK-Initiative-Bubbles, NK-Initiative-Bubble, Nahkampf-Initiative-Bubble, Initiative-Paar, Initiative-Paare, Nahkampf-Initiative-Differenz]
 status: entwurf
 ---
 
-# NK-Ini-Bubbles und das Meisterscreen-Gitter
+# NK-Initiative-Bubbles und das Meisterscreen-Gitter
 
-Stehen mehrere Teilnehmer im Nahkampf, kämpfen sie nicht mehr nach der Rangfolge der Runde, sondern als NK-Ini-Bubble. Die Gruppe nimmt in der Runde einen einzigen Platz ein und arbeitet ihre Angriffe Paar für Paar ab. Jeder Angriff und die Antwort des Angegriffenen ergeben zwei Erfolgsstufen, und der Meister liest daraus im Meisterscreen-Gitter den Ausgang ab.
+Stehen mehrere Teilnehmer im Nahkampf, kämpfen sie nicht mehr nach der Rangfolge der Runde, sondern als NK-Initiative-Bubble. Die Gruppe nimmt in der Runde einen einzigen Platz ein und arbeitet ihre Angriffe Paar für Paar ab. Jeder Angriff und die Antwort des Angegriffenen ergeben zwei Erfolgsstufen, und der Meister liest daraus im Meisterscreen-Gitter den Ausgang ab.
 
-Dieses Kapitel beschreibt, wie eine NK-Ini-Bubble entsteht und sich auflöst, in welcher Reihenfolge sie kämpft, wie ein einzelner Austausch von Angriff und Antwort läuft, wie ein Teilnehmer den Nahkampf verlassen kann und wie das Gitter zu lesen ist. Die Proben selbst stehen in [[Nahkampf]]. Umwerfen und Klingenbruch stehen in [[Nahkampf-im-Kampf]], die Kampfrunde und die globale Initiative in [[Kampfrunde-Aktionen-Initiative-und-Sicht]].
+Dieses Kapitel beschreibt, wie eine NK-Initiative-Bubble entsteht und sich auflöst, in welcher Reihenfolge sie kämpft, wie ein einzelner Austausch von Angriff und Antwort läuft, wie ein Teilnehmer den Nahkampf verlassen kann und wie das Gitter zu lesen ist. Die Proben selbst stehen in [[Nahkampf]]. Umwerfen und Klingenbruch stehen in [[Nahkampf-im-Kampf]], die Kampfrunde und die globale Initiative in [[Kampfrunde-Aktionen-Initiative-und-Sicht]].
 
-## Wie eine NK-Ini-Bubble entsteht
+## Wie eine NK-Initiative-Bubble entsteht
 
-Geraten zwei Teilnehmer durch Bewegung in angrenzende Felder und gehen miteinander in den Nahkampf, bilden sie eine NK-Ini-Bubble. Drei oder mehr Teilnehmer bilden eine gemeinsame Gruppe und nicht mehrere Paare.
+Geraten zwei Teilnehmer durch Bewegung in angrenzende Felder und gehen miteinander in den Nahkampf, bilden sie eine NK-Initiative-Bubble. Drei oder mehr Teilnehmer bilden eine gemeinsame Gruppe und nicht mehrere Paare.
 
 Die Reichweite für Bildung und Auflösung ist fest: das angrenzende Feld des Hexrasters ([[Bewegung]]). Sie hängt nicht von der Reichweite der einzelnen Waffen ab. Wer an einer Feldecke steht (West oder Ost, siehe die Blickrichtung in [[Kampfrunde-Aktionen-Initiative-und-Sicht]]), muss zum Nahkampf erst in ein Nachbarfeld einrücken.
 
 ### Der Platz der Gruppe in der Runde
 
-Die Gruppe belegt in der Rangfolge der Runde genau einen Platz. Er hängt am Mitglied mit dem besten Runden-Ini-Wert (Sammelplatz). Geht dieses Mitglied und besteht die Gruppe weiter, wird sie in dieser Kampfrunde noch an diesem Platz zu Ende abgehandelt und hängt erst ab der nächsten Kampfrunde am Platz des besten verbliebenen Mitglieds. Bleiben nur Figuren derselben Seite übrig, löst sich die Gruppe ganz auf.
+Die Gruppe belegt in der Rangfolge der Runde genau einen Platz. Er hängt am Mitglied mit dem besten Runden-Initiative-Wert (Sammelplatz). Geht dieses Mitglied und besteht die Gruppe weiter, wird sie in dieser Kampfrunde noch an diesem Platz zu Ende abgehandelt und hängt erst ab der nächsten Kampfrunde am Platz des besten verbliebenen Mitglieds. Bleiben nur Figuren derselben Seite übrig, löst sich die Gruppe ganz auf.
 
 Beispiel: Anna und Peter kämpfen gegen zwei Banditen. Anna hat die beste Initiative, Peter die schlechteste. Anna flieht. Die Gruppe bleibt bestehen und wird in dieser Kampfrunde an Annas Platz zu Ende abgehandelt. Ab der nächsten Kampfrunde hängt sie am Platz des besten verbliebenen Mitglieds, also an dem des Besten von Peter und den zwei Banditen. Peter bleibt in der Gruppe und kämpft weiter. Flieht stattdessen einer der Gegner und bleiben nur noch Anna, Peter und ein Bandit übrig, besteht sie ebenso weiter. Blieben nur Anna und Peter, hätten sie keinen Gegner mehr, und die Gruppe löste sich auf. Erreicht die Gruppe in der Ausführungs-Phase diesen Platz, wird sie in sich vollständig aufgelöst, bevor die Reihenfolge der Runde fortfährt.
 
 ## Die Rangfolge in der Gruppe
 
-### Nahkampf-Ini-Wert und Wurf
+### Nahkampf-Initiative-Wert und Wurf
 
-Innerhalb der Gruppe zählt der Nahkampf-Ini-Wert. Er ist der Runden-Ini-Wert plus der Waffen-Modifikator, also der höchste Ini-Wert der Nahkampfwaffen, die das Mitglied gerade führt ([[Nahkampfwaffen]]). Führt es mehrere Waffen, zählt nur der höchste Wert und nicht die Summe.
+Innerhalb der Gruppe zählt der Nahkampf-Initiative-Wert. Er ist der Runden-Initiative-Wert plus der Waffen-Modifikator, also der höchste Initiative-Wert der Nahkampfwaffen, die das Mitglied gerade führt ([[Nahkampfwaffen]]). Führt es mehrere Waffen, zählt nur der höchste Wert und nicht die Summe.
 
-Jedes Mitglied würfelt einmal bei der Bildung der Gruppe W30 − W12 auf seinen Nahkampf-Ini-Wert, wie beim Ini-Wurf der Runde:
+Jedes Mitglied würfelt einmal bei der Bildung der Gruppe W30 − W12 auf seinen Nahkampf-Initiative-Wert, wie bei der Initiative-Probe der Runde:
 
 ```text
-Nahkampf-Ini-Differenz = Nahkampf-Ini-Wert − Würfelergebnis
+Nahkampf-Initiative-Differenz = Nahkampf-Initiative-Wert − Würfelergebnis
 ```
 
-Die Rangfolge der Gruppe ergibt sich aus der Nahkampf-Ini-Differenz: Der beste Wert steht vorn, der schlechteste hinten. Haben zwei oder mehr Mitglieder dieselbe Differenz, würfeln nur sie noch einmal W30 − W12, mit unverändertem Nahkampf-Ini-Wert, bis ihre Differenzen verschieden sind.
+Die Rangfolge der Gruppe ergibt sich aus der Nahkampf-Initiative-Differenz: Der beste Wert steht vorn, der schlechteste hinten. Haben zwei oder mehr Mitglieder dieselbe Differenz, würfeln nur sie noch einmal W30 − W12, mit unverändertem Nahkampf-Initiative-Wert, bis ihre Differenzen verschieden sind.
 
 ### Einmal geworfen, dann fest
 
@@ -42,15 +42,15 @@ Die Rangfolge der Gruppe wird nicht jede Kampfrunde neu geworfen. Sie bleibt von
 
 ### Späterer Beitritt
 
-Tritt ein Teilnehmer in einer späteren Kampfrunde in eine bestehende Gruppe ein, würfelt er seinen Nahkampf-Ini-Wert und reiht sich ein. Die Rangfolge der übrigen Mitglieder bleibt, und die laufende Runde wird nicht umsortiert. Treten mehrere Teilnehmer in derselben Kampfrunde ein, gilt die Regel zur gleichzeitigen Neubildung (siehe unten).
+Tritt ein Teilnehmer in einer späteren Kampfrunde in eine bestehende Gruppe ein, würfelt er seinen Nahkampf-Initiative-Wert und reiht sich ein. Die Rangfolge der übrigen Mitglieder bleibt, und die laufende Runde wird nicht umsortiert. Treten mehrere Teilnehmer in derselben Kampfrunde ein, gilt die Regel zur gleichzeitigen Neubildung (siehe unten).
 
 ## Der Ablauf der Gruppe in einer Kampfrunde
 
-Die Gruppe arbeitet Paar für Paar ab, geordnet nach dem Nahkampf-Ini-Wurf des Angreifers. Es gibt keine getrennte Ansage-Phase, keine umgekehrte Ausführungsreihenfolge und keine Liste, in der alle Mitglieder der Reihe nach handeln. Darin unterscheidet sich die Gruppe von der Runde außerhalb.
+Die Gruppe arbeitet Paar für Paar ab, geordnet nach der Nahkampf-Initiative-Probe des Angreifers. Es gibt keine getrennte Ansage-Phase, keine umgekehrte Ausführungsreihenfolge und keine Liste, in der alle Mitglieder der Reihe nach handeln. Darin unterscheidet sich die Gruppe von der Runde außerhalb.
 
 1. Das Mitglied mit dem besten Wurf sagt seinen Rundenplan an und führt ihn sofort aus. Der Rundenplan ist der komplette Plan für 3 AK ([[Glossar#AK|Aktionskosten]]), nicht Aktion für Aktion. Meist ist es ein Angriff auf sein Ziel.
-2. Unmittelbar danach sagt dieses Ziel an und führt aus, gleich wo es in der Rangfolge steht. Das Ziel ist der Ini-Letzte dieser Paarung. Gemeint ist das Mitglied der Paarung mit dem niedrigsten Wurf und nicht das Mitglied, das zuletzt ansagt. Es entscheidet mit vollem Wissen über den bereits ausgeführten Angriff: verteidigen oder verzichten und selbst angreifen (siehe „Der Nahkampf-Austausch“).
-3. Dann kommt das nächste noch nicht behandelte Mitglied nach dem Nahkampf-Ini-Wurf, zusammen mit seinem Ziel. Wieder folgt zuerst der Angriff, dann die Antwort des Ziels.
+2. Unmittelbar danach sagt dieses Ziel an und führt aus, gleich wo es in der Rangfolge steht. Das Ziel ist der Initiative-Letzte dieser Paarung. Gemeint ist das Mitglied der Paarung mit dem niedrigsten Wurf und nicht das Mitglied, das zuletzt ansagt. Es entscheidet mit vollem Wissen über den bereits ausgeführten Angriff: verteidigen oder verzichten und selbst angreifen (siehe „Der Nahkampf-Austausch“).
+3. Dann kommt das nächste noch nicht behandelte Mitglied nach der Nahkampf-Initiative-Probe, zusammen mit seinem Ziel. Wieder folgt zuerst der Angriff, dann die Antwort des Ziels.
 4. Das geht weiter, bis alle Mitglieder der Gruppe gehandelt haben.
 
 - **Ein Mitglied handelt einmal je Kampfrunde.** Es hat ein Budget von 3 AK und handelt entweder als Angreifer oder als angegriffenes Ziel. Ein bereits behandeltes Ziel bekommt keine zweite Aktivierung.
@@ -78,26 +78,26 @@ Der Vergleich der Waffenklassen ([[Nahkampf]]) der beiden Waffen einer Paarung w
 3. Der Angegriffene würfelt die gewählte Verteidigungsprobe. Ihre Erfolgsstufe ist der Schlüssel für die Spalte.
 4. Der Ausgang wird im Gitter nachgeschlagen: Treffer, pariert, ausgewichen, Ini bestimmen, Ini-Wechsel, Extra-Aktion, Flucht möglich und weitere.
 
-Statt einer dieser drei Antworten hat der Ini-Letzte noch das Verzichten.
+Statt einer dieser drei Antworten hat der Initiative-Letzte noch das Verzichten.
 
 ### Verzichten: der beidseitige Angriff
 
-Der Ini-Letzte einer Paarung darf auf jede Verteidigung verzichten und selbst eine Attacke ausführen. Der Austausch wird dann ein beidseitiger Angriff. Das Gitter regelt ihn nicht. Das Verzichten ist an eine Mut-Probe gebunden (siehe unten).
+Der Initiative-Letzte einer Paarung darf auf jede Verteidigung verzichten und selbst eine Attacke ausführen. Der Austausch wird dann ein beidseitiger Angriff. Das Gitter regelt ihn nicht. Das Verzichten ist an eine Mut-Probe gebunden (siehe unten).
 
-- **Schadensreihenfolge.** Die bessere Erfolgsstufe der Attacke macht zuerst Schaden. Sind die Erfolgsstufen genau gleich, schlägt der Teilnehmer mit der besseren Nahkampf-Ini zuerst zu.
+- **Schadensreihenfolge.** Die bessere Erfolgsstufe der Attacke macht zuerst Schaden. Sind die Erfolgsstufen genau gleich, schlägt der Teilnehmer mit der besseren Nahkampf-Initiative zuerst zu.
 - **Abzug der Schadenspunkte.** Die Schadenspunkte (SP) des zuerst auflösenden Angriffs werden von den rohen Schadenspunkten des zweiten Angriffs abgezogen, bevor Schild, Rüstung und die weiteren Minderungen greifen ([[Treffer-und-Schaden]]). Das ist eine Korrektur vor der Minderung und kein eigener Schritt danach.
 - **Der zweite Angriff** findet nur statt, wenn es noch einen Ausführenden gibt. Ist sein Angreifer durch den ersten Angriff tot oder handlungsunfähig, entfällt er. Das folgt aus den allgemeinen Regeln, die Handlungen verhindern ([[Zustaende-Grundregeln]]).
 - **Der Zustand des zweiten Angreifers** nach dem Treffer ist genau der Zustand, den die gewöhnliche Kette aus Selbstbeherrschungsprobe (SB) und Selbstbeherrschungstabelle für diesen Treffer erzeugt ([[Treffer-und-Schaden]]).
 
 ### Die Mut-Probe fürs Verzichten
 
-Will der Ini-Letzte verzichten und selbst angreifen, muss er eine einfache Mut-Probe bestehen.
+Will der Initiative-Letzte verzichten und selbst angreifen, muss er eine einfache Mut-Probe bestehen.
 
 - **Probe:** eine Eigenschaftsprobe auf Mut ([[Eigenschaften]]), ohne besondere Erschwerung und ohne besondere Schwelle.
-- **Auslöser:** Der Ini-Letzte will verzichten und selbst angreifen. Es muss nicht sein, dass beide einen Angriff angesagt haben.
-- **Zeitpunkt:** bei der Ansage des Ini-Letzten, im zweiten Schritt des Ablaufs der Gruppe. Er sagt an, dass er verzichtet und angreift, und würfelt sofort.
+- **Auslöser:** Der Initiative-Letzte will verzichten und selbst angreifen. Es muss nicht sein, dass beide einen Angriff angesagt haben.
+- **Zeitpunkt:** bei der Ansage des Initiative-Letzten, im zweiten Schritt des Ablaufs der Gruppe. Er sagt an, dass er verzichtet und angreift, und würfelt sofort.
 - **Erfolg:** Die Gegenattacke wird ausgeführt. Es gilt der beidseitige Angriff.
-- **Fehlschlag:** Der Ini-Letzte behält seine 3 AK. Er darf sie nur für eine Parade (2 AK) und/oder ein defensives Ausweichen (1 AK) einsetzen. Ein offensives Ausweichen und eine Attacke sind ihm verwehrt.
+- **Fehlschlag:** Der Initiative-Letzte behält seine 3 AK. Er darf sie nur für eine Parade (2 AK) und/oder ein defensives Ausweichen (1 AK) einsetzen. Ein offensives Ausweichen und eine Attacke sind ihm verwehrt.
 
 ## Das Meisterscreen-Gitter
 
@@ -319,8 +319,8 @@ Die Tabellen sind die ausgeschriebene Form dieses Modells. Weicht das Modell von
 
 #### Initiative-Ausgänge
 
-- **Ini bestimmen.** Die Initiative der Paarung wird neu gewürfelt. Beide Parteien der Paarung würfeln einen frischen Nahkampf-Ini-Wurf (Nahkampf-Ini-Wert − (W30 − W12)), und die neue Nahkampf-Ini-Differenz bestimmt die Rangfolge der Paarung neu. Weitere Mitglieder der Gruppe bleiben unberührt.
-- **Ini-Wechsel.** Der Ini-Bessere und der Ini-Schlechtere der Paarung tauschen ihre Rangpositionen, ohne Neuwurf. Weitere Mitglieder der Gruppe sind nicht betroffen.
+- **Ini bestimmen.** Die Initiative der Paarung wird neu gewürfelt. Beide Parteien der Paarung würfeln eine frische Nahkampf-Initiative-Probe (Nahkampf-Initiative-Wert − (W30 − W12)), und die neue Nahkampf-Initiative-Differenz bestimmt die Rangfolge der Paarung neu. Weitere Mitglieder der Gruppe bleiben unberührt.
+- **Ini-Wechsel.** Der Initiative-Bessere und der Initiative-Schlechtere der Paarung tauschen ihre Rangpositionen, ohne Neuwurf. Weitere Mitglieder der Gruppe sind nicht betroffen.
 - **Angreifer behält Ini.** Das steht in der Zeile Fehlschlag (AT miss) und der Spalte Patzer aller drei Tabellen. Trotz des misslungenen Angriffs verschiebt sich nichts: Die bestehende Rangfolge der Paarung bleibt.
 
 Die neue Rangfolge gilt ab dem nächsten Austausch der Paarung, der laufende Austausch ist bereits aufgelöst. In einer Gruppe mit drei oder mehr Mitgliedern ändert ein Ausgang der Initiative nur die zwei beteiligten Parteien, und der Ablauf der Gruppe läuft mit der geänderten Reihenfolge weiter.
@@ -411,7 +411,7 @@ Athletik ist eine [[Eigenschaften|Eigenschaft]], Fliehen eine [[Sonderfertigkeit
 
 ### Mehrere Gegner
 
-- Die Austausche werden in der Reihenfolge der Gruppe abgehandelt, der Beste nach Nahkampf-Ini zuerst.
+- Die Austausche werden in der Reihenfolge der Gruppe abgehandelt, der Beste nach Nahkampf-Initiative zuerst.
 - Der Fliehende würfelt sein defensives Ausweichen nur einmal, gegen die Attacke des Gegners mit der besten Initiative.
 - Steht dort „Flucht möglich“ und er flieht, treffen ihn die folgenden Attacken nicht mehr.
 - Steht dort nur ein gelungenes Ausweichen, ohne „Flucht möglich“, gibt es in dieser Kampfrunde keine Flucht. Dieselbe Ausweichklasse gilt gegen alle folgenden Attacken. Nur eine Attacke mit besserer Klasse und dem Ausgang „Treffer“ trifft ihn. „Flucht möglich“ bei einer späteren Attacke zählt nicht mehr.
@@ -444,7 +444,7 @@ Stürmen drei oder mehr Teilnehmer innerhalb einer einzigen Kampfrunde in diesel
 
 ## Grenzfall: die Gruppe aus zwei Parteien
 
-Die Ini-bessere Partei sagt an und führt aus, in aller Regel ein Angriff. Die Ini-schlechtere antwortet oder verzichtet, mit Mut-Probe. Danach wäre die Ini-schlechtere an der Reihe. Hat sie verzichtet und gegenangegriffen, war das ihre Aktion.
+Die Initiative-bessere Partei sagt an und führt aus, in aller Regel ein Angriff. Die Initiative-schlechtere antwortet oder verzichtet, mit Mut-Probe. Danach wäre die Initiative-schlechtere an der Reihe. Hat sie verzichtet und gegenangegriffen, war das ihre Aktion.
 
 ## Beispiele zum Gitter
 

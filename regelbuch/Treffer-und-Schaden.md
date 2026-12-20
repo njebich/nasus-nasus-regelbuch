@@ -440,11 +440,11 @@ Der Vorrat an Rerolls hängt vom Kreis des Helden ab. Was ein einzelner Reroll b
 
 ### Austausch und Beteiligung
 
-Ein Austausch ist die kleinste abgeschlossene Einheit einer Kampfrunde. Das ist entweder eine Paarung innerhalb einer NK-Ini-Bubble, die paarweise abgehandelt wird ([[NK-Ini-Bubbles-und-das-Meisterscreen-Gitter]]), oder ein einzelner Fernkampf- oder Zauber-Angriff der Runde ([[Kampfrunde-Aktionen-Initiative-und-Sicht]]). Auch ein Angriff auf mehrere Ziele oder ein Flächenzauber bleibt ein einziger Austausch. Die Wirkung tritt für alle betroffenen Ziele gleichzeitig am Beginn der Effektdauer oder Wirkungsdauer ein, an einem festen Punkt der Rundenreihenfolge ([[Magie-Wirkungsdauer-und-Konzentration|Magie: Wirkungsdauer und Konzentration]]).
+Ein Austausch ist die kleinste abgeschlossene Einheit einer Kampfrunde. Das ist entweder eine Paarung innerhalb einer NK-Initiative-Bubble, die paarweise abgehandelt wird ([[NK-Ini-Bubbles-und-das-Meisterscreen-Gitter]]), oder ein einzelner Fernkampf- oder Zauber-Angriff der Runde ([[Kampfrunde-Aktionen-Initiative-und-Sicht]]). Auch ein Angriff auf mehrere Ziele oder ein Flächenzauber bleibt ein einziger Austausch. Die Wirkung tritt für alle betroffenen Ziele gleichzeitig am Beginn der Effektdauer oder Wirkungsdauer ein, an einem festen Punkt der Rundenreihenfolge ([[Magie-Wirkungsdauer-und-Konzentration|Magie: Wirkungsdauer und Konzentration]]).
 
 Ein Held ist an einem Austausch beteiligt, wenn er in dieser Kampfrunde
 
-- in der betreffenden NK-Ini-Bubble kämpft,
+- in der betreffenden NK-Initiative-Bubble kämpft,
 - in sie hineingewirkt hat (Fernkampf, Zauber) oder
 - Ziel einer Fernkampf- oder Zauber-Aktion dieses Austauschs ist.
 
@@ -457,7 +457,7 @@ Ein Held ist an einem Austausch beteiligt, wenn er in dieser Kampfrunde
 - **Mehrere Stellen.** Im Fenster eines Austauschs darf der Spieler nacheinander beliebig viele Stellen wiederholen, bis der Vorrat 0 ist. Jede Entscheidung wird samt ihrer Folgen vollständig abgeschlossen, bevor die nächste beginnt.
 - **Die Kosten.** Ein Reroll kostet nur 1 aus dem Vorrat. Er kostet keine AK, keine Aktion und kein anderes Budget.
 
-Die Würfe eines Austauschs folgen einer festen Kette: Angriffswurf, Verteidigungswurf, Schadenswurf (Schadenspunkte, daraus Trefferpunkte), W100-Wurf der Trefferzone mit einem möglichen Bündel von Trefferzonen-Rerolls, danach die Folgeproben (Klingenbruch, Selbstbeherrschungsprobe, Zustands- und Patzerauswertung). Dazu kommt der Initiative-Wurf der NK-Ini-Bubble, sofern er in dieser Kampfrunde bestimmt wurde.
+Die Würfe eines Austauschs folgen einer festen Kette: Angriffswurf, Verteidigungswurf, Schadenswurf (Schadenspunkte, daraus Trefferpunkte), W100-Wurf der Trefferzone mit einem möglichen Bündel von Trefferzonen-Rerolls, danach die Folgeproben (Klingenbruch, Selbstbeherrschungsprobe, Zustands- und Patzerauswertung). Dazu kommt der Initiative-Wurf der NK-Initiative-Bubble, sofern er in dieser Kampfrunde bestimmt wurde.
 
 ### Was nach einem Reroll neu gewürfelt wird
 
@@ -476,7 +476,7 @@ Ein Reroll entwertet genau die nachfolgenden Würfe desselben Austauschs, deren 
 
 **Zonenwurf.** Ein Reroll aus dem Vorrat auf die Zone ersetzt das gesamte Ergebnis des Bündels durch einen neuen W100. Der Zusatzeffekt der neuen Zone gilt. Angriff, Verteidigung und die Höhe der Schadenspunkte bleiben, nur Zone und Zusatzeffekt ändern sich. Die Neuaufsetzung des Bündels unter a) ist davon verschieden: Sie wird nicht aus dem Vorrat bezahlt, sondern von den Trefferzonen-Rerolls, die die neue Stufe über die Ansage-Tabelle freischaltet.
 
-**Initiative-Wurf der NK-Ini-Bubble** (nur wenn in dieser Kampfrunde bestimmt). Die Rangfolge innerhalb der Gruppe wird ab der geänderten Position neu bestimmt, ebenso alle danach noch nicht abgehandelten Paarungen. Paarungen vor der geänderten Position bleiben.
+**Initiative-Wurf der NK-Initiative-Bubble** (nur wenn in dieser Kampfrunde bestimmt). Die Rangfolge innerhalb der Gruppe wird ab der geänderten Position neu bestimmt, ebenso alle danach noch nicht abgehandelten Paarungen. Paarungen vor der geänderten Position bleiben.
 
 **Sonstiger Wurf** (Klingenbruch, Zauberprobe, Selbstbeherrschungsprobe, Probe auf einen Zustand). Neu ausgewertet wird nur die Folge, die unmittelbar an den Wurf gekoppelt ist. Alles Parallele bleibt.
 
@@ -485,11 +485,11 @@ Ein Reroll entwertet genau die nachfolgenden Würfe desselben Austauschs, deren 
 ### Initiative
 
 - **Der Wurf der Kampfrunde.** Der Initiative-Wurf der ganzen Runde wird einmal zu Kampfbeginn geworfen. Wiederholbar ist er nur im Fenster vor Beginn von Kampfrunde 1, nicht über die Regeln dieses Abschnitts. Nach Kampfbeginn ist der einzige weitere Initiative-Wurf der eines Teilnehmers, der später hinzukommt. Auch er ist nicht wiederholbar. Der Gitter-Ausgang „Ini bestimmen“ wirkt nicht für die ganze Runde.
-- **Der Wurf der NK-Ini-Bubble.** Der Initiative-Wurf einer NK-Ini-Bubble bei ihrer Bildung, bei einem späteren Beitritt oder beim Gitter-Ausgang „Ini bestimmen“ ist wiederholbar, wenn er in dieser Kampfrunde bestimmt wurde. Das geschieht im Fenster des Austauschs, an dem der Held in dieser Gruppe beteiligt ist. Der neue Wurf ordnet die Abfolge der Gruppe ab der geänderten Position neu.
+- **Der Wurf der NK-Initiative-Bubble.** Der Initiative-Wurf einer NK-Initiative-Bubble bei ihrer Bildung, bei einem späteren Beitritt oder beim Gitter-Ausgang „Ini bestimmen“ ist wiederholbar, wenn er in dieser Kampfrunde bestimmt wurde. Das geschieht im Fenster des Austauschs, an dem der Held in dieser Gruppe beteiligt ist. Der neue Wurf ordnet die Abfolge der Gruppe ab der geänderten Position neu.
 
 ### Beispiele
 
-Zwei Helden, A und B, und zwei Nichtspielercharaktere stehen in zwei NK-Ini-Bubbles. Held A ist in Gruppe A und hat die beste Initiative der Runde, deshalb wird Gruppe A zuerst abgehandelt. Held B ist in Gruppe B.
+Zwei Helden, A und B, und zwei Nichtspielercharaktere stehen in zwei NK-Initiative-Bubbles. Held A ist in Gruppe A und hat die beste Initiative der Runde, deshalb wird Gruppe A zuerst abgehandelt. Held B ist in Gruppe B.
 
 - **Die eigene Paarung.** Held A und sein Gegner, der Nichtspielercharakter 1, tauschen Schläge. Bei Abschluss ihrer Paarung darf A seine eigenen Würfe und alle nicht geheimen Würfe des Nichtspielercharakters 1 aus dieser Paarung wiederholen: Attacke, Parade, Schaden, Trefferzone. Die Würfe von Held B darf er nicht wiederholen. Danach ist das Fenster zu, A kann nicht bis zum Ende der Kampfrunde warten.
 - **Eine fremde Gruppe.** Held A hat in dieser Kampfrunde nicht in Gruppe B gewirkt. Er darf dort gar nichts wiederholen, auch keine Würfe der Nichtspielercharaktere. Hätte er mit einem Fernkampf oder einem Zauber in Gruppe B hineingewirkt oder wäre er selbst Ziel eines Fernkampfs oder Zaubers aus Gruppe B, wäre er dort beteiligt. Er dürfte im Fenster dieses Austauschs die nicht geheimen Würfe der Nichtspielercharaktere wiederholen, nicht die von Held B.

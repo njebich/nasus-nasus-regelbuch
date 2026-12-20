@@ -1,6 +1,6 @@
 ---
 title: Kampfrunde, Aktionen, Initiative und Sicht
-aliases: [Kampfrunde, Kampfrunde-Aktionen-Initiative-und-Sicht, KR, Initiative, Ini, Runden-Ini-Wert, Ini-Wurf, Ini-Differenz, Nahkampf-Ini-Wert, Ansage, Rundenplan, Reaktionsfenster, Zielverlust, Nachsteuern, Aktionskosten, AK, Aktionsliste, Aktionsbudget, Kampf-Laufen-Probe, Kampf-Sprung-Probe, Extra-Aktion, EA, Extra-Aktion, Warten, Rufen, Waffe ziehen, Zielen, Nachladen, Sichtfeld, Facing, Blickrichtung, Sichtkegel, toter Winkel, Drehung, Orientierung, Überraschungsangriff, Gefahreninstinkt-Probe, Positions-Modifikator, Todesschwelle]
+aliases: [Kampfrunde, Kampfrunde-Aktionen-Initiative-und-Sicht, KR, Initiative, Ini, Runden-Ini-Wert, Ini-Wurf, Ini-Differenz, Nahkampf-Ini-Wert, Ansage, Rundenplan, Reaktionsfenster, Zielverlust, Nachsteuern, Aktionskosten, AK, Aktionsliste, Aktionsbudget, Kampf-Laufen-Probe, Kampf-Sprung-Probe, Extra-Aktion, EA, Extra-Aktion, Warten, Rufen, Waffe ziehen, Zielen, Nachladen, Sichtfeld, Facing, Blickrichtung, Sichtkegel, toter Winkel, Drehung, Orientierung, Überraschungsangriff, Gefahreninstinkt-Probe, Positions-Modifikator, Todesschwelle, Runden-Initiative-Wert, Initiative-Probe, Initiative-Differenz, Nahkampf-Initiative-Wert]
 status: entwurf
 ---
 
@@ -18,44 +18,44 @@ Eine Kampfrunde (KR) dauert zurzeit eine Sekunde ([[Zeit-und-Spielablauf|Zeit un
 
 Die Ansage ist öffentlich. Wer später ansagt, kennt also jede frühere Ansage samt Ziel. Weil die Ausführung in umgekehrter Reihenfolge läuft, entscheidet die Initiative darüber, wer in derselben Runde noch auf eine gegnerische Handlung reagieren kann.
 
-Geraten zwei oder mehr Wesen in angrenzende Felder, bilden sie eine NK-Ini-Bubble. Die Gruppe belegt in der Reihenfolge der Runde einen einzigen Platz, und zwar den des Mitglieds mit der besten Initiative. Innerhalb der Gruppe gilt ein eigener Ablauf: Das Mitglied mit der besten Initiative sagt zuerst an und führt sofort aus. Sein Ziel antwortet unmittelbar danach, dann kommt das nächste noch nicht behandelte Mitglied mit seinem Ziel. Wie das im Einzelnen geht, steht in [[NK-Ini-Bubbles-und-das-Meisterscreen-Gitter]]. Die Regeln für Ansage und Ausführung in diesem Kapitel gelten für die Runde außerhalb einer solchen Gruppe.
+Geraten zwei oder mehr Wesen in angrenzende Felder, bilden sie eine NK-Initiative-Bubble. Die Gruppe belegt in der Reihenfolge der Runde einen einzigen Platz, und zwar den des Mitglieds mit der besten Initiative. Innerhalb der Gruppe gilt ein eigener Ablauf: Das Mitglied mit der besten Initiative sagt zuerst an und führt sofort aus. Sein Ziel antwortet unmittelbar danach, dann kommt das nächste noch nicht behandelte Mitglied mit seinem Ziel. Wie das im Einzelnen geht, steht in [[NK-Ini-Bubbles-und-das-Meisterscreen-Gitter]]. Die Regeln für Ansage und Ausführung in diesem Kapitel gelten für die Runde außerhalb einer solchen Gruppe.
 
 ## Die Initiative
 
-### Der Runden-Ini-Wert
+### Der Runden-Initiative-Wert
 
-Jeder Teilnehmer hat einen Runden-Ini-Wert. Er ergibt sich aus fünf [[Eigenschaften]]:
+Jeder Teilnehmer hat einen Runden-Initiative-Wert. Er ergibt sich aus fünf [[Eigenschaften]]:
 
 ```text
-Runden-Ini-Wert = (Mut + Schnelligkeit) / 2
+RundenInitiativeWert = (Mut + Schnelligkeit) / 2
                 + (Intelligenz + Geschicklichkeit + Athletik) / 6
 ```
 
 Jede der beiden Teilungen wird einzeln aufgerundet, bevor die beiden Ergebnisse zusammengezählt werden ([[Wuerfeln-und-Proben|Würfeln und Proben]]). Es wird nicht erst die Summe gerundet.
 
-### Der Ini-Wurf
+### Die Initiative-Probe
 
-Der Teilnehmer würfelt W30 − W12. Seine Ini-Differenz ist der Runden-Ini-Wert minus das Würfelergebnis:
+Der Teilnehmer würfelt W30 − W12. Seine Initiative-Differenz ist der Runden-Initiative-Wert minus das Würfelergebnis:
 
 ```text
-Ini-Differenz = Runden-Ini-Wert − Würfelergebnis
+InitiativeDifferenz = RundenInitiativeWert − Würfelergebnis
 ```
 
-Die Rangfolge aller Teilnehmer ergibt sich aus der Ini-Differenz. Wer die schlechteste Differenz hat, sagt in der Ansage-Phase zuerst an. Wer die beste hat, führt in der Ausführungs-Phase zuerst aus.
+Die Rangfolge aller Teilnehmer ergibt sich aus der Initiative-Differenz. Wer die schlechteste Differenz hat, sagt in der Ansage-Phase zuerst an. Wer die beste hat, führt in der Ausführungs-Phase zuerst aus.
 
-Haben zwei oder mehr Teilnehmer dieselbe Ini-Differenz, würfeln nur diese Teilnehmer noch einmal W30 − W12, mit unverändertem Runden-Ini-Wert, bis ihre Differenzen verschieden sind. Die Plätze aller anderen bleiben.
+Haben zwei oder mehr Teilnehmer dieselbe Initiative-Differenz, würfeln nur diese Teilnehmer noch einmal W30 − W12, mit unverändertem Runden-Initiative-Wert, bis ihre Differenzen verschieden sind. Die Plätze aller anderen bleiben.
 
-### Der Nahkampf-Ini-Wert
+### Der Nahkampf-Initiative-Wert
 
-Innerhalb einer NK-Ini-Bubble gilt statt des Runden-Ini-Werts der Nahkampf-Ini-Wert. Er ist der Runden-Ini-Wert plus der Waffen-Modifikator. Der Waffen-Modifikator ist der höchste Ini-Wert der Nahkampfwaffen, die der Held gerade führt ([[Nahkampfwaffen]]). Führt er mehrere Waffen, zählt nur der höchste Wert. Die Werte werden nicht addiert.
+Innerhalb einer NK-Initiative-Bubble gilt statt des Runden-Initiative-Werts der Nahkampf-Initiative-Wert. Er ist der Runden-Initiative-Wert plus der Waffen-Modifikator. Der Waffen-Modifikator ist der höchste Initiative-Wert der Nahkampfwaffen, die der Held gerade führt ([[Nahkampfwaffen]]). Führt er mehrere Waffen, zählt nur der höchste Wert. Die Werte werden nicht addiert.
 
 ### Wann und wie oft gewürfelt wird
 
 - Ein Wesen bestimmt seine Initiative erst, wenn es weiß, dass ein möglicher Gegner da ist.
 - Die Rangfolge wird einmal zu Kampfbeginn bestimmt. Sie wird nicht jede Runde neu geworfen.
 - Kommt in einer späteren Runde ein neuer Gegner hinzu, würfelt nur er seine Initiative und reiht sich in die bestehende Rangfolge ein. Die übrige Rangfolge bleibt.
-- Das Meisterscreen-Gitter ändert die Rangfolge der Runde nicht. Seine Ausgänge „Ini bestimmen“ und „Ini-Wechsel“ wirken nur innerhalb einer NK-Ini-Bubble, und zwar auf deren Rangfolge im Nahkampf. Die Neubestimmung dort folgt dem eigenen Takt der Gruppe ([[NK-Ini-Bubbles-und-das-Meisterscreen-Gitter]]).
-- Treten mehrere Wesen innerhalb einer Runde gleichzeitig in eine NK-Ini-Bubble ein, ist das ein Sonderfall der Gruppe.
+- Das Meisterscreen-Gitter ändert die Rangfolge der Runde nicht. Seine Ausgänge „Ini bestimmen“ und „Ini-Wechsel“ wirken nur innerhalb einer NK-Initiative-Bubble, und zwar auf deren Rangfolge im Nahkampf. Die Neubestimmung dort folgt dem eigenen Takt der Gruppe ([[NK-Ini-Bubbles-und-das-Meisterscreen-Gitter]]).
+- Treten mehrere Wesen innerhalb einer Runde gleichzeitig in eine NK-Initiative-Bubble ein, ist das ein Sonderfall der Gruppe.
 
 ## Aktionskosten
 
@@ -251,7 +251,7 @@ Welche Gitter-Ausgänge eine Extra-Aktion gewähren, wer sie ausführt und welch
 - Defensives Ausweichen (1) und Parade (2) ergeben zusammen 3 und sind zulässig. Die Parade deckt auch die spontane Parade der „PA-Extra-Aktion“ ab.
 - Zwei verschiedene Bewegungen, zum Beispiel Gehen und Sprint, schließt die Grenze von einer Laufen-Aktion je Kampfrunde aus. Eine Drehung gehört zu einer eigenen Kategorie und ist zusätzlich möglich.
 - Zauber und volle Attacke in einer Kampfrunde gehen nur bei einem freien Wert von 7 oder mehr, denn dann kostet der Zauber 0 AK. Bei einem freien Wert von 5 bis 6 kostet der Zauber 1 AK. Es bleiben 2, genug für defensives Ausweichen plus Drehung oder für eine Parade, aber nicht für eine Attacke.
-- Bildet sich in derselben Kampfrunde gleichzeitig eine NK-Ini-Bubble neu, bleiben nur die Aktionskosten gebunden, die für die auslösende Bewegung schon ausgegeben sind. Die übrigen AK der Kampfrunde werden neu verteilt ([[NK-Ini-Bubbles-und-das-Meisterscreen-Gitter]]).
+- Bildet sich in derselben Kampfrunde gleichzeitig eine NK-Initiative-Bubble neu, bleiben nur die Aktionskosten gebunden, die für die auslösende Bewegung schon ausgegeben sind. Die übrigen AK der Kampfrunde werden neu verteilt ([[NK-Ini-Bubbles-und-das-Meisterscreen-Gitter]]).
 
 ## Ansage und Ausführung
 
@@ -273,7 +273,7 @@ Ein Teilnehmer mit schlechterer Initiative sagt gegenüber diesem Angreifer blin
 
 Die Reihenfolge ist absteigend, also umgekehrt zur Ansage: Wer die beste Initiative hat, führt zuerst aus, wer die schlechteste hat, zuletzt. Jede Handlung läuft wie angesagt ab.
 
-Erreicht eine NK-Ini-Bubble in dieser Reihenfolge ihren Platz, wird sie in sich vollständig aufgelöst, bevor die Reihenfolge der Runde fortfährt ([[NK-Ini-Bubbles-und-das-Meisterscreen-Gitter]]).
+Erreicht eine NK-Initiative-Bubble in dieser Reihenfolge ihren Platz, wird sie in sich vollständig aufgelöst, bevor die Reihenfolge der Runde fortfährt ([[NK-Ini-Bubbles-und-das-Meisterscreen-Gitter]]).
 
 ### Nachsteuern bei Zielverlust
 
@@ -288,22 +288,22 @@ Wann ein Ziel „außerhalb des Sichtfelds“ ist, steht im Abschnitt zur Sicht.
 
 ### Beispiele
 
-**Ini-Wert.** Ein Held hat Mut 12, Schnelligkeit 13, Intelligenz 11, Geschicklichkeit 12 und Athletik 13:
+**Initiative-Wert.** Ein Held hat Mut 12, Schnelligkeit 13, Intelligenz 11, Geschicklichkeit 12 und Athletik 13:
 
 ```text
 (12 + 13) / 2        = 12,5, aufgerundet 13
 (11 + 12 + 13) / 6   = 6
-Runden-Ini-Wert      = 13 + 6 = 19
+RundenInitiativeWert      = 13 + 6 = 19
 ```
 
-Mit Intelligenz 11, Geschicklichkeit 11 und Athletik 11 (Mut und Schnelligkeit wie oben) ist der zweite Teil 33 / 6 = 5,5, aufgerundet 6. Der Runden-Ini-Wert ist 13 + 6 = 19.
+Mit Intelligenz 11, Geschicklichkeit 11 und Athletik 11 (Mut und Schnelligkeit wie oben) ist der zweite Teil 33 / 6 = 5,5, aufgerundet 6. Der Runden-Initiative-Wert ist 13 + 6 = 19.
 
-**Ini-Wurf und Reaktionsfenster.** A hat den Runden-Ini-Wert 19, B hat 14. Beide stehen nicht in Nahkampf-Reichweite. A würfelt W30 − W12 und erhält 8, seine Ini-Differenz ist 19 − 8 = 11. B würfelt 12, seine Ini-Differenz ist 14 − 12 = 2. A hat die bessere Initiative.
+**Initiative-Probe und Reaktionsfenster.** A hat den Runden-Initiative-Wert 19, B hat 14. Beide stehen nicht in Nahkampf-Reichweite. A würfelt W30 − W12 und erhält 8, seine Initiative-Differenz ist 19 − 8 = 11. B würfelt 12, seine Initiative-Differenz ist 14 − 12 = 2. A hat die bessere Initiative.
 
 - Ansage, B vor A: B sagt blind „Fernkampf-Schuss auf A“ an. A sagt danach an, kennt also das Ziel von B, und wählt „Drehung plus Defensivaktion“.
 - Ausführung, A vor B: A dreht sich und verteidigt, dann schießt B.
 
-Hätte B die bessere Ini-Differenz geworfen, hätte A auf den später angesagten Schuss von B in dieser Kampfrunde nicht mehr reagieren können.
+Hätte B die bessere Initiative-Differenz geworfen, hätte A auf den später angesagten Schuss von B in dieser Kampfrunde nicht mehr reagieren können.
 
 **Nachsteuern bei Zielverlust.** C hat „Fernkampf-Schuss auf D“ angesagt, das kostet 3 AK. In der Ausführungs-Phase ist D vor C an der Reihe und geht in Deckung. C muss nicht schießen. Die frei gewordenen AK darf C nur für eine Drehung oder eine Defensivaktion nutzen.
 
@@ -400,7 +400,7 @@ Orientierung ist also entweder gratis oder zieht eine Drehung nach sich.
 
 - **Das Ziel bewegt sich seitlich vorbei.** Es kann vom Sichtfeld (±60°) in den toten Winkel (±120°) wechseln, ohne dass der Handelnde etwas tut. Zum Zeitpunkt der Ausführung ist das ein Zielverlust, es sei denn, der Handelnde hat die bessere Initiative und dreht sich hin.
 - **Erzwungene Reaktion.** Muss der Held während des Ziehens oder Ladens einer Waffe ausweichen, verzögert sich diese Handlung. Eine Drehung wird ohne Verzögerung ausgeführt. Sie kostet 0 bis 2 AK.
-- **Mehrere Gegner um den Helden.** Nur die Gegner in den drei gesehenen Richtungen sind in Sicht. In der NK-Ini-Bubble entfällt die Pflicht zur Orientierung.
+- **Mehrere Gegner um den Helden.** Nur die Gegner in den drei gesehenen Richtungen sind in Sicht. In der NK-Initiative-Bubble entfällt die Pflicht zur Orientierung.
 - **180°-Drehung bei einem Ziel genau hinter dem Helden.** Danach steht das Ziel frontal und ist voll im Sichtfeld.
 - **Drehung als Nachsteuer-Option.** Beim Zielverlust erlauben die frei gewordenen AK nur Drehung oder Defensivaktion. Eine Drehung um bis zu 180° ist fast immer noch möglich, denn sie kostet 0 bis 2 AK.
 - **Eine Drehung ändert die Lage zu allen Gegnern.** Die Klasse nach der Tabelle oben wird für jeden Angriff nach der Blickrichtung bei dessen Attacke neu bestimmt. Dreht sich ein überraschtes Ziel zum Angreifer hin, kommen dadurch andere Gegner aus dem toten Winkel in den Sichtkegel, und ein frontaler Gegner kann herausgedreht werden. Beispiel: Zwei Angreifer haben beide eine bessere Initiative als das Ziel. Der mit der besten Initiative greift überraschend aus S an, ein zweiter steht in SO. Dreht sich das Ziel um 180° zum Angreifer aus S, steht der zweite danach seitlich im Sichtkegel. Sein folgender Angriff ist „visuell“ (siehe unten), und das Ziel kann voll ausweichen.
