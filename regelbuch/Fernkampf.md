@@ -227,8 +227,7 @@ Schwelle meisterlich = kleinerer Wert aus (meisterlich nach KBE)
                        und (21 + (Schwelle gut − 1) / 2)
 ```
 
-Der Basiswert hat keine Obergrenze. Ein Normalwert über 20 fängt deshalb KBE und Erschwerungen von selbst ab. Wirksam für die Probe ist aber höchstens 20. Was darüber liegt, geht verloren.
-
+Der Basiswert hat keine Obergrenze.
 Beispiel: Ein Schütze hat den Basiswert 20. Bei 30 Meter hat die Waffe +6, der Normalwert ist 26. Er besitzt alle drei Stufen Fernkampfgeschick. Es gilt gut = 10 und meisterlich = 23. Die KBE ist 0.
 
 - Erschwerung 9: n = 17. Die Schwelle für gut ist der kleinere Wert aus 10 und 9, also 9. Die Schwelle für meisterlich ist der kleinere Wert aus 23 und 25, also 23.
