@@ -47,7 +47,7 @@ Ein Wesen, das nicht atmet, nimmt kein Gas auf, zum Beispiel unter der Wirkung v
 1. **Einnahme.** Das Alchemikum gelangt auf seinem Zufuhrweg in den Körper. Die Zeit bis Symptom verstreicht.
 2. **Probe.** Am Ende der Zeit bis Symptom würfelt das Ziel die Alchemieresistenz-Probe. Steht bei Zeit bis Symptom „Sofort“, würfelt es gleich bei der Einnahme.
 3. **Erfolg.** Das Alchemikum hat keine Wirkung. Zeit bis Wirkung und Wirkungsdauer entfallen.
-4. **Fehlschlag.** Die Zeit bis Wirkung beginnt. Währenddessen wirkt das Alchemikum mit halber Wirkung. Danach wirkt es mit voller Wirkung, die für die Wirkungsdauer anhält. Steht bei Zeit bis Wirkung „Sofort“, tritt die volle Wirkung sofort ein.
+4. **Fehlschlag.** Die Zeit bis Wirkung beginnt. Währenddessen wirkt das Alchemikum mit [[#Halbe Wirkung|halber Wirkung]]. Danach wirkt es mit voller Wirkung, die für die Wirkungsdauer anhält. Steht bei Zeit bis Wirkung „Sofort“, tritt die volle Wirkung sofort ein.
 
 Zwei Arten von Wirkungen weichen in Schritt 4 ab:
 
@@ -147,10 +147,11 @@ Die Wirkung eines Alchemikums verändert bestimmte Werte des Ziels, zum Beispiel
 
 Während der Zeit bis Wirkung wirkt ein Alchemikum mit halber Wirkung:
 
-- **Die Wirkung hat einen Zahlenwert** (eine Erschwerung, eine Behinderung, einen Zuschlag auf die Trefferschwelle, Schaden, Heilung, einen Bonus auf einen Wert): Dieser Wert wird halbiert.
-- **Die Wirkung hat keinen Zahlenwert** (zum Beispiel „artikuliertes Sprechen unmöglich“ oder „fällt in Schlaf“): Der Meister legt eine abgeschwächte Variante fest. Wer stumm werden wird, kann zum Beispiel zeitweise nicht sprechen.
+- **Was sich halbieren lässt** (eine Erschwerung, eine Behinderung, ein Zuschlag auf die Trefferschwelle, ein Bonus auf einen Wert), wird halbiert.
+- **Gibt es zu einem Zustand eine Zwischenstufe**, gilt diese. Wer durch ein Blendgift blind wird, ist zuerst [[Aussehen-Schlaf-Sinne-und-Koerper|einäugig]]. Beim Lähmungsgift hat die getroffene Zone zuerst die halbe Behinderung und gilt danach als gebrochen.
+- **Was ganz oder gar nicht wirkt**, wirkt noch nicht. Das gilt für Zungengift, Schlafgift und Geruchslossalbe.
 
-In beiden Fällen tritt die volle Wirkung am Ende der Zeit bis Wirkung ein.
+Die volle Wirkung tritt immer am Ende der Zeit bis Wirkung ein.
 
 Ein halbierter Wert hat keine Untergrenze außer 0. Aus 2,25 wird 3, aus 1,75 wird 2, aus 4,5 wird 5. Betrifft die Wirkung eine [[Nahkampf|Waffenklasse]], wird sie auf halbe Punkte gerundet.
 
@@ -162,7 +163,7 @@ Steht in der Wirkung oder in der Dauer ein Würfel, wird er einmal gewürfelt, w
 
 Ein Blendgift macht das Opfer für die Wirkungsdauer blind. Blind heißt: eine Erschwerung von 18 + K-Mod auf Nahkampf, Fernkampf und Zauber, außer bei Zaubern mit dem Ziel „Selbst“ oder „Berührung“. Der [[Glossar#K-Mod|K-Mod]] ist der Malus aus den Komplementärsinnen des Opfers ([[Aussehen-Schlaf-Sinne-und-Koerper|Aussehen, Schlaf, Sinne und Körper]]). Fernangriffe sind nur als Deutschüsse mit dem Wert 18 + K-Mod möglich ([[Fernkampf-im-Kampf|Fernkampf im Kampf]]). „Blinder Kampf“ verringert die Erschwerung, aber nur gegen Ziele bis 10 m. Diese Erschwerung ist keine Behinderung.
 
-Das Blendgift wirkt nur auf den Zielsinn. Während der Zeit bis Wirkung wird deshalb nur die 18 halbiert, der K-Mod kommt unverändert dazu: Es gilt 9 + K-Mod, danach 18 + K-Mod.
+Das Blendgift wirkt nur auf den Zielsinn. Während der Zeit bis Wirkung ist das Opfer einäugig: Es hat eine Erschwerung von 9, aber erst jenseits von 10 m. Danach ist es blind, mit 18 + K-Mod.
 
 ### Giftschaden
 
@@ -260,7 +261,7 @@ Ein Held hat Konstitution 12, Vitalität 5 und die Sonderfertigkeit Alchemieresi
 
 - **Leichtes Managift** (magisch, Potenz 5, Zufuhr Blut, Zeit bis Symptom und Zeit bis Wirkung „Sofort“, Wirkungsdauer permanent, Wirkung: Mana −4W6). Ein Treffer über der Trefferschwelle bringt das Gift ins Blut. Der Getroffene würfelt sofort. Misslingt die Probe, verliert er sofort und permanent 4W6 Mana. Hat er vorher einen Alchemieresistenz-Trank getrunken, verliert er die Hälfte: Bei einer gewürfelten 15 sind das 7,5, also 8.
 - **Leichtes Behinderungsgift** (profan, Potenz 5, Zufuhr Körper, Zeit bis Symptom 1 Kampfrunde, Zeit bis Wirkung 2 Kampfrunden, Wirkungsdauer 1 Stunde, Wirkung: Behinderung W4). Ein Treffer mit mindestens 1 TP bringt das Gift in den Körper. Eine Kampfrunde später würfelt der Getroffene. Misslingt die Probe, würfelt er den W4, zum Beispiel eine 3. Zwei Kampfrunden lang hat er die halbe Behinderung, also 2. Danach hat er eine Stunde lang die volle Behinderung 3.
-- **Leichtes Blendgift** (profan, Potenz 5, Zufuhr Körper, Zeit bis Symptom 1 Kampfrunde, Zeit bis Wirkung 3 Kampfrunden, Wirkungsdauer 1 Stunde). Misslingt die Probe, hat das Opfer 3 Kampfrunden lang eine Erschwerung von 9 + K-Mod, danach eine Stunde lang 18 + K-Mod. Ein Opfer mit K-Mod 6 hat erst 15, dann 24.
+- **Leichtes Blendgift** (profan, Potenz 5, Zufuhr Körper, Zeit bis Symptom 1 Kampfrunde, Zeit bis Wirkung 3 Kampfrunden, Wirkungsdauer 1 Stunde). Misslingt die Probe, ist das Opfer 3 Kampfrunden lang einäugig (Erschwerung 9 jenseits von 10 m), danach eine Stunde lang blind mit 18 + K-Mod. Ein Opfer mit K-Mod 6 hat dann 24.
 - **Zwei Behinderungsgifte.** Ein Held steht zugleich unter Leichtem Behinderungsgift (Behinderung W4) und Behinderungsgift (Behinderung W6). Für jedes Gift hat er eine eigene Probe gewürfelt. Der W4 zeigt 4, der W6 zeigt 2. Es gilt die Behinderung 4.
 - **Waffengift auf der Klinge** (profan, Zufuhr Kontakt, Wirkungsdauer permanent). Die Beschichtung hält bis zum Ende des nächsten Kampfes, in dem der Held die Klinge führt. Trifft die Klinge ein Ziel mit mehr als 0 TP und misslingt dessen Probe, erleidet die getroffene Zone W10 TP durch das Gift.
 

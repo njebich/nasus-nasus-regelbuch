@@ -188,7 +188,7 @@ Der Zustand gibt keine Behinderung.
 
 **Besonderheiten.**
 
-- **Zungengift.** Solange die ZbW des Gifts läuft ([[Alchemika]]), gilt eine abgeschwächte Variante nach Ermessen des Meisters, zum Beispiel ein teilweiser Stummausfall. Die volle Wirkung gilt ab dem Ende der ZbW. Alchemieresistenz ändert sie nicht, weil die Wirkung nicht numerisch ist.
+- **Zungengift.** Solange die ZbW des Gifts läuft ([[Alchemika]]), wirkt es noch nicht. Am Ende der ZbW ist das Opfer stumm. Alchemieresistenz ändert die Wirkung nicht, weil sie keinen Zahlenwert hat.
 - **Armlosigkeit.** Wer zugleich das Merkmal Armlosigkeit hat, kann Spruchmagie nur auf Zauberstufe 3 wirken.
 
 **Beispiel.** Ein Opfer steht unter dem Zauber Stumm (Wirkungsdauer 20 Sekunden ab Sekunde 0) und bekommt in Sekunde 5 Zungengift (Wirkungsdauer 60 Sekunden, endet in Sekunde 65). In Sekunde 25 ist der Zauber vorbei, das Gift läuft noch: Das Opfer bleibt stumm bis Sekunde 65. Es ist nie doppelt stumm, und das Gift verlängert die Zauberdauer nicht. Will es in dieser Zeit einen Zauber wirken, geht Stufe 1 (Geste und Formel) nicht, Stufe 2 nur mit Geste und ohne Formel, Stufe 3 geht. Ein Geweihter mit Stumm kann Wunder weiter wirken, denn Wunder sind nicht betroffen. Hat das Opfer zusätzlich das Merkmal Armlosigkeit, geht Spruchmagie nur auf Stufe 3.

@@ -92,6 +92,20 @@ Ist am Ende der VD oder beim Einsetzen kein gewünschtes Ziel verfügbar, weil a
 
 Die Vollendung eines Zaubers ist nie ein Zwang. Anders als beim Fernkampf und Nahkampf darf der Magus hier auf ein neues Ziel umlenken. Der Grund: Sein Ziel wird erst am Beginn der Effektdauer festgelegt.
 
+## Der Weg des Zaubers
+
+Ein Zauber nimmt seinen Weg durch einen Korridor entlang der Sichtlinie, vom Kopf des Magus zum Ziel. Der Korridor ist 3 Felder breit und reicht etwa 1,5 m rund um die Sichtlinie, auch nach oben und unten. Darin kann der Zauber Hindernissen ausweichen.
+
+Führt kein Weg vorbei, hält das Hindernis den Zauber auf. Ein Schadenszauber wirkt dann auf das Hindernis, jeder andere Zauber verpufft. Bei einer Barriere geht, was über ihrem MS liegt, weiter zum Ziel.
+
+Ball, Bolzen und Strahl sind Geschosse. Sie fliegen gerade entlang der Sichtlinie und weichen nicht aus.
+
+## Barrieren
+
+Eine Barriere schützt einen Raum oder eine Person. Sie hat MS und Lebensenergie (LE). Je Kampfrunde fängt sie Schaden bis zu ihrem MS vor der Rüstung ab, außer sakralem, höchstens aber so viel, wie sie noch LE hat. Das Abgefangene geht von ihrer LE ab. Bei LE 0 ist sie weg. Ist der MS ausgeschöpft, hält sie bis zum Ende der Kampfrunde nichts mehr auf, auch keine Wesen und Gegenstände.
+
+Entsteht oder erneuert sie sich auf einem besetzten Feld, drückt sie das Wesen auf der dem Magus abgewandten Seite hinaus. Es würfelt Körperbeherrschung und Athletik, sonst stürzt es. Solange man sie durchdringen kann, gibt sie keine Deckung, sonst schon.
+
 ## Die Probe und der Beginn der Wirkung
 
 Die entscheidende Probe würfelt der Magus am Ende der VD nach den Regeln seiner Disziplin: Zauberprobe ([[Spruchmagie]]), KI-Probe ([[KI]]), Psi-Probe ([[Psi]]) oder Wunder-Probe ([[Wunder]]). Misslingt sie, tritt keine Wirkung ein. Die Folgen eines Patzers regelt jede Disziplin selbst: Manabrand, Manamangel oder die Pechsprobe.
@@ -207,8 +221,8 @@ Wie Deckung gegen die Zauberformen der Element-Kampfmagie zählt, hängt von der
 - **Faust** (Ziel: Selbst). Ein normaler Nahkampf-Angriff mit Elementar-Zusatzschaden. Die Deckung gilt wie im Nahkampf. Einen magischen Umgehungsweg gibt es nicht.
 - **Ball** und **Ball-Salve** (Ziel: Aura). Wie ein Fernkampf-Geschoss. Es gilt der Ablauf des vorigen Abschnitts mit der Ball-Spalte der Vermeidungsprobe, danach Deckung und Trefferzone.
 - **Bolzen** und **Bolzen-Salve** (Ziel: Aura). Wie ein Fernkampf-Geschoss, mit der Bolzen-Spalte der Vermeidungsprobe. Rüstungsbrechend mindert auch den Deckungs-RS, spürbar vor allem bei Holzbalken, Holzwänden und Türen. Der Erde-Bolzen hat den Rüstungsbrechend-Wert 6.
-- **Blitz** (Ziel: Aura). Er ignoriert Deckung vollständig. Es gibt nie einen Deckungs-RS, weder bei Teildeckung noch bei Volldeckung. Der Blitz trifft „direkt“, und jede Trefferzone ist frei anvisierbar, mit 2 Rerolls der Trefferzone ([[Treffer-und-Schaden]]). Vermeidung ist nur die Glücksprobe. Der Blitz ist bipolar, also muss die Aura des Ziels beim Beginn der Effektdauer sichtbar sein. Gegenstände in der Aura zählen. Ohne sichtbare Aura gibt es keinen Blitz, es sei denn, der Magus hat einen Körperfokus.
-- **Strahl** (Ziel: Punkt im Raum). Wie ein Fernkampf-Geschoss, aber die Vermeidung ist nur die Glücksprobe, ohne Staffelung nach Entfernung und ohne Schild. Der Strahl verläuft gerade von der Handfläche zum Zielpunkt. Steht Deckung im Weg, trifft der Strahl die Deckung: Eine gedeckte Trefferzone trägt den Deckungs-RS, und SP ab der Höhe des Deckungs-RS zerstören sie. Ob das Ziel sichtbar ist, spielt keine Rolle, weil auf einen Punkt gezielt wird.
+- **Blitz** (Ziel: Aura). Führt im Korridor ein Weg an der Deckung vorbei, gibt es keinen Deckungs-RS. Sonst trifft er das Hindernis. Der Blitz trifft „direkt“, und jede Trefferzone ist frei anvisierbar, mit 2 Rerolls der Trefferzone ([[Treffer-und-Schaden]]). Vermeidung ist nur die Glücksprobe. Der Blitz ist bipolar, also muss die Aura des Ziels beim Beginn der Effektdauer sichtbar sein. Gegenstände in der Aura zählen. Ohne sichtbare Aura gibt es keinen Blitz, es sei denn, der Magus hat einen Körperfokus.
+- **Strahl** (Ziel: Punkt im Raum). Wie ein Fernkampf-Geschoss, aber die Vermeidung ist nur die Glücksprobe, ohne Staffelung nach Entfernung und ohne Schild. Der Strahl verläuft gerade von der Handfläche zum Zielpunkt. Steht Deckung im Weg, trifft der Strahl die Deckung: Eine gedeckte Trefferzone trägt den Deckungs-RS, und SP ab der Höhe des Deckungs-RS zerstören sie. Den Punkt muss der Magus sehen. Ob dahinter ein Ziel sichtbar ist, spielt keine Rolle.
 - **Fläche** (Ziel: Selbst). Keine Deckung. Alles im Umkreis von Macht Metern um den Magus, außer ihm selbst, wird auf jeder Trefferzone getroffen. Es gibt keine Vermeidungsprobe, keinen Wurf der Trefferzone und keinen Deckungs-RS. Ein Deckungsobjekt im Umkreis nimmt selbst Schaden ([[Deckung]]).
 - **Aura** (die Zauberform, Ziel: Selbst). Wie die Fläche, ohne Deckung. Sie ist ein anhaltendes Elementarfeld mit dem Radius von Aura durch 3 Meter. Jede Trefferzone jedes Ziels im Radius außer dem Magus wird getroffen. Ein Deckungsobjekt im Feld nimmt selbst Schaden.
 - **Wand** (Ziel: Punkt im Raum). Siehe den Abschnitt „Zwei verschiedene Wände“.
@@ -269,5 +283,5 @@ Es gibt keinen reaktiven Gegenzauber. Die Zauber der Antimagie, die Magie bekäm
 - **Das Ziel geht während der VD in Deckung und tritt am Ende wieder heraus.** Das ist kein Zielverlust, denn zum entscheidenden Zeitpunkt ist das Ziel gültig. Beim Zielen im Fernkampf zählt dagegen ein Bonus, der am Feld hängt ([[Fernkampf-im-Kampf]]). Die Magie hat keinen solchen Bonus.
 - **Das Wunschziel ist am Beginn der Effektdauer weg, ein anderes gültiges Ziel ist in Reichweite und Sicht.** Der Magus darf den Zauber auf das andere Ziel richten, wenn nötig mit einer zulässigen Drehung.
 - **Der Magus wird während der VD getroffen.** Der Schaden gilt normal. Ob die Vorbereitung bei verlorener Konzentration abbricht oder nur pausiert, regelt der Mentale Fokus ([[Magie-Wirkungsdauer-und-Konzentration]]).
-- **Ein Ziel der Art „Aura“ wurde in dieser Kampfrunde gesehen und steht jetzt in Volldeckung.** Ein einmaliger oder anhaltender Zauber wird vollendet und trifft die Deckung, jede getroffene Zone trägt den Deckungs-RS. Ein bipolarer Zauber kann nicht vollendet werden, wenn die Aura jetzt gar nicht sichtbar ist. Der Blitz dagegen wirkt, sobald die Aura sichtbar ist, und ignoriert die Deckung beim Schaden.
+- **Ein Ziel der Art „Aura“ wurde in dieser Kampfrunde gesehen und steht jetzt in Volldeckung.** Ein einmaliger oder anhaltender Zauber wird vollendet und trifft die Deckung, jede getroffene Zone trägt den Deckungs-RS. Ein bipolarer Zauber kann nicht vollendet werden, wenn die Aura jetzt gar nicht sichtbar ist. Der Blitz dagegen wirkt, sobald die Aura sichtbar ist. Führt ein Weg an der Deckung vorbei, gibt es keinen Deckungs-RS.
 - **Das Ziel steht im Antimagischen Feld.** Die Wirkung wird an der Quelle halbiert, bevor Verteidigung, Deckung und Rüstungsschutz gerechnet werden. Ein Geschoss, das durch das Feld fliegt, nimmt keinen zusätzlichen Magiekorpus-Schaden.

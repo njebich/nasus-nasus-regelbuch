@@ -12,6 +12,26 @@ Deckung und Blickrichtung sind verschiedene Dinge. Ein Hindernis unterbricht die
 
 Aufgerundet wird nach der allgemeinen Rundungsregel ([[Wuerfeln-und-Proben]]). Die Ausnahmen stehen an der jeweiligen Stelle.
 
+## Die Sichtlinie auf dem Hexraster
+
+Die Entfernung zählt in Feldern auf dem kürzesten Weg.
+
+Jeder hat in seinem Feld einen Standpunkt: die Mitte oder eine der sechs Ecken. Ohne Ansage gilt die Mitte. Wer sich hinauslehnt, steht auf der Ecke. Der Standpunkt wird einmal je Kampfrunde in der Reihenfolge der Initiative festgelegt. Gesperrt ist er nur, wenn dort eine Wand oder ein anderes Hindernis in voller Höhe steht.
+
+Die Sichtlinie ist eine Gerade zwischen den beiden Standpunkten. Verläuft die Sichtlinie genau entlang der Kante zwischen zwei Feldern, blockt erst ein Hindernis auf beiden Seiten. Bei Zaubern auf die Aura genügt die Linie zu einem sichtbaren Teil der Aura.
+
+Der Standpunkt gilt dafür, was man selbst sieht, und dafür, wo man zu treffen ist. Deckung zählt nur, wenn sie auf der Sichtlinie liegt.
+
+Wie hoch jemand schießt oder sieht, richtet sich nach Körpergröße und Haltung:
+
+| Haltung | Schusshöhe | Augenhöhe |
+|---|---|---|
+| stehend | 80 % | 90 % |
+| kniend, sitzend, hockend | 60 % | 70 % |
+| liegend | 20 % | 20 % |
+
+Niedrigere Deckung als die Schusshöhe kann man überschießen. Die Augenhöhe gilt für den Blitz und für jeden Zauber ohne Geste, alle anderen Zauber brauchen die Schusshöhe.
+
 ## Deckung schützt zonenweise
 
 Jedes Deckungsobjekt (Mauer, Wagen, Baum, Brett, Fass, Erdwall) hat eine wirksame Höhe und ein Material. Der Meister sagt an, welche Trefferzone die oberste gedeckte ist. Alle Zonen von den Füßen aufwärts bis dahin sind gedeckt. Alle Zonen darüber sind frei.
