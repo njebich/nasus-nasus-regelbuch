@@ -103,6 +103,12 @@ Es gibt einen Eintrag je Haupt-WHK (derzeit 86, die Liste ist erweiterbar), nich
 
 Auch hier kann er höchstens so viel Mana einsetzen, wie seine Macht beträgt. Die Wirkung dauert Macht Stunden. Das Mana wird in Fertigkeitswert (FW) der gewählten WHK umgewandelt, 1 FW je 2 Mana.
 
+### Für beide gilt
+
+Das Umwandeln kostet nichts, auch keine Aktion. Je Fertigkeit läuft nur eine Umwandlung; eine neue ersetzt die laufende. Verschiedene Fertigkeiten laufen unabhängig voneinander.
+
+Die Erhöhung ist magisch und hat den Wirkungsgrad 1. Sie darf den Fertigkeitswert über sein Maximum heben.
+
 ### Der Bonus ist kein Talentpunkt
 
 Der Bonus aus beiden Fähigkeiten ist ein zeitweiliger Fertigkeitswert, keine Talentpunkte. Er erhöht weder die verfügbaren noch die gewährten TaP des Helden und kann keine Talentkäufe bezahlen.
