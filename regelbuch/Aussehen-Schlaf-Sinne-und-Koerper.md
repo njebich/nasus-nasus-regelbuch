@@ -386,6 +386,7 @@ Der Held bringt keinen Ton heraus, nur die Atemluft ist hörbar. Die Wirkung ist
 
 - Spruchmagie ist nur ab Zauberstufe 2 möglich, weil der Held keine Formel sprechen kann. Die Geste bleibt nötig, die Formel entfällt. Der Held braucht das Talent für die Zauberstufe, auf der er zaubert (wie bei Armlosigkeit).
 - Die Fortbewegung ist nicht beeinflusst.
+- Ein Wesen, dessen Zielsinn die Echolokation ist, etwa eine Fledermaus oder ein Wal, verliert durch den Zustand Stumm diesen Sinn. Es ist dann wie ein Blinder: Erschwerung 18 + K-Mod auf Nahkampf, Fernkampf und Zauber.
 
 ### Kombination
 
