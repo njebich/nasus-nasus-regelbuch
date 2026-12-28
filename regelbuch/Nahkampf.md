@@ -141,8 +141,10 @@ Der Zusatz „ausgebaut“ steht für den Wert, den der Held gekauft und verteil
 Rest = größerer Wert aus 0 und (überzählige Pool-Punkte − KBE)
 
 nAT  = nAT ausgebaut
+       + Wirkung
        − größerer Wert aus 0 und (KBE − überzählige Pool-Punkte)
        − größerer Wert aus 0 und (Erschwerung − Rest)
+       höchstens 20
 
 gAT  = kleinerer Wert aus
          (größerer Wert aus 1 und (gAT ausgebaut − KBE))
@@ -154,6 +156,18 @@ mAT  = kleinerer Wert aus
 ```
 
 Für die Parade gelten dieselben Formeln mit nPA, gPA und mPA.
+
+### Werte aus Wirkungen
+
+Erhöht ein Zauber, ein Trank oder ein Wunder eine Eigenschaft oder ein Attribut, rechnet der Held die Formeln wie mit gekauften Werten. Was dabei über 20 hinausgeht, kommt in die Pool-Punkte.
+
+Erhöht eine Wirkung Attacke oder Parade selbst, ist das der Summand Wirkung in der Formel. Er darf den Wert über 20 heben und kommt nicht in die Pool-Punkte. Erst nach allen Abzügen gilt die Grenze 20. Gut und meisterlich erhalten davon nichts.
+
+Die Obergrenzen für gut und meisterlich richten sich immer nach dem normalen Wert, mit dem die Probe gerade läuft. Gleich ist dabei, woher er kommt.
+
+Der Kriegersegen ([[Wunder]]) ist die Ausnahme: Er erhöht den guten Wert um das Karma, nachdem die Obergrenze angewendet ist, also auch über 10 hinaus. Der meisterliche Wert bleibt davon unberührt. Ein Held mit gut 10 und Karma 4 hat bei einem normalen Wert von 20 gut 14, bei einem normalen Wert von 14 gut 11.
+
+Erhöht eine befristete Wirkung die Pool-Punkte, hat der Held sie sofort zur Verfügung. Endet die Wirkung, verfällt nur, was über dem alten Höchstwert liegt, und alle Werte werden ohne sie neu gerechnet. Die Regel, dass sich Attacke und Parade um höchstens 1 unterscheiden dürfen, gilt nur beim Verteilen während des Steigerns.
 
 Beim Ausweichen gibt es keine Pool-Punkte, also auch keinen Schutz. Hier steht „ausgebaut“ für den Wert aus den Formeln im Abschnitt Ausweichen:
 

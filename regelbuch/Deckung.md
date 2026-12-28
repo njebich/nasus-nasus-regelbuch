@@ -118,7 +118,7 @@ Bei harten Materialien ist der Faktor die Hälfte aus 15 plus dem Rüstungsschut
 Nach dem Wurf der Trefferzone ist die Deckung die erste Schutzschicht, noch vor dem Schild und der Rüstung. Die Reihenfolge der Schadensberechnung steht in [[Treffer-und-Schaden]]. Für die Deckung gilt:
 
 1. Liegt die getroffene Zone unter der obersten gedeckten Zone, oder steht das Ziel in Volldeckung, wird der Deckungs-RS vom rohen Schaden (SP, [[Glossar#SP|SP]]) abgezogen. Ist die getroffene Zone frei, entfällt dieser Schritt.
-2. Danach läuft alles wie gewohnt weiter: magischer Schild, dann der gesamte Rüstungsschutz aus getragener, natürlicher und magischer Rüstung und dem Schild, danach Resistenz oder Anfälligkeit, Leberschutz, Faktor der Zone, Lebensenergie der Zone und Gesundheit.
+2. Danach läuft alles wie gewohnt weiter: magischer Schild, dann der gesamte Rüstungsschutz aus getragener, natürlicher und magischer Rüstung und dem Schild, dann die Panzerhaut, danach Resistenz oder Anfälligkeit, Leberschutz, Faktor der Zone, Lebensenergie der Zone und Gesundheit.
 
 Es zählt nur die Deckung des Ziels. Die eigene Deckung des Angreifers ist kein Rüstungsschutz-Term. Sie zwingt ihn nur, sich zum Schießen zu zeigen (siehe „Schießen aus der eigenen Deckung“).
 

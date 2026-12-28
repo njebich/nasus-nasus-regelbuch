@@ -6,7 +6,7 @@ status: entwurf
 
 # Anfälligkeit und Resistenz
 
-Manche Helden erleiden von einer Quelle mehr Schaden als andere, manche weniger, manche gar keinen. Die Anfälligkeit erhöht den Schaden aus einer Quelle. Resistenz und Immunität senken oder verhindern ihn. Einige Resistenzen wirken nicht auf Schaden, sondern auf Heilung und Zauberwirkung. Die Astrale Abschottung bündelt acht Resistenzen mit einem Magie-Wert von 0.
+Manche Helden erleiden von einer Quelle mehr Schaden als andere, manche weniger, manche gar keinen. Die Anfälligkeit erhöht den Schaden aus einer Quelle. Resistenz und Immunität senken oder verhindern ihn. Je Schadensquelle ist das eine einzige Achse (siehe „Die Achse“). Einige Resistenzen wirken nicht auf Schaden, sondern auf Heilung und Zauberwirkung. Die Astrale Abschottung bündelt acht Resistenzen mit einem Magie-Wert von 0.
 
 Alle Einträge sind [[Vor-und-Nachteile|Vor- und Nachteile]]. Dort steht, wie Kauf, Verkauf und Entfernung allgemein funktionieren. Dieses Kapitel sagt, was die Einträge bewirken. „Entwicklungspunkte“ und „Schadenspunkte“ stehen hier ausgeschrieben, weil beide „EP“ abgekürzt werden.
 
@@ -19,7 +19,7 @@ Schaden durchläuft sieben Schritte ([[Treffer-und-Schaden]]):
 1. Die Schadenspunkte entstehen: der gewürfelte Schaden plus Bonus oder Modifikator aus einem guten, meisterlichen oder fröhlichen Erfolg.
 2. Der magische Schild wird abgezogen.
 3. Der Rüstungsschutz (RS) und der magische Rüstungsschutz werden abgezogen, ob die Rüstung getragen, natürlich oder magisch ist.
-4. Resistenz oder Anfälligkeit wirken. Hier werden aus den Schadenspunkten die Trefferpunkte (TP).
+4. Der Schadensfaktor aus Resistenz und Anfälligkeit wirkt. Hier werden aus den Schadenspunkten die Trefferpunkte (TP).
 5. Der Leberschutz wird abgezogen.
 6. Die verbleibenden Trefferpunkte werden mit dem Trefferzonen-Faktor malgenommen.
 7. Die Trefferpunkte gehen auf die Lebensenergie (LE) der getroffenen Zone. Ein Überlauf geht auf die Gesundheit.
@@ -32,16 +32,30 @@ Daraus folgt:
 - Die Immunität gegen ein Element negiert den Schaden vor Schritt 4 vollständig. Es entstehen keine Trefferpunkte.
 - Die Resistenz gegen Beherrschung, gegen magische Heilung und gegen Verzauberung sind keine Faktoren des Schadensablaufs. Sie ändern Gegenproben, Heilbeträge und Zauberwirkungen direkt.
 
+## Die Achse
+
+Für Erde, Feuer, Luft, Wasser, Magie und profane Waffen gibt es je eine Achse. Jeder Held steht auf jeder Achse auf genau einem Punkt:
+
+| Stellung | Faktor auf die Trefferpunkte |
+|---|---|
+| Immunität (nur Kreaturen) | mal 0 |
+| Resistenz | mal 0,5 |
+| nichts gewählt | mal 1 |
+| Anfälligkeit Stufe 1 | mal 1,5 |
+| Anfälligkeit Stufe 2 | mal 2 |
+
+Ein Held kann gegen dieselbe Quelle also nicht zugleich resistent und anfällig sein. Das gilt auch für die Resistenzen aus der Astralen Abschottung und der Meisterlichen Resistenz gegen alle Magie.
+
 ## Anfälligkeit
 
 ### Anfälligkeit gegen eine Schadensquelle
 
-Es gibt sechs Schadensgruppen: Erdbeschwörung, Feuerbeschwörung, Luftbeschwörung, Magiebeschwörung, Wasserbeschwörung und profane Waffen. Beherrschung ist keine Schadensgruppe, siehe unten. Jede Gruppe hat beide Stufen. Die Anfälligkeit ist ein Nachteil und bringt Entwicklungspunkte ein:
+Es gibt sechs Schadensgruppen: Erde, Feuer, Luft, Magie, Wasser und profane Waffen. Die Anfälligkeit gegen ein Element gilt gegen jede Quelle dieses Elements. Die Anfälligkeit gegen Feuer gilt also auch gegen eine Fackel, Lava oder einen Brand. Beherrschung ist keine Schadensgruppe, siehe unten. Jede Gruppe hat beide Stufen. Die Anfälligkeit ist ein Nachteil und bringt Entwicklungspunkte ein:
 
 - **Stufe 1:** Die Trefferpunkte aus dieser Quelle werden mit 1,5 malgenommen. Der Nachteil bringt 200 Entwicklungspunkte.
 - **Stufe 2:** Die Trefferpunkte aus dieser Quelle werden mit 2 malgenommen. Der Nachteil bringt 500 Entwicklungspunkte.
 
-Je Gruppe gilt höchstens eine Stufe. Verschiedene Gruppen sind kombinierbar, zum Beispiel Feuerbeschwörung Stufe 2 zusammen mit Erdbeschwörung Stufe 1, solange sie nicht dieselbe Schadensinstanz treffen (siehe „Mehrere Faktoren“ unten).
+Je Gruppe gilt höchstens eine Stufe. Verschiedene Gruppen sind kombinierbar, zum Beispiel Feuer Stufe 2 zusammen mit Erde Stufe 1. Treffen mehrere auf denselben Schaden, zählt nur die stärkste.
 
 Der Faktor wirkt in Schritt 4 auf die Trefferpunkte, nach jeder Rüstungs- und Schildschicht. Die Rüstung wird weder multipliziert noch umgangen.
 
@@ -160,22 +174,21 @@ Die Bestandteile gehören zum Bündel und sind keine eigenen Einträge des Helde
 
 ## Mehrere Faktoren zusammen
 
-In Schritt 4 steht höchstens ein Faktor:
+Von allem, was einen Schaden senkt, zählt nur das Stärkste. Von allem, was ihn erhöht, zählt ebenfalls nur das Stärkste. Gleich ist dabei, woher es kommt. Die beiden Faktoren werden miteinander malgenommen. Das ist der Schadensfaktor. Fehlt eine Seite, zählt sie als mal 1.
 
-- Ein senkender Faktor (kleiner als 1) und ein erhöhender Faktor (größer als 1) treffen nie dieselbe Schadensinstanz. Sie schließen sich aus. Der Meister verhindert die Kombination, zum Beispiel Anfälligkeit gegen Feuerbeschwörung und Resistenz gegen Feuer gegen denselben Feuerzauber.
-- Treffen zwei senkende Faktoren denselben Wert, gilt nur der stärkere. Sie stapeln sich nicht. Steckt etwa die Feuer-Resistenz × 0,5 in der Astralen Abschottung und hat der Held zusätzlich einzeln die Resistenz gegen Feuer × 0,5, dann gegen einen Feuerzauber × 0,5, nicht × 0,25.
+Ein Resistenztrank ([[Alchemika]]) wirkt bei jedem Helden, auch bei einem anfälligen.
 
 Der Trefferzonen-Faktor in Schritt 6 ist die zweite Multiplikation und davon getrennt.
 
 ## Rundung
 
-Das Ergebnis jeder Multiplikation im Schadensablauf wird sofort gerundet, bevor der nächste Faktor folgt ([[Wuerfeln-und-Proben]]). Das heißt: eine Rundung nach dem Faktor in Schritt 4 und eine nach dem Trefferzonen-Faktor in Schritt 6. Je Schadensinstanz gibt es höchstens zwei Rundungen.
+Der Schadensfaktor selbst wird nicht gerundet. Der Schaden wird nach jeder Multiplikation im Schadensablauf sofort aufgerundet, bevor der nächste Faktor folgt ([[Wuerfeln-und-Proben]]). Das heißt: eine Rundung nach dem Faktor in Schritt 4 und eine nach dem Trefferzonen-Faktor in Schritt 6. Je Schadensinstanz gibt es höchstens zwei Rundungen.
 
 Auch die Halbierungen außerhalb des Schadens werden gerundet: die Erschwerung der Gegenproben bei der Resistenz gegen Beherrschung, der Heilbetrag bei der Resistenz gegen magische Heilung und Wirkung und Wirkungsdauer bei der Resistenz gegen Verzauberung.
 
 ## Beispiele
 
-**Anfälligkeit.** Ein Feuerball würfelt W8 und verursacht 8 Schadenspunkte. Das Ziel hat keinen magischen Schild, den Rüstungsschutz 2 und wird an der Brust getroffen (Trefferzonen-Faktor 1). Es hat die Anfälligkeit gegen Feuerbeschwörung Stufe 1 (Faktor 1,5), der Leberschutz ist 0.
+**Anfälligkeit.** Ein Feuerball würfelt W8 und verursacht 8 Schadenspunkte. Das Ziel hat keinen magischen Schild, den Rüstungsschutz 2 und wird an der Brust getroffen (Trefferzonen-Faktor 1). Es hat die Anfälligkeit gegen Feuer Stufe 1 (Faktor 1,5), der Leberschutz ist 0.
 
 - 8 − 2 = 6.
 - Schritt 4: 6 × 1,5 = 9. Das ist schon eine ganze Zahl, die Rundung ändert nichts.
@@ -186,6 +199,8 @@ Auch die Halbierungen außerhalb des Schadens werden gerundet: die Erschwerung d
 Der Wurf W8 selbst wird nie zu 2W8.
 
 **Resistenz.** Dasselbe Ziel hat statt der Anfälligkeit die Resistenz gegen Feuer (Faktor 0,5): 6 × 0,5 = 3, also 3 Trefferpunkte. Ein natürliches Lagerfeuer, das 5 Schadenspunkte macht, ergibt 5 − 0 = 5, dann 5 × 0,5 = 2,5, gerundet 3 Trefferpunkte. Die Resistenz greift auch ohne eine Magiequelle.
+
+**Anfälligkeit und Resistenztrank.** Der Held hat die Anfälligkeit gegen Feuer Stufe 1 (mal 1,5) und hat einen Resistenztrank mit dem Faktor 0,5 genommen. Eine Fackel trifft ihn mit der Trefferpunkte-Basis 6. Der Schadensfaktor ist 0,5 × 1,5 = 0,75. 6 × 0,75 = 4,5, aufgerundet 5 Trefferpunkte.
 
 **Zwei senkende Faktoren.** Der Held hat die Astrale Abschottung, die die Resistenz gegen Feuer enthält, und zusätzlich einzeln die Resistenz gegen Feuer. Ein Feuerzauber hat die Trefferpunkte-Basis 6. Beide Faktoren senken, es gilt nur der stärkere. Hier sind beide × 0,5. Ergebnis: 6 × 0,5 = 3, nicht 6 × 0,25 = 1,5.
 

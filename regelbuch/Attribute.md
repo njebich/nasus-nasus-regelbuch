@@ -118,12 +118,12 @@ Der Probenwert ist der Rohwert des Attributs:
 Probenwert = Attribut
 ```
 
-Weder eine Eigenschaft noch ein Eigenschaftsbonus, eine Fertigkeit oder eine Spezialisierung gehen ein. Auch eine Behinderung wird nicht abgezogen: Attributsproben sind gegen Behinderung immun. Eine weitere Sonderregel zur Erschwerung gibt es nicht. Eine äußere Erschwerung oder Erleichterung wird wie bei jeder Einfachen Probe verrechnet (siehe [[Behinderung-und-Erschwerung]]).
+Weder eine Eigenschaft noch ein Eigenschaftsbonus, eine Fertigkeit oder eine Spezialisierung gehen ein. Nichts erschwert eine Attributsprobe: keine Behinderung, keine Fähigkeit, kein Zauber, kein Zustand, kein Umstand und auch nicht der Meister. Sie kann nur erleichtert werden.
 
 Gewürfelt wird W30 − W12. Der Würfelwurf und die Auswertung folgen der allgemeinen Probe (siehe [[Wuerfeln-und-Proben]]):
 
 ```text
-Ergebnis = Differenz − Erschwerung
+Ergebnis = Differenz + Erleichterung
 ```
 
 Ein positives Ergebnis heißt geschafft, ein negatives gescheitert. Es ist eine Einzelprobe, keine Gegenprobe.
@@ -147,4 +147,4 @@ Ein Schütze zielt auf den Helden. Der Spieler würfelt eine Glücksprobe gegen 
 
 Die Spruchmagie verwendet Proben auf die Aura. Beim Zauber Subjektives Manaloch (Antimagie, Grad 6) verliert das Ziel sein gesamtes Mana, außer es besteht die Aura-Probe. Dann verliert es nur die Hälfte seines aktuellen Manas, aufgerundet. Beispiel: Bei 41 Mana sind es 21 Verlust, es bleiben 20. Diese Probe läuft als gewöhnliche Attributsprobe auf den Rohwert der Aura, ohne die Sonderregeln der Glücksprobe.
 
-Karma, Magie, Vitalität und Weisheit stehen ebenso als eigene Attributsprobe zur Verfügung. Ein Meister kann eine Erschwerung ansagen, etwa für eine erschwerte Glücksprobe. Das ist eine Entscheidung des Meisters im Einzelfall, keine feste Regel.
+Karma, Magie, Vitalität und Weisheit stehen ebenso als eigene Attributsprobe zur Verfügung.

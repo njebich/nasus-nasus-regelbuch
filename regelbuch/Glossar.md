@@ -100,6 +100,8 @@ Die Abkürzungen des Regelbuchs, alphabetisch. Jeder Eintrag sagt in einem Satz,
 
 **Pasch.** Der Wurf 0. Er ist immer ein Patzer. Siehe [[Wuerfeln-und-Proben]].
 
+**PH (Panzerhaut).** Ein eigener Rüstungsschutz ohne Lücke. Er wirkt bei jedem Treffer und kann nicht umgangen werden. Siehe [[Treffer-und-Schaden]].
+
 **PP (Pool-Punkte).** Der Vorrat an Zusatzpunkten einer Waffe, den der Held auf Attacke und Parade verteilt. Siehe [[Nahkampf]].
 
 **PPüber (überschüssige Pool-Punkte).** Pool-Punkte, die nicht auf die Werte verteilt sind. Sie fangen KBE und Erschwerung ab. Siehe [[Nahkampf]].

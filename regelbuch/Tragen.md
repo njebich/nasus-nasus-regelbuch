@@ -46,7 +46,21 @@ Der Faktor wirkt auf die Summe der beiden aufgerundeten Teile. Das Produkt wird 
 
 ## Boni auf das Gewicht
 
-**KI-Fähigkeit Kraftakt.** Jeder Punkt, den der Held in Kraftakt investiert hat ([[KI]]), erhöht das Gewicht um 8 kg. Der Bonus gilt für alle sieben Stufen zugleich und wird nach der Rundung addiert.
+**KI-Fähigkeit Kraftakt.** Jeder volle Punkt Erschwerung, mit dem der Held Kraftakt wirkt ([[KI]]), erhöht das Gewicht jeder Stufe:
+
+| Stufe | Bonus je Punkt |
+|---|---|
+| Keine Belastung | 2 kg |
+| Leicht Belastet | 3 kg |
+| Belastet | 5 kg |
+| Schwer Belastet | 8 kg |
+| Maximal Last | 15 kg |
+| Überlastet | 22 kg |
+| Gefahr Last | 30 kg |
+
+Der Bonus wird nach der Rundung addiert. Die Stärke, die Kraftakt zusätzlich verleiht, zählt hier nicht noch einmal mit.
+
+Ein Held mit Stärke 12 und Tragen 8 wirkt Kraftakt mit 3 Punkten Erschwerung. Die Stufe Belastet steigt von 46 kg um 3 mal 5 kg auf 61 kg.
 
 **Zauber „Körperliche Eigenschaft erhöhen“ und „Körperliche Eigenschaft senken“.** Wird bei diesen Zaubern die Stärke gewählt ([[Spruchmagie]]), erhöht oder senkt der Zauber die Stärke um das Doppelte des Attributs Magie des Zaubernden. Beim Senken sinkt die Stärke nie unter 1. Alle sieben Gewichte werden mit der so veränderten Stärke neu berechnet.
 
@@ -85,7 +99,17 @@ Der Held hat Stärke 12 und Tragen 8 und ihm fehlt eine Gliedmaße. In der Stufe
 
 ### Kraftakt
 
-Derselbe Held (Stärke 12, Tragen 8) hat 3 Punkte in Kraftakt. Das sind 3 × 8 = 24 kg mehr in jeder Stufe: „Keine Belastung“ 16 + 24 = 40 kg, „Gefahr Last“ 268 + 24 = 292 kg.
+Derselbe Held (Stärke 12, Tragen 8) wirkt Kraftakt mit 3 Punkten Erschwerung. Jede Stufe steigt um 3 mal ihren Bonus:
+
+| Stufe | Ohne Kraftakt | Mit Kraftakt |
+|---|---|---|
+| Keine Belastung | 16 kg | 22 kg |
+| Leicht Belastet | 26 kg | 35 kg |
+| Belastet | 46 kg | 61 kg |
+| Schwer Belastet | 76 kg | 100 kg |
+| Maximal Last | 134 kg | 179 kg |
+| Überlastet | 196 kg | 262 kg |
+| Gefahr Last | 268 kg | 358 kg |
 
 ### Zauber auf die Stärke
 

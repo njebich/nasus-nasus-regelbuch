@@ -118,7 +118,7 @@ Die Attacke gibt bei gAT 1 Punkt, bei mAT 2 und bei fAT 3 Punkte. Der Held verte
 | gegnerische nPA : 2 | 1 | Die nPA des Gegners wird halbiert |
 | gegnerische Paradeklasse −1 | 2 | Die Klasse der Parade ([[Glossar#PA|PA]]) des Gegners sinkt um 1 |
 | Doppelschlag | 2 | Eine zweite Attacke mit normalem Schaden |
-| Rüstungsignorierend | 1 | Die Rüstung wird ignoriert. Nur mit dem Talent Meuchler, ab gAT, nur mit Messern, Dolchen und Fechtwaffen |
+| Rüstungsignorierend | 1 | Der Rüstungsschutz (RS) wird ignoriert. Nur mit dem Talent Meuchler, ab gAT, nur mit Messern, Dolchen und Fechtwaffen |
 
 Der höchste Würfel ist der Würfel der Schadensformel mit den meisten Seiten. Er wird einmal zusätzlich gewürfelt und addiert. Bei W6 + W4 ist es der W6, bei W6 + W6 ein W6.
 
@@ -135,7 +135,7 @@ Beide Attacken haben bei gutem oder besserem Ergebnis eine eigene Bonusauswahl. 
 Das Talent [[Kampf-Talente|Meuchler]] gilt nur mit Messern, Dolchen und Fechtwaffen.
 
 - **Im normalen Nahkampf** bekommt der Held die zusätzliche Zeile „Rüstungsignorierend“ für 1 Punkt, ab gAT. Wählt er sie bei mAT oder fAT, darf er „Schadenspunkte + höchster Würfel“, „Schadenspunkte × 2“ und „Schadenspunkte × 3“ nicht dazunehmen.
-- **Bei einer unbemerkten Attacke** hat das Ziel seine Gefahreninstinkt-Probe nicht geschafft. Die Schadenspunkte werden verdoppelt. Bei einer guten oder besseren Attacke wird außerdem die Rüstung ignoriert. Die Punkte der Bonusauswahl kommen dazu, auch für die Faktor-Zeilen. Der Ausschluss aus dem normalen Nahkampf gilt hier nicht.
+- **Bei einer unbemerkten Attacke** hat das Ziel seine Gefahreninstinkt-Probe nicht geschafft. Die Schadenspunkte werden verdoppelt. Bei einer guten oder besseren Attacke wird außerdem der Rüstungsschutz ignoriert. Magischer Schutz, Panzerhaut und Leberschutz wirken weiter. Die Punkte der Bonusauswahl kommen dazu, auch für die Faktor-Zeilen. Der Ausschluss aus dem normalen Nahkampf gilt hier nicht.
 
 Das Talent [[Kampf-Talente|Zerschmettern]] verdreifacht die Schadenspunkte. Der Faktor wird mit den gewählten Faktor-Zeilen malgenommen.
 
@@ -205,7 +205,7 @@ In allen Beispielen würfelt der Held 10 Schadenspunkte.
 - **Meisterliche Attacke.** Der Held nimmt „Schadenspunkte + höchster Würfel“ (1) und „gegnerische nPA : 2“ (1). Das sind 2 Punkte, die Wahl ist möglich.
 - **Fröhliche Attacke.** „Schadenspunkte × 2“ (2) und 3 Trefferzonen-Rerolls (1) ergeben 3 Punkte und sind möglich. Dreimal 3 Trefferzonen-Rerolls (3) sind ebenfalls möglich. „Schadenspunkte × 2“ und Doppelschlag kosten 4 Punkte und sind nicht möglich. „Schadenspunkte × 2“ zusammen mit „Schadenspunkte + höchster Würfel“ ist nicht möglich, weil der Zuschlag sich mit keinem Faktor verbindet.
 - **Zerschmettern bei meisterlicher Attacke mit „Schadenspunkte × 2“.** 10 × 3 × 2 = 60 Schadenspunkte.
-- **Meuchler, unbemerkt, meisterliche Attacke mit „Schadenspunkte × 2“.** 10 × 2 × 2 = 40 Schadenspunkte, und die Rüstung wird ignoriert.
+- **Meuchler, unbemerkt, meisterliche Attacke mit „Schadenspunkte × 2“.** 10 × 2 × 2 = 40 Schadenspunkte, und der Rüstungsschutz wird ignoriert.
 - **Meuchler im normalen Nahkampf, meisterliche Attacke.** „Rüstungsignorierend“ (1) und 3 Trefferzonen-Rerolls (1) ergeben 2 Punkte und sind möglich. Mit „Schadenspunkte × 2“ geht „Rüstungsignorierend“ nicht zusammen.
 - **Zauber, meisterlicher Erfolg.** „Zauber kopieren“ (1) und doppelte Wirkung für eine der beiden Wirkungen (1) ergeben 2 Punkte.
 - **Zauber, fröhlicher Erfolg.** Doppelte Wirkung, doppelte Reichweite und doppelte Wirkungsdauer kosten je 1 Punkt, zusammen 3.

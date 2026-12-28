@@ -8,6 +8,10 @@ status: entwurf
 
 Der Held erholt sich von selbst. Sein Mana kommt jede Stunde ein Stück zurück. Nach einer langen Schlafphase würfelt er außerdem, wie viel Mana, Gesundheit und Lebensenergie der Trefferzonen ([[Glossar#LE|LE]]) er zurückbekommt. Wie gut die Rast ist, bestimmt die Regenerationsstufe ([[Glossar#Registufe|Registufe]]), die der Meister festlegt.
 
+## Befristet erhöhte Höchstwerte
+
+Mana, Gesundheit und jeder andere Vorrat mit Höchstwert folgen derselben Regel: Erhöht eine befristete Wirkung den Höchstwert, steigt der aktuelle Stand um denselben Betrag. Sinkt der Höchstwert wieder, verfällt nur, was darüber liegt.
+
 ## Mana pro Stunde
 
 Das Mana des Helden regeneriert pro Stunde:

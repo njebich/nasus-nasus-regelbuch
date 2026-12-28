@@ -272,11 +272,11 @@ Der Zauberer opfert freiwillig Gesundheit und hebt damit die Schwelle des guten 
 
 Der Held greift mit Messer, Dolch oder Fechtwaffe aus dem Hinterhalt an und umgeht die Rüstung. Das Talent schaltet zwei Fähigkeiten frei, die unbemerkte Attacke und die Attacke im normalen Nahkampf. Beide gelten nur mit den Spezialisierungen Messer, Dolche und Fechtwaffen. Beide wirken über die Bonusauswahl der Attacke ([[Wuerfeln-und-Proben]]).
 
-**Unbemerkte Attacke.** Hat das Ziel die Probe auf Gefahreninstinkt nicht geschafft (zum Einfluss von Schleichen und Verstecken auf diese Probe siehe [[Kampfrunde-Aktionen-Initiative-und-Sicht]]), richtet die Attacke doppelten Schaden an: Die Schadenspunkte werden mit 2 malgenommen. Bei einem guten oder besseren Erfolg ignoriert sie zusätzlich die Rüstung. Das Bonusbudget der Erfolgsstufe gilt zusätzlich, einschließlich der Zeilen für Schadensfaktoren. Der Ausschluss aus dem normalen Nahkampf (siehe unten) gilt hier nicht.
+**Unbemerkte Attacke.** Hat das Ziel die Probe auf Gefahreninstinkt nicht geschafft (zum Einfluss von Schleichen und Verstecken auf diese Probe siehe [[Kampfrunde-Aktionen-Initiative-und-Sicht]]), richtet die Attacke doppelten Schaden an: Die Schadenspunkte werden mit 2 malgenommen. Bei einem guten oder besseren Erfolg ignoriert sie zusätzlich den Rüstungsschutz (RS), auch den natürlichen wie Hornplatten oder Chitin. Magischer Schutz, Panzerhaut und Leberschutz wirken weiter. Das Bonusbudget der Erfolgsstufe gilt zusätzlich, einschließlich der Zeilen für Schadensfaktoren. Der Ausschluss aus dem normalen Nahkampf (siehe unten) gilt hier nicht.
 
-**Normaler Nahkampf.** Bei einem guten oder besseren Erfolg kann der Held für einen Bonuspunkt die Zusatzzeile „Rüstungsignorierend“ wählen. Bei einem meisterlichen oder besseren Erfolg schließt diese Wahl drei Zeilen aus: „Schadenspunkte + höchster Würfel“, „Schadenspunkte × 2“ und „Schadenspunkte × 3“.
+**Normaler Nahkampf.** Bei einem guten oder besseren Erfolg kann der Held für einen Bonuspunkt die Zusatzzeile „Rüstungsignorierend“ wählen. Damit fällt nur der Rüstungsschutz weg. Magischer Schutz, Panzerhaut und Leberschutz wirken weiter. Bei einem meisterlichen oder besseren Erfolg schließt diese Wahl drei Zeilen aus: „Schadenspunkte + höchster Würfel“, „Schadenspunkte × 2“ und „Schadenspunkte × 3“.
 
 Beispiele:
 
-- Unbemerkte Attacke als mAT, der Held wählt die Menüzeile „Schadenspunkte × 2“. Bei 10 Schadenspunkten sind es 10 × 2 × 2 = 40, und die Rüstung wird ignoriert.
+- Unbemerkte Attacke als mAT, der Held wählt die Menüzeile „Schadenspunkte × 2“. Bei 10 Schadenspunkten sind es 10 × 2 × 2 = 40, und der Rüstungsschutz wird ignoriert.
 - Normaler Nahkampf, mAT: Der Held wählt „Rüstungsignorierend“ (1 Punkt) und 3 Trefferzonen-Rerolls (1 Punkt), zusammen 2 Punkte. Bei einer mAT stehen 2 Bonuspunkte zur Verfügung, die Wahl ist also zulässig. Mit „Schadenspunkte × 2“ zusammen wäre es nicht zulässig.

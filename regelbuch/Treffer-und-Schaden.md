@@ -204,13 +204,13 @@ Aus den Schadenspunkten (SP) einer Angriffsprobe werden die Trefferpunkte (TP), 
 
 1. **Schadenspunkte.** Eine erfolgreiche Angriffsprobe ergibt Schadenspunkte: gewürfelter Schaden plus Bonus.
 2. **Magischer Schild.** Ist ein magischer Schild vorhanden, verringert sein eigener Rüstungsschutz (RS) die Schadenspunkte.
-3. **Rüstungsschutz.** Die verbleibenden Schadenspunkte werden gegen den gesamten Rüstungsschutz verrechnet. Natürliche, magische und getragene Rüstung addieren sich, ebenso ein getragener Schild.
-4. **Resistenz oder Anfälligkeit.** Die Resistenz verringert den Wert, die Anfälligkeit vervielfacht ihn ([[Anfaelligkeit-und-Resistenz]]). Hier werden aus den Schadenspunkten die Trefferpunkte. Jede Multiplikation wirkt nur auf Trefferpunkte, nie auf rohe Schadenspunkte. Das Ergebnis wird sofort aufgerundet.
+3. **Rüstungsschutz.** Die verbleibenden Schadenspunkte werden gegen den gesamten Rüstungsschutz verrechnet. Natürliche, magische und getragene Rüstung addieren sich, ebenso ein getragener Schild. Danach kommt die Panzerhaut (PH). Sie ist ein eigener Rüstungsschutz ohne Lücke: Sie wirkt bei jedem Treffer und kann nicht umgangen werden. Sie zählt auf jeder Trefferzone voll, auch dort, wo der Rüstungsschutz nur halb zählt, und sie schützt auch die Augen. Rüstungsbrechende Waffen wirken zuerst auf den Rüstungsschutz, der Rest auf die Panzerhaut. Die Panzerhaut geben die KI-Fähigkeiten Steinhaut und KI-Schutz (dieser nur auf der gewählten Zone), der Zauber Eisenhaut, der Steinhaut-, Eisenhaut- und Stahlhauttrank, die Adamanthaut und das Wunder Heilige Rüstung.
+4. **Resistenz und Anfälligkeit.** Die Resistenz verringert den Wert, die Anfälligkeit vervielfacht ihn. Beide zusammen ergeben den Schadensfaktor ([[Anfaelligkeit-und-Resistenz]]). Hier werden aus den Schadenspunkten die Trefferpunkte. Jede Multiplikation wirkt nur auf Trefferpunkte, nie auf rohe Schadenspunkte. Das Ergebnis wird sofort aufgerundet.
 5. **Leberschutz.** Der Leberschutz ist ein Puffer aus Trefferpunkten. Er muss ganz verbraucht sein, bevor eine Trefferzone selbst Schaden nimmt. Reicht er nicht aus, geht der überschießende Betrag im selben Treffer an die getroffene Trefferzone.
 6. **Faktor der Zone.** Der Wert, der nach dem Leberschutz bleibt, wird mit dem eigenen Faktor der getroffenen Zone malgenommen (Trefferpunkte × 2 bei Auge, Ellenbogen und Knie). Das Ergebnis wird sofort aufgerundet.
 7. **Lebensenergie.** Der so ermittelte Wert wird auf die Lebensenergie der getroffenen Zonengruppe angewendet. Übersteigt er die verbleibende Lebensenergie, wird der Überschuss weitergeleitet.
 
-An Schritt 4 steht höchstens ein Faktor. Ein verringernder und ein vervielfachender Faktor treffen nie denselben Schaden. Treffen zwei verringernde Faktoren denselben Wert, gilt der stärkere allein. So gibt es höchstens zwei Aufrundungen je Schaden: nach Schritt 4 und nach Schritt 6.
+An Schritt 4 steht nur der Schadensfaktor. Von allen verringernden Faktoren zählt der stärkste, von allen vervielfachenden ebenfalls, und die beiden werden miteinander malgenommen. So gibt es höchstens zwei Aufrundungen je Schaden: nach Schritt 4 und nach Schritt 6.
 
 ### Der Leberschutz
 

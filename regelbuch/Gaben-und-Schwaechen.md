@@ -137,7 +137,7 @@ Jede Grundfertigkeits- und WHK-Probe, deren gewählte Eigenschaft körperlich is
 
 ### Träge Reflexe
 
-Der Held hat eine Erschwerung von 1 auf die Ausweichen-Probe ([[Glossar#AW|AW]]) und auf die Glück-Probe bei Fernkampf-Gegenproben.
+Der Held hat eine Erschwerung von 1 auf die Ausweichen-Probe ([[Glossar#AW|AW]]).
 
 ## Beispiele zu den besonderen Fähigkeiten
 
