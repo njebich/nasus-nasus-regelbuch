@@ -241,7 +241,7 @@ Wie Deckung gegen die Zauberformen der Element-Kampfmagie zählt, hängt von der
 
 Das Antimagische Feld ist ein Zauber der Antimagie, Grad 6, anhaltend, in Form einer Kugel mit dem Radius von Macht Metern. Im Feld wirken drei Effekte zugleich:
 
-- **Schaden an Magiekorpi.** Jeder Magiekorpus im Feld erleidet Macht Schaden je Kampfrunde. Das trifft nur stehende und anhaltende Magiekorpi: die Zauberformen Wand und Aura und beschworene Kreaturen aus Magiekorpus. Ein beschworenes Geschoss wie Ball, Bolzen, Strahl oder Blitz fliegt nur einen Augenblick durch das Feld und erleidet diesen Schaden nicht. Für Geschosse zählt allein der dritte Effekt, es gibt keinen doppelten Effekt.
+- **Schaden an Barrieren und Magiekonstrukten.** Jede Barriere und jedes [[Kreaturen-im-Kampf|Magiekonstrukt]] im Feld erleidet Macht Schaden je Kampfrunde, auch wenn es sich bewegt. Alles andere erleidet diesen Schaden nicht, auch kein beschworenes Geschoss wie Ball, Bolzen, Strahl oder Blitz.
 - **Erschwerte Zauberprobe.** Alle Schulen werden beim Zaubern erschwert, bei Zauberstufe 1 um Magie, bei Stufe 2 um Magie mal 2 und bei Stufe 3 um Magie mal 4 ([[Spruchmagie]]).
 - **Halbierte Wirkung.** Die Wirkung eines Zaubers wird an der Quelle halbiert, bevor die normale Auflösung beginnt (Verteidigung, Deckung, Rüstungsschutz). Halbiert wird die Kennzahl der Wirkung: Schaden, aber auch Dauer, Radius oder jede andere Größe. Maßgeblich ist, dass die Wirkung im Feld eintritt, also das Ziel im Feld steht. Wo der Zauberer steht, ist gleichgültig.
 
@@ -284,4 +284,4 @@ Es gibt keinen reaktiven Gegenzauber. Die Zauber der Antimagie, die Magie bekäm
 - **Das Wunschziel ist am Beginn der Effektdauer weg, ein anderes gültiges Ziel ist in Reichweite und Sicht.** Der Magus darf den Zauber auf das andere Ziel richten, wenn nötig mit einer zulässigen Drehung.
 - **Der Magus wird während der VD getroffen.** Der Schaden gilt normal. Ob die Vorbereitung bei verlorener Konzentration abbricht oder nur pausiert, regelt der Mentale Fokus ([[Magie-Wirkungsdauer-und-Konzentration]]).
 - **Ein Ziel der Art „Aura“ wurde in dieser Kampfrunde gesehen und steht jetzt in Volldeckung.** Ein einmaliger oder anhaltender Zauber wird vollendet und trifft die Deckung, jede getroffene Zone trägt den Deckungs-RS. Ein bipolarer Zauber kann nicht vollendet werden, wenn die Aura jetzt gar nicht sichtbar ist. Der Blitz dagegen wirkt, sobald die Aura sichtbar ist. Führt ein Weg an der Deckung vorbei, gibt es keinen Deckungs-RS.
-- **Das Ziel steht im Antimagischen Feld.** Die Wirkung wird an der Quelle halbiert, bevor Verteidigung, Deckung und Rüstungsschutz gerechnet werden. Ein Geschoss, das durch das Feld fliegt, nimmt keinen zusätzlichen Magiekorpus-Schaden.
+- **Das Ziel steht im Antimagischen Feld.** Die Wirkung wird an der Quelle halbiert, bevor Verteidigung, Deckung und Rüstungsschutz gerechnet werden. Ein Geschoss, das durch das Feld fliegt, erleidet keinen Feldschaden.
