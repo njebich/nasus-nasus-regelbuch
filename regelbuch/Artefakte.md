@@ -1,6 +1,6 @@
 ---
 title: Artefakte
-aliases: [Artefakte, Artefakt, Seelenstein, Zaubergrad, Wirkungsgrad, Artefakt-Grad, Auslösewort, Einmaliges Artefakt, Permanentes Artefakt, Attributs-Artefakt, Weihegrad, geweiht, heilig, rein, Artefakt stören, Manaloch, Aura entkernen]
+aliases: [Artefakte, Artefakt, Seelenstein, Zaubergrad, Wirkungsgrad, Artefakt-Grad, Auslösewort, Einmaliges Artefakt, Permanentes Artefakt, Attributs-Artefakt, Weihegrad, geweiht, heilig, rein, Reliquie, Artefakt stören, Manaloch, Aura entkernen]
 status: entwurf
 ---
 
@@ -42,7 +42,7 @@ Ein Artefakt wirkt entweder auf den Gegenstand selbst oder auf die Aura des Trä
 
 Jedes Artefakt hat drei Grade:
 
-- **Zaubergrad:** der Grad des Zaubers, der in das Artefakt gebannt ist. Er liegt zwischen 1 und 7. Die göttlichen Attributs-Artefakte haben den Zaubergrad 10. Ein Zaubergrad über 7 ist göttlich und dem Meister vorbehalten. Er ist höchstens 11.
+- **Zaubergrad:** der Grad des Zaubers, der in das Artefakt gebannt ist. Er liegt zwischen 1 und 7. Die Attributs-Artefakte haben den Zaubergrad 10. Ein Zaubergrad über 7 ist göttlich und dem Meister vorbehalten. Er ist höchstens 11.
 - **Wirkungsgrad:** die Stufe von 1 bis 7, die bei der Herstellung frei gewählt wird. Er bestimmt, wie stark das Artefakt wirkt und was es kostet. Er darf unter dem Zaubergrad liegen. Bei Attributs-Artefakten reicht er von 1 bis 3 und ist der Bonus auf das Attribut, +1 bis +3.
 - **Artefakt-Grad:** der höhere von Zaubergrad und Wirkungsgrad. Er bestimmt, wie schwer Antimagie das Artefakt erreicht und wie viele Sekunden zwischen Auslösen und Wirkung vergehen.
 
@@ -116,6 +116,8 @@ Ein Zauber, der die Bedingungen erfüllt, ist außerdem ausgeschlossen, wenn ein
 Ein Zauber wird nur mit einer Begründung ausgeschlossen. Das gilt auch für neue Zauber.
 
 Das Artefakt „Warp“ bindet einen bipolaren Zauber. Es ist die einzige Ausnahme von der dritten Bedingung. Seine Verfügbarkeit steht auf allen sieben Graden auf „Meister“.
+
+Ein Gegenstand, in den entgegen den Regeln dieses Abschnitts ein Zauber gebannt ist, ist eine heilige [[#Weihegrade|Reliquie]]. Das gilt auch für „Warp“.
 
 ## Ein Artefakt auslösen
 
@@ -196,7 +198,7 @@ Ein zerstörtes einmaliges Artefakt verliert sein Mana und alle Zauberwirkungen.
 
 „Artefakt stören“ kann ein permanentes Artefakt auch zerstören, statt es zu deaktivieren. Das kostet das Fünffache des Manas, das in das Artefakt gebunden ist.
 
-Ein deaktiviertes permanentes Artefakt wirkt bis zum nächsten magischen Tag nicht. Dann kann der gebundene Zauber wieder aktiviert werden. Das gilt auch für Wirkungen, bei denen der Besitz genügt, etwa den Bonus eines Attributs-Artefakts.
+Ein deaktiviertes permanentes Artefakt wirkt bis zum nächsten magischen Tag nicht. Dann kann der gebundene Zauber wieder aktiviert werden. Das gilt auch für Wirkungen, bei denen der Besitz genügt, etwa den Bonus eines Eigenschafts-Artefakts. Sakrales erreicht keiner dieser Zauber, siehe unten.
 
 Wirken mehrere dieser Zauber zugleich auf dasselbe Artefakt, zählen der höchste Grad und die längste Dauer. Sie addieren sich nicht.
 
@@ -204,13 +206,12 @@ Wirken mehrere dieser Zauber zugleich auf dasselbe Artefakt, zählen der höchst
 
 „Artefakt analysieren“ (Grad 1, Ziel 1 Artefakt) unterbricht nichts. Der Zauber erkennt den gebundenen Zauber vollständig, wenn dessen Grad höchstens Weisheit + 3 beträgt. Darüber erkennt er nur Schule und Grad. Ein folgender Zauber aus der Tabelle oben ist danach erleichtert: um Weisheit + 2, wenn der Grad höchstens Weisheit + 3 beträgt, sonst um Weisheit + 1.
 
-### Göttliche Artefakte
+### Reliquien und Antimagie
 
-Ein göttliches Attributs-Artefakt hat den Artefakt-Grad 10.
+Magie berührt Sakrales nicht. Sie kann es weder aufheben noch unterbrechen, abschwächen, abfangen oder spiegeln.
 
-- „Artefakt stören“ erreicht es erst ab Weisheit 7, „Subjektives Manaloch“ erst ab Weisheit 9.
-- „Aura entkernen“ und „Manaloch“ wirken auch gegen göttliche Artefakte. Sie setzen die Wirkung aber nur bis zum nächsten magischen Tag aus.
-- Kein einfacher Zauber zerstört ein göttliches Artefakt. Das gilt auch für die Zerstörung durch „Artefakt stören“ mit dem fünffachen Mana.
+- Bei Attributs-Artefakten und bei Gegenständen mit einem regelwidrig gebannten Zauber, etwa „Warp“, sind Gegenstand und Wirkung sakral. Kein Zauber dieses Abschnitts erreicht sie.
+- Bei jeder anderen Reliquie ist die Weihe sakral. Ein zusätzlich gebundener Zauber, der den Artefaktregeln entspricht, bleibt magisch und kann unterbrochen werden.
 
 ### Zauber, die Wirkungen von der Aura entfernen
 
@@ -221,8 +222,6 @@ Die Wirkung eines Artefakts auf die Aura des Trägers zählt als Zauber auf der 
 | Magische Reinigung | 2 | Weisheit + 3 | beendet eine gewählte gebundene Wirkung; das permanente Artefakt ist bis zum nächsten magischen Tag deaktiviert |
 | Magische Bresche | 4 | Weisheit + 1 | bricht alle gebundenen Wirkungen auf der Aura, mit derselben Folge |
 
-Ein göttliches Artefakt erreicht „Magische Reinigung“ erst ab Weisheit 7, „Magische Bresche“ erst ab Weisheit 9. Beide zerstören es nie.
-
 ### Spiegeltrick
 
 „Spiegeltrick“ (Grad 7) wirft einen eingehenden Zauber zurück. Außer Klinge und Pfeil wirkt kein Artefakt außerhalb der Aura des Trägers, und Klinge und Pfeil lassen sich nicht zurückwerfen. „Spiegeltrick“ hat deshalb keine Wirkung auf Artefakte.
@@ -232,7 +231,7 @@ Ein göttliches Artefakt erreicht „Magische Reinigung“ erst ab Weisheit 7, �
 Vier Zauber wirken nur auf Zauber, die zu einer Schule der Spruchmagie gehören: „Schule erschweren“ (Grad 3), „Schule hemmen“ (Grad 5, −25 % oder −50 % in der Zone), „Schutz vor Schule“ (Grad 6, persönliche Immunität) und „Antimagisches Feld“ (Grad 6, halbiert Zauberwirkungen in der Zone). Auf göttliche Zauber, also [[Wunder]] und Zauber ohne Schule, wirken sie nicht.
 
 - Die Wirkung eines gewöhnlichen Artefakts gehört zur Schule des gebundenen Zaubers. „Schule hemmen“, „Schutz vor Schule“ und „Antimagisches Feld“ erreichen sie, wenn die Schule passt.
-- Der Bonus eines göttlichen Attributs-Artefakts ist ein göttlicher Zauber. Keiner der vier Zauber erfasst ihn.
+- Der Bonus eines Attributs-Artefakts ist sakral. Keiner der vier Zauber erfasst ihn.
 - „Schule erschweren“ trifft nur das Wirken von Zaubern in der Zone.
 - „Antimagisches Feld“ hemmt auch Zauber, die schon wirken, solange das Ziel oder die Wirkung in der Zone ist. Das schließt eine schon aktive Artefakt-Wirkung ein, die zu einer Schule gehört.
 
@@ -241,6 +240,8 @@ Vier Zauber wirken nur auf Zauber, die zu einer Schule der Spruchmagie gehören:
 Ein Weihegrad ist eine göttliche Prägung eines unbelebten Gegenstands. Jeder Gegenstand kann einen Weihegrad tragen: eine Waffe, eine Rüstung, ein Schmuckstück, ein Löffel. Der Weihegrad ist unabhängig davon, ob der Gegenstand magisch ist und ob eine Zauberwirkung in ihn gebunden ist. Ein Gegenstand kann zugleich ein Artefakt und geweiht sein.
 
 Es gibt drei Weihegrade. Ein Gegenstand hat höchstens einen davon. Ohne Weihe hat er keinen.
+
+Ein Gegenstand mit Weihegrad ist eine **Reliquie**, auch wenn er die Weihe durch ein Wunder oder nur auf Zeit hat. Dazu gehören die sechs Attributs-Artefakte. Auch ein Gegenstand, in den entgegen den Artefaktregeln ein Zauber gebannt ist, ob einmalig oder permanent, ist eine heilige Reliquie.
 
 | Weihegrad | entsteht durch |
 |---|---|
@@ -294,9 +295,9 @@ Eine reine Waffe kann Götter verletzen. Sie stammt aus derselben Machtstufe wie
 
 ### Weihe und Antimagie
 
-Die Wirkungen des Weihegrads gehören zum Gegenstand selbst. Nach „Aura entkernen“ oder „Manaloch“ fallen sie nur für den Bruchteil einer Sekunde aus und kehren sofort zurück.
+Die Weihe ist sakral. Keine Antimagie lässt sie ausfallen, auch nicht „Aura entkernen“ oder „Manaloch“.
 
-Eine Zauberwirkung, die in denselben Gegenstand gebunden ist, folgt dagegen den Regeln für Artefakte. Ein Attributs-Artefakt hat beides: Seine Weihe wirkt sofort weiter, sein Bonus auf das Attribut ist bis zum nächsten magischen Tag deaktiviert.
+Ein Zauber, der nach den Artefaktregeln in denselben Gegenstand gebunden ist, folgt dagegen den Regeln für Artefakte: Im „Manaloch“ hört die Verzauberung einer geweihten Waffe auf, ihre Weihe bleibt.
 
 ### Entzaubern und opfern
 
@@ -318,6 +319,6 @@ Weihwasser entsteht durch das Wunder „Wasser weihen“ und hat keinen Weihegra
 
 ## Beispiele
 
-- **Warp mit kleinem Wirkungsgrad.** Ein Artefakt „Warp“ hat den Zaubergrad 5. Der Magier stellt es mit Wirkungsgrad 1 her. Der Artefakt-Grad ist 5. Das Artefakt wirkt schwach, denn seine Reichweite hängt am Wirkungsgrad. Antimagie muss aber Grad 5 erreichen, und zwischen Auslösewort und Wirkung vergehen 5 Sekunden.
+- **Warp mit kleinem Wirkungsgrad.** Ein Artefakt „Warp“ hat den Zaubergrad 5. Der Magier stellt es mit Wirkungsgrad 1 her. Der Artefakt-Grad ist 5. Das Artefakt wirkt schwach, denn seine Reichweite hängt am Wirkungsgrad. Zwischen Auslösewort und Wirkung vergehen 5 Sekunden. Weil „Warp“ gegen die Artefaktregeln gebannt ist, erreicht Antimagie es nicht.
 - **Attributs-Artefakt.** Ein Attributs-Artefakt hat den Zaubergrad 10 und einen Wirkungsgrad von 1 bis 3. Der Artefakt-Grad ist 10.
-- **Manaloch gegen ein Attributs-Artefakt.** Der Träger eines Attributs-Artefakts gerät in ein „Manaloch“. Der Bonus auf das Attribut fällt bis zum nächsten magischen Tag weg. Das Artefakt bleibt heilig: Es lässt sich nicht entzaubern, und ein Schlag damit verursacht gegen einen Untoten weiter den fünffachen Schaden.
+- **Manaloch gegen ein Attributs-Artefakt.** Der Träger eines Attributs-Artefakts gerät in ein „Manaloch“. Der Bonus auf das Attribut bleibt, denn das Artefakt und seine Wirkung sind sakral.

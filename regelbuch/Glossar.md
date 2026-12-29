@@ -112,6 +112,8 @@ Die Abkürzungen des Regelbuchs, alphabetisch. Jeder Eintrag sagt in einem Satz,
 
 **Registufe (Regenerationsstufe).** Die Stufe, die der Meister für einen Ruheabschnitt festlegt. Sie bestimmt den Würfel des Schlafwurfs. Siehe [[Gesundheit-und-Mana-Regeneration#Die Registufe|Die Registufe]].
 
+**Reliquie.** Ein geweihter, heiliger oder reiner Gegenstand. Siehe [[Artefakte#Weihegrade|Weihegrade]].
+
 **RH (Rüstungshinderlichkeit).** Eine eigene Größe der Rüstung. Sie ist nicht dasselbe wie die Waffenklasse. Siehe Waffenklasse.
 
 **RHg (Rüstungshinderlichkeit gesamt).** Die Summe der Rüstungshinderlichkeit (RH). Siehe [[Ruestung]].

@@ -87,9 +87,9 @@ KI, Psi und Spruchmagie setzen voraus, dass sowohl die gekaufte Magie als auch d
 
 Die Erschaffung eines Spielercharakters schlägt für Glück den Wert 1 vor und füllt ihn vor. Das ist kein Mindestwert und keine Gratisgabe: Die 80 EP für den Wert 1 zählen wie jeder Kauf, und der Spieler darf Glück auf 0 senken. Für die anderen vier gekauften Attribute gibt es keinen Vorschlag.
 
-## Magische und göttliche Erhöhungen
+## Sakrale Erhöhungen
 
-Wirken mehrere magische oder göttliche Erhöhungen gleichzeitig auf dasselbe Attribut, zählt nur die höchste positive. Alle diese Erhöhungen teilen sich eine Stapelungsgruppe. Attributs-Artefakte gelten als göttlich (siehe [[Artefakte]]).
+Wirken mehrere sakrale Erhöhungen gleichzeitig auf dasselbe Attribut, zählt nur die höchste. Attributs-Artefakte sind sakral (siehe [[Artefakte]]).
 
 Eine solche Erhöhung wirkt in Formeln, aber nicht in den Regelgrenzen:
 

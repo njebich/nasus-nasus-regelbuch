@@ -172,7 +172,7 @@ Mit Kreis 3 steigt der Deckel auf 9. Der Held muss deswegen nicht nachsteigern. 
 
 ### Was der Deckel beschränkt
 
-Der Deckel beschränkt nur den gekauften Wert und das Maximum. Magische und göttliche Erhöhungen durch Formel wirken auf eine Eigenschaft mit Schlechter Eigenschaft genauso wie auf jede andere: Zauber, Artefakte und Segen können den wirksamen Wert vorübergehend über 7 oder 9 heben. Der Eigenschaftsbonus (siehe [[Eigenschaften]]) rechnet mit dem wirksamen Wert.
+Der Deckel beschränkt nur den gekauften Wert und das Maximum. Magische und sakrale Erhöhungen durch Formel wirken auf eine Eigenschaft mit Schlechter Eigenschaft genauso wie auf jede andere: Zauber, Artefakte und Segen können den wirksamen Wert vorübergehend über 7 oder 9 heben. Der Eigenschaftsbonus (siehe [[Eigenschaften]]) rechnet mit dem wirksamen Wert.
 
 Das Talent, das das Maximum dieser Eigenschaft anhebt (6 TaP, ab Kreis 3, siehe [[Talente-die-Maxima-anheben]]), kann der Held für diese Eigenschaft nicht kaufen, solange er den Nachteil trägt.
 

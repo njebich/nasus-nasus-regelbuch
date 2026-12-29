@@ -99,15 +99,15 @@ Trägt der Held für eine Eigenschaft den Nachteil Schlechte Eigenschaft, ist da
 
 Der Nachteil Schlechte Eigenschaft ersetzt das Maximum der Eigenschaft durch einen festen Deckel: 7 unter Kreis 3, 9 ab Kreis 3. Das Erschaffungsminimum des Volkes bleibt wirksam, wird aber nach oben auf den Deckel begrenzt. Der Erschaffungswert liegt dann zwischen dem kleineren von Minimum und Deckel und dem Deckel. Bei einem NSC mit hohem Minimum ist der Deckel deshalb der verbindliche Zielwert. Alle Einzelheiten stehen im Kapitel [[Gaben-und-Schwaechen]].
 
-Der Deckel beschränkt nur den Kauf, das reguläre Maximum und das Talent. Magische oder göttliche Erhöhungen, die nur in Formeln wirken, bleiben davon unberührt.
+Der Deckel beschränkt nur den Kauf, das reguläre Maximum und das Talent. Magische und sakrale Erhöhungen, die nur in Formeln wirken, bleiben davon unberührt.
 
-## Magische und göttliche Erhöhungen
+## Magische und sakrale Erhöhungen
 
-Wirken mehrere magische oder göttliche Erhöhungen gleichzeitig auf dieselbe Eigenschaft, zählt nur die höchste einzelne. Sie teilen sich eine Stapelungsgruppe.
+Von mehreren magischen Erhöhungen derselben Eigenschaft zählt nur die höchste, ebenso von mehreren sakralen. Die höchste magische und die höchste sakrale werden addiert.
 
 Eine solche Erhöhung wirkt in Formeln, aber nicht in den Regelgrenzen:
 
-- Formeln verwenden den gekauften Wert plus die höchste anwendbare Erhöhung.
+- Formeln verwenden den gekauften Wert plus diese Erhöhungen.
 - Voraussetzungen, Maxima, Zugangsschwellen und andere Regelgrenzen verwenden den gekauften Wert ohne Erhöhung.
 
 Die Erhöhung ändert weder den gekauften Wert noch dessen Kosten. Auch Abzüge durch den Meister wirken als Effekte auf den gekauften Wert. Sie überschreiben ihn nicht.
