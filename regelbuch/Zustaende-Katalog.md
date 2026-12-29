@@ -1,6 +1,6 @@
 ---
 title: "Zustände: Katalog"
-aliases: [Zustände: Katalog, Zustaende-Katalog, Zustandskatalog, Zustände, Bewusstsein und Vitalstatus, Bewegungs- und Handlungskontrolle, Emotion, Stimmung und Verhalten, Körperliche Schadensfolgen, Abhängigkeit und Sucht, Schmerzsteuerung, Umwelt und Elementfolge, Schlaf, Koma, Bewusstlos, Bewusstlosigkeit, Herzstillstand, Wehrlos, Versteinert, Beherrscht, Kontrolliert, Tick, Zwangsverhalten, Stumm, Konfus, Zorn, Verwirrung, Berserker, Massen Raserei, Besänftigt, Massen Besänftigung, Zögernd, Lachanfall, Traurigkeit, Fixiert]
+aliases: [Zustände: Katalog, Zustaende-Katalog, Zustandskatalog, Zustände, Bewusstsein und Vitalstatus, Bewegungs- und Handlungskontrolle, Emotion, Stimmung und Verhalten, Körperliche Schadensfolgen, Abhängigkeit und Sucht, Schmerzsteuerung, Umwelt und Elementfolge, Schlaf, Koma, Bewusstlos, Bewusstlosigkeit, Herzstillstand, Wehrlos, Versteinert, Beherrscht, Kontrolliert, Tick, Zwangsverhalten, Stumm, Konfus, Zorn, Verwirrung, Berserker, Massen Raserei, Besänftigt, Massen Besänftigung, Zögernd, Lachanfall, Traurigkeit, Fixiert, Magische Verbindungen, Geistesbund]
 status: entwurf
 ---
 
@@ -10,7 +10,7 @@ Der Katalog beschreibt jeden Zustand einzeln: was ihn auslöst, was er bewirkt, 
 
 Die Einträge sind gleich gebaut. Der Auslöser nennt die Quellen, oft mit Schule und Grad eines Zaubers, zum Beispiel „Beherrschung, Grad 3“. Danach folgen die Wirkung, die Dauer samt Ende und, wo es etwas gibt, die Besonderheiten. Ein Zustand hat nur einen Eintrag, auch wenn mehrere Quellen ihn auslösen.
 
-Der Katalog hat sieben Blöcke:
+Der Katalog hat acht Blöcke:
 
 1. **Bewusstsein und Vitalstatus:** Wehrlos, Schlaf, Koma, Bewusstlos, Herzstillstand.
 2. **Bewegungs- und Handlungskontrolle:** Versteinert, Beherrscht, Kontrolliert, Tick/Zwangsverhalten, Stumm.
@@ -19,6 +19,7 @@ Der Katalog hat sieben Blöcke:
 5. **Abhängigkeit und Sucht:** Psychische und Physische Abhängigkeit.
 6. **Schmerzsteuerung:** Schmerz unterdrückt, Adrenalinschub.
 7. **Umwelt und Elementfolge:** Brennend.
+8. **Magische Verbindungen:** Geistesbund.
 
 Die Zustände, die die Selbstbeherrschungstabelle auslöst (Benommenheit, Straucheln, Sturz, Kampfunfähig, Waffe verloren), stehen mit ihren Werten in [[Treffer-und-Schaden]].
 
@@ -479,3 +480,23 @@ Hierher gehört ein einziger Zustand: Brennend.
 - Der Held gerät für 1 KR in Kontakt mit einer brennenden Fackel. Der Meister entscheidet, ob Ziel und Ausrüstung brennbar sind und der Zustand eintritt. Es gibt keinen automatischen Auslöser und keinen festen Schadenswert.
 - Ein Feuerball trifft den Helden. Der Sofortschaden des Zaubers wird nach dessen Regeln abgehandelt. Ob danach Brennend eintritt, entscheidet der Meister.
 - Der Held ist Brennend. Auf Proben, Behinderung und Attribute wirkt das nicht. Nachbrennschaden, Panik und Löschversuch bleiben beim Meister.
+
+## Magische Verbindungen
+
+Hierher gehört ein einziger Zustand: Geistesbund.
+
+### Geistesbund
+
+**Auslöser.** Ein Zauber oder Wunder, das diesen Zustand verleiht. Derzeit ist das der Zauber Geistesbund (Verzauberung, Grad 3).
+
+**Teilnahme.** Teilnehmer ist, wer den Zustand hat und zu diesem Bund gehört. Teilnehmer können gemeinsam wirken, müssen es aber nicht. Wer mitwirkt, ist Beteiligter.
+
+**Wirkung.** Macht und Magie aller Beteiligten addieren sich für das gemeinsam Gewirkte.
+
+**Dauer und Ende.** Die Quelle bestimmt, wie lange der Bund hält und wann ein Teilnehmer ausscheidet. Er besteht, solange mindestens zwei verbunden sind.
+
+**Der Zauber Geistesbund.** Jeder Teilnehmer wirkt den Zauber selbst und erhält den Zustand Geistesbund für Macht Minuten. Wer weiter als seine eigene Macht in Metern von den anderen entfernt ist, scheidet aus.
+
+Bei einem gemeinsamen Spruch muss jeder Beteiligte den Spruch beherrschen und seine Probe schaffen. Fällt während des Spruchs einer aus, scheitert er. Die Manakosten werden gleichmäßig in Anteile geteilt. Für jeden Anteil gelten die normalen Regeln für Misslingen und Patzer ([[Spruchmagie]]). Was einer nicht aufbringen kann, zahlen die anderen. Reicht es zusammen nicht, wird der fehlende Betrag verteilt, und jeder erleidet dafür den Manabrand. Ein Magier ohne Mana gilt nicht als ausgefallen.
+
+**Beispiel.** Zwei Magier wirken gemeinsam einen Spruch für 40 Mana, jeder Anteil ist 20. A schafft seine Probe nicht, B patzt mit Pech: Der Spruch scheitert. A zahlt die Hälfte seines Anteils, also 10, B das Doppelte, also 40. Zusammen sind 50 Mana fällig.

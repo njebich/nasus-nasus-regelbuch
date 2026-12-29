@@ -218,6 +218,8 @@ Leberschutz hat genau zwei Quellen: die KI-Fähigkeit Abhärtung ([[KI]]) und Wu
 
 Übersteigt der Wert eines einzelnen Treffers den Leberschutz, der zu diesem Zeitpunkt noch übrig ist, geht der überschießende Anteil noch im selben Treffer an die Trefferzone. Schaden, den der Leberschutz ganz aufnimmt, erreicht die Trefferzone nicht, gleich wie groß er vorher war.
 
+Der Leberschutz wird immer zuerst abgezogen, auch bei Schaden, der direkt auf die Gesundheit geht. Keine Wirkung umgeht ihn.
+
 ### Beispiel
 
 Ein Angriff bringt 9 Schadenspunkte. Das Ziel hat Rüstungsschutz 2 und eine Anfälligkeit mit Faktor 1,5, aber keinen Leberschutz. Der Treffer fällt auf das rechte Knie.
