@@ -13,7 +13,7 @@ Die Einträge sind gleich gebaut. Der Auslöser nennt die Quellen, oft mit Schul
 Der Katalog hat acht Blöcke:
 
 1. **Bewusstsein und Vitalstatus:** Wehrlos, Schlaf, Koma, Bewusstlos, Herzstillstand.
-2. **Bewegungs- und Handlungskontrolle:** Versteinert, Beherrscht, Kontrolliert, Tick/Zwangsverhalten, Stumm.
+2. **Bewegungs- und Handlungskontrolle:** Versteinert, Befehligt, Beherrscht, Kontrolliert, Tick/Zwangsverhalten, Stumm.
 3. **Emotion, Stimmung und Verhalten:** Konfus, Zorn, Verwirrung, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit, Fixiert.
 4. **Körperliche Schadensfolgen:** Blutung, Wunde, Brüche, Amputation, Krankheit und Gift.
 5. **Abhängigkeit und Sucht:** Psychische und Physische Abhängigkeit.
@@ -35,7 +35,7 @@ Vier Zustände betreffen, ob der Held bei Bewusstsein ist und ob sein Körper le
 
 ### Schlaf
 
-**Auslöser.** Natürlicher Schlaf und der Zauber Einschläfern (Beherrschung, Grad 4), der gewöhnlichen Schlaf erzwingt. Beide Male ist es derselbe Zustand. Auch Schlafgift ([[Alchemika]]) löst ihn aus, und der Zauber Totale Kontrolle versetzt den Körper des Magus in diesen Schlaf (siehe „Kontrolliert“).
+**Auslöser.** Natürlicher Schlaf und der Zauber Einschläfern (Beherrschung, Grad 4), der gewöhnlichen Schlaf erzwingt. Beide Male ist es derselbe Zustand. Auch Schlafgift ([[Alchemika]]) löst ihn aus, und die Zauber Totale Kontrolle und Totale Tier Kontrolle versetzen den Körper des Magus in diesen Schlaf, mit dem Profil Tiefer Schlaf (siehe „Befehligt, Beherrscht, Kontrolliert“).
 
 **Wirkung.** Der Schlafende ist wehrlos (siehe „Wehrlos“). Die Aufwach- und Reaktionsprobe ist seine Chance zu entkommen: Gelingt sie im Moment eines Angriffs, bleibt er handlungsfähig, statt wehrlos zu sein.
 
@@ -113,7 +113,7 @@ Das Herz startet auf zwei Wegen wieder:
 
 ## Bewegungs- und Handlungskontrolle
 
-Hier stehen fünf Zustände, in denen ein Held oder eine Kreatur die Kontrolle über den eigenen Körper oder die eigene Handlung verliert, in sehr unterschiedlichem Maß: Versteinert, Beherrscht, Kontrolliert, Tick/Zwangsverhalten und Stumm.
+Hier stehen sechs Zustände, in denen ein Held oder eine Kreatur die Kontrolle über den eigenen Körper oder die eigene Handlung verliert, in sehr unterschiedlichem Maß: Versteinert, Befehligt, Beherrscht, Kontrolliert, Tick/Zwangsverhalten und Stumm.
 
 ### Die Gegenprobe gegen Beherrschung
 
@@ -129,36 +129,66 @@ Die Zustände der Beherrschungs-Zauber verlangen vom Opfer eine wiederkehrende G
 
 **Beispiel.** Ein Magus wirkt Fleisch zu Stein auf ein Ziel mit Effektdauer 3 Sekunden. Zuerst läuft die Verwandlung 3 Sekunden lang ab, mit einer Behinderung von 1 in jeder Sekunde. Danach beginnt die Wirkungsdauer der Versteinerung. Schaden in dieser Zeit wird gegen die Stein-Form berechnet, bleibt aber danach an der Fleisch-Form bestehen. Nach Ablauf der Wirkungsdauer läuft dieselbe Verwandlung 3 Sekunden lang zurück. Dann ist das Ziel wieder normal.
 
-### Beherrscht
+### Befehligt, Beherrscht, Kontrolliert
 
-**Auslöser.** Zwei Zauber, beide nur gegen Tiere. Menschen kennen kein Gegenstück.
+Diese drei Zustände bestehen immer durch eine bestimmte Person oder ein bestimmtes Wesen, den Kontrollierenden. Jeder hat höchstens einen. Der Kontrollierende kann mehrere Wesen zugleich kontrollieren, wenn der Zauber oder die Fähigkeit das erlaubt.
+
+**Sie bauen aufeinander auf.** Was bei einem Zustand geht, geht auch bei den folgenden.
+
+| Zustand | Was der Kontrollierende darf | Zauber |
+|---|---|---|
+| Befehligt | einen Auftrag geben; ist er erledigt, endet der Zustand | Tiere Befehligen, Menschen befehligen |
+| Beherrscht | immer wieder Aufträge geben | Herrschaft über Tiere, Mächtige Tierherrschaft |
+| Kontrolliert | außerdem den Körper selbst lenken | Totale Kontrolle, Totale Tier Kontrolle |
+
+**Auftrag.** Ein Auftrag ist ein Zwang. Das Wesen führt ihn selbstständig mit seinen eigenen Werten und seiner eigenen Intelligenz aus und kann nicht ablehnen. Ein Befehl zum Selbstmord wirkt nicht.
+
+**Ohne Auftrag.** Das Wesen handelt von sich aus, aber nicht gegen den Kontrollierenden.
+
+**Lenken.** Es gelten die Werte des Kontrollierten. Bei einfachen Intelligenzproben, Grundfertigkeitsproben und Proben auf Wissens-, Handwerks- und Kulturfertigkeiten ([[Glossar#WHK|WHK]]) darf der Kontrollierende seine eigene Intelligenz nehmen. Er kann nur verwenden, was auf dem Charakterbogen des Kontrollierten steht. KI, PSI, Sprüche und Wunder kann er nur nutzen, wenn er sie auch selbst beherrscht; dann gelten Wert und Vorrat des Kontrollierten. Wer selbst lenkt, ist an das Selbstmordverbot nicht gebunden.
+
+**Sinne.** Bei Kontrolliert erhält der Kontrollierende dauernd alle Sinneseindrücke aller, die er kontrolliert. Wegen dieser Sinneseindrücke legt er nie eine Selbstbeherrschungsprobe ab.
+
+**Der Kontrollierte** merkt, dass er in seinem eigenen Bewusstsein an den Rand gedrängt wird, aber nicht unbedingt, von wem. Gegen die Kontrolle kann er nur Gegenproben würfeln, sofern es welche gibt.
+
+**Übernahme.** Ein anderer kann die Kontrolle übernehmen. Er würfelt dabei gegen Intelligenz + Macht des bisherigen Kontrollierenden.
+
+**Befehl an den Lenkenden.** Lenkt jemand ein Wesen und mischt sich ein Dritter mit einem Befehl ein, richtet sich der Befehl an den Geist des Lenkenden in diesem Körper. Der Dritte würfelt gegen Intelligenz + Macht des Lenkenden. Gelingt das, ist der Lenkende durch den Dritten Befehligt und führt den Befehl mit dem gelenkten Körper aus. Das Wesen bleibt durch ihn Kontrolliert, und danach lenkt er wieder frei. Gefährdet der Befehl nur den gelenkten Körper, ist er für den Lenkenden kein Befehl zum Selbstmord und wirkt. Lenkt der Kontrollierende gerade nicht, ist es eine gewöhnliche Übernahme.
+
+**Beispiel.** Magus A lenkt einen Bären mit Totale Tier Kontrolle. Magus C befiehlt mit Tiere Befehligen „Setz dich!“ und gewinnt den Wurf gegen A. A setzt den Bären hin, danach lenkt A ihn weiter.
+
+**Tod und Bewusstlosigkeit.** Stirbt der Kontrollierte, ist der Kontrollierende sofort und unversehrt draußen. Wird der Kontrollierte bewusstlos, kann sich der Kontrollierende zurückziehen.
+
+#### Befehligen
+
+Tiere Befehligen (Beherrschung, Grad 1) und Menschen befehligen (Beherrschung, Grad 7) erlauben einen Auftrag. Das Opfer hat eine einzige Gegenprobe auf Intelligenz. Auch hier ist der Befehl zum Selbstmord ausgeschlossen.
+
+#### Herrschaft über Tiere
+
+Beide Zauber wirken nur auf Tiere. Menschen kennen kein Gegenstück.
 
 - **Herrschaft über Tiere** (Beherrschung, Grad 3): Gegenprobe auf Intelligenz, alle 12 Stunden.
 - **Mächtige Tierherrschaft** (Beherrschung, Grad 6): Gegenprobe auf Willenskraft, alle 24 Stunden. Sie ist um das Doppelte der Macht des Magus erschwert.
 
-**Wirkung.** Der Magus darf das beherrschte Tier in den Kampf schicken.
-
-**Dauer und Ende.** Der Zustand endet, wenn dem Tier eine Gegenprobe gelingt. Zwei Ereignisse erlauben außerdem sofort eine zusätzliche Gegenprobe, auf dieselbe Eigenschaft wie die regelmäßige Gegenprobe des gewirkten Zaubers:
+Der Magus darf das Tier in den Kampf schicken. Gelingt dem Tier eine Gegenprobe, endet der Zustand. Zwei Ereignisse erlauben sofort eine zusätzliche Gegenprobe auf dieselbe Eigenschaft:
 
 1. **Ein Kampftreffer über der Trefferschwelle.** Die Gegenprobe ist zusätzlich um die erlittenen Trefferpunkte erleichtert.
-2. **Ein Befehl zum Suizid,** oder ein Befehl, den der Meister nach der Intelligenz des Opfers als gleichwertig einstuft. Die Gegenprobe ist zusätzlich um das Doppelte der Intelligenz des Opfers erleichtert.
+2. **Ein Befehl zum Selbstmord** oder ein Befehl, den der Meister nach der Intelligenz des Tiers als gleichwertig einstuft. Diesen Befehl darf der Magus hier erteilen. Die Gegenprobe ist zusätzlich um das Doppelte der Intelligenz des Tiers erleichtert. Misslingt sie, gehorcht das Tier.
 
-**Beispiel.** Ein Magus hat Herrschaft über Tiere auf einen Bären gewirkt. Die regelmäßige Gegenprobe läuft alle 12 Stunden (Intelligenz + eigene Macht, erschwert um die Macht des Magus). Erleidet der Bär im Kampf einen Treffer über seiner Trefferschwelle, darf er zusätzlich sofort eine Gegenprobe versuchen, erleichtert um die erlittenen Trefferpunkte. Befiehlt der Magus dem Bären, in ein Lagerfeuer zu laufen, darf er ebenfalls sofort eine Gegenprobe versuchen, diesmal erleichtert um das Doppelte seiner Intelligenz.
+**Beispiel.** Ein Magus befiehlt seinem beherrschten Bären (Intelligenz 4), von einer Klippe zu springen. Der Bär würfelt sofort eine Gegenprobe, erleichtert um 8. Gelingt sie, ist er frei. Misslingt sie, springt er.
 
-### Kontrolliert
+#### Totale Kontrolle
 
-**Auslöser.** Totale Kontrolle (gegen Menschen) und Totale Tier Kontrolle (gegen Tiere), beide Beherrschung, Grad 6. Die Wirkung ist wortgleich.
+Totale Kontrolle (gegen Menschen) und Totale Tier Kontrolle (gegen Tiere), beide Beherrschung, Grad 6. Der Magus sieht durch die Augen des Opfers. Dessen Schmerzen fühlt er nur sehr schwach, niemals über seiner Trefferschwelle.
 
-**Wirkung.** Der Magus übernimmt den Körper des Ziels vollständig. Er sieht und bewegt sich durch das Opfer. Den Schmerz des Opfers spürt er nur schwach, gedeckelt bei seiner eigenen Trefferschwelle. Sein eigener Körper fällt dabei in Schlaf (siehe „Schlaf“). Dieser Schlaf bricht ab, wenn der Magus angegriffen wird oder in der Nähe ein Feuerwaffenschuss fällt.
+Sein eigener Körper fällt dabei in Schlaf mit dem Profil Tiefer Schlaf (siehe „Schlaf“), egal welches Schlaf-Profil er selbst hat. Die Aufwach-Probe ist also um 15 erschwert. Ein Angriff auf den Magus oder ein Feuerwaffenschuss in der Nähe weckt ihn. Wird er geweckt, fällt der Zauber. Der Schlaf endet spätestens mit dem Zauber.
 
-Die Kontrollreichweite ist Macht × 10 m, für Menschen und Tiere gleich.
+Die Kontrollreichweite ist Macht × 10 m, für Menschen und Tiere gleich. Das Opfer würfelt die Gegenprobe auf Intelligenz:
 
-**Dauer und Ende.** Das Opfer würfelt die Gegenprobe auf Intelligenz. Menschen leisten aktiveren Widerstand als Tiere, deshalb unterscheiden sich Rhythmus und Reichweite des Zaubers:
+- **Totale Kontrolle:** alle (Magie des Magus + 3) Sekunden, Reichweite des Zaubers Macht ÷ 3 m.
+- **Totale Tier Kontrolle:** alle (Magie des Magus + 3) Stunden, Reichweite des Zaubers Macht ÷ 6 m.
 
-- **Totale Kontrolle:** alle 10 Sekunden, Reichweite des Zaubers Macht ÷ 3 m.
-- **Totale Tier Kontrolle:** alle 10 Stunden, Reichweite des Zaubers Macht ÷ 6 m.
-
-**Beispiel.** Ein Magus wirkt Totale Kontrolle auf einen Menschen. Er sieht und bewegt sich durch das Opfer, sein eigener Körper fällt in Schlaf. Alle 10 Sekunden darf das Opfer eine Gegenprobe versuchen, solange es sich innerhalb der Kontrollreichweite von Macht × 10 m befindet. Derselbe Zauber gegen ein Tier (Totale Tier Kontrolle) hat dieselbe Kontrollreichweite, erlaubt aber nur alle 10 Stunden eine Gegenprobe.
+**Beispiel.** Ein Magus mit Magie 5 wirkt Totale Kontrolle auf einen Menschen. Er lenkt das Opfer, sein eigener Körper fällt in tiefen Schlaf. Alle 8 Sekunden darf das Opfer eine Gegenprobe versuchen. Bei Totale Tier Kontrolle wären es alle 8 Stunden.
 
 ### Tick/Zwangsverhalten
 

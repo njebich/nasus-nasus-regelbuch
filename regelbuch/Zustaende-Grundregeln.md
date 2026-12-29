@@ -49,24 +49,25 @@ Die Zustände der Beherrschungs-Zauber (Schule Beherrschung in der [[Spruchmagie
 - **Gleicher Grad.** Der neue Zauber gewinnt, der alte Zustand endet.
 - **Der aktive Zustand hat den niedrigeren Grad.** Der neue Zauber gewinnt wie gewöhnlich, der alte Zustand endet (Muster 2).
 
-Welche Paare exklusiv sind, steht in der folgenden Übersicht. Sie gilt für die Zustände Beherrscht, Kontrolliert, Tick/Zwangsverhalten und Stumm ([[Zustaende-Katalog|Bewegungs- und Handlungskontrolle]]) sowie Konfus, Zorn, Verwirrung, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fixiert ([[Zustaende-Katalog|Emotion, Stimmung und Verhalten]]). Massen Raserei und Massen Besänftigung sind derselbe Zustand wie Berserker und Besänftigt, nur mit Massen-Parametern. Sie stehen in derselben Zeile.
+Welche Paare exklusiv sind, steht in der folgenden Übersicht. Sie gilt für die Zustände Befehligt, Beherrscht, Kontrolliert, Tick/Zwangsverhalten und Stumm ([[Zustaende-Katalog|Bewegungs- und Handlungskontrolle]]) sowie Konfus, Zorn, Verwirrung, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fixiert ([[Zustaende-Katalog|Emotion, Stimmung und Verhalten]]). Massen Raserei und Massen Besänftigung sind derselbe Zustand wie Berserker und Besänftigt, nur mit Massen-Parametern. Sie stehen in derselben Zeile.
 
 **Mit jedem anderen Zustand dieser Übersicht stapelbar** (nie exklusiv): Tick/Zwangsverhalten und Stumm.
 
 **Exklusiv, die Gradregel greift:**
 
-- **Beherrscht** mit Kontrolliert, Konfus, Zorn, Verwirrung, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fixiert.
-- **Kontrolliert** mit Beherrscht, Konfus, Zorn, Verwirrung, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fixiert.
-- **Zorn** mit Beherrscht, Kontrolliert, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fixiert.
-- **Berserker** mit Beherrscht, Kontrolliert, Zorn, Verwirrung, Besänftigt, Zögernd und Lachanfall/Traurigkeit.
-- **Verwirrung** mit Beherrscht, Kontrolliert und Berserker.
-- **Besänftigt** mit Beherrscht, Kontrolliert, Zorn und Berserker.
-- **Zögernd** mit Beherrscht, Kontrolliert, Zorn und Berserker.
-- **Lachanfall/Traurigkeit** mit Beherrscht, Kontrolliert, Zorn und Berserker.
-- **Fixiert** mit Beherrscht, Kontrolliert und Zorn.
-- **Konfus** mit Beherrscht und Kontrolliert.
+- **Befehligt** mit Beherrscht, Kontrolliert, Konfus, Zorn, Verwirrung, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fixiert.
+- **Beherrscht** mit Befehligt, Kontrolliert, Konfus, Zorn, Verwirrung, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fixiert.
+- **Kontrolliert** mit Befehligt, Beherrscht, Konfus, Zorn, Verwirrung, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fixiert.
+- **Zorn** mit Befehligt, Beherrscht, Kontrolliert, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fixiert.
+- **Berserker** mit Befehligt, Beherrscht, Kontrolliert, Zorn, Verwirrung, Besänftigt, Zögernd und Lachanfall/Traurigkeit.
+- **Verwirrung** mit Befehligt, Beherrscht, Kontrolliert und Berserker.
+- **Besänftigt** mit Befehligt, Beherrscht, Kontrolliert, Zorn und Berserker.
+- **Zögernd** mit Befehligt, Beherrscht, Kontrolliert, Zorn und Berserker.
+- **Lachanfall/Traurigkeit** mit Befehligt, Beherrscht, Kontrolliert, Zorn und Berserker.
+- **Fixiert** mit Befehligt, Beherrscht, Kontrolliert und Zorn.
+- **Konfus** mit Befehligt, Beherrscht und Kontrolliert.
 
-Jedes andere Paar dieser Zustände ist unabhängig stapelbar. Beherrscht und Kontrolliert sind also mit allem außer Tick/Zwangsverhalten und Stumm exklusiv, und Konfus verträgt sich mit allen übrigen Zuständen außer diesen beiden.
+Jedes andere Paar dieser Zustände ist unabhängig stapelbar. Befehligt, Beherrscht und Kontrolliert sind also untereinander und mit allem außer Tick/Zwangsverhalten und Stumm exklusiv, und Konfus verträgt sich mit allen übrigen Zuständen außer diesen drei.
 
 ## Wann ein Zustand von selbst endet
 
