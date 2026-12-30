@@ -105,6 +105,8 @@ Der Deckel beschränkt nur den Kauf, das reguläre Maximum und das Talent. Magis
 
 Von mehreren magischen Erhöhungen derselben Eigenschaft zählt nur die höchste, ebenso von mehreren sakralen. Die höchste magische und die höchste sakrale werden addiert.
 
+Permanent wirkende Gegenstände, Artefakte wie Reliquien, erhöhen eine Eigenschaft zusammen um höchstens +7.
+
 Eine solche Erhöhung wirkt in Formeln, aber nicht in den Regelgrenzen:
 
 - Formeln verwenden den gekauften Wert plus diese Erhöhungen.

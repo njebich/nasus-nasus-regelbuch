@@ -137,6 +137,8 @@ Bei manchen Artefakten genügt der Besitz. Sie wirken, ohne dass der Held sie an
 | Eigenschafts-Artefakt mit kurzer Wirkung | je nach Wirkungsgrad, siehe unten | nein |
 | alle einmaligen und sonstigen kurz wirkenden Artefakte | je nach Artefakt | nein |
 
+Permanent wirkende Gegenstände, Artefakte wie Reliquien, erhöhen eine Eigenschaft zusammen um höchstens +7.
+
 Die Artefakte, bei denen der Besitz nicht genügt, werden ausgelöst. Danach läuft ihre Wirkungsdauer normal ab.
 
 Die Eigenschafts-Artefakte mit kurzer Wirkung haben den Zaubergrad 1 bis 3, je nach [[Eigenschaften|Eigenschaft]]: 1 für Ausstrahlung, 2 für körperliche, 3 für geistige Eigenschaften. Ihre Wirkungsdauer hängt vom Wirkungsgrad ab:
@@ -198,7 +200,7 @@ Ein zerstörtes einmaliges Artefakt verliert sein Mana und alle Zauberwirkungen.
 
 „Artefakt stören“ kann ein permanentes Artefakt auch zerstören, statt es zu deaktivieren. Das kostet das Fünffache des Manas, das in das Artefakt gebunden ist.
 
-Ein deaktiviertes permanentes Artefakt wirkt bis zum nächsten magischen Tag nicht. Dann kann der gebundene Zauber wieder aktiviert werden. Das gilt auch für Wirkungen, bei denen der Besitz genügt, etwa den Bonus eines Eigenschafts-Artefakts. Sakrales erreicht keiner dieser Zauber, siehe unten.
+Ein deaktiviertes permanentes Artefakt wirkt bis zum nächsten magischen Tag nicht. Dann kann der gebundene Zauber wieder aktiviert werden. Das gilt auch für Wirkungen, bei denen der Besitz genügt, etwa den Bonus eines Eigenschafts-Artefakts. Für Sakrales gelten eigene Regeln, siehe unten.
 
 Wirken mehrere dieser Zauber zugleich auf dasselbe Artefakt, zählen der höchste Grad und die längste Dauer. Sie addieren sich nicht.
 
@@ -208,9 +210,16 @@ Wirken mehrere dieser Zauber zugleich auf dasselbe Artefakt, zählen der höchst
 
 ### Reliquien und Antimagie
 
-Magie berührt Sakrales nicht. Sie kann es weder aufheben noch unterbrechen, abschwächen, abfangen oder spiegeln.
+Magie kann eine sakrale Wirkung nicht aufheben, unterbrechen, schwächen, abfangen oder spiegeln. Schaden durch Magie ist davon nicht betroffen: Er trifft sakrale Gegenstände und Barrieren wie jeder andere Schaden. Ein Feuerball trifft also auch einen göttlichen Schild.
 
-- Bei Attributs-Artefakten und bei Gegenständen mit einem regelwidrig gebannten Zauber, etwa „Warp“, sind Gegenstand und Wirkung sakral. Kein Zauber dieses Abschnitts erreicht sie.
+Ausnahme sind „Aura entkernen“ und „Manaloch“: In ihrem Bereich gibt es für einen Sekundenbruchteil überhaupt kein Mana. Auch sakrale Wirkungen reißen ab, denn sie haben ihren Ursprung in der Magie.
+
+- Was dauerhaft wirkt, etwa die Weihe oder ein Attributsbonus, ist sofort wieder da.
+- Eine ausgelöste Wirkung wie ein Schild ist beendet und kann erst am nächsten magischen Tag wieder ausgelöst werden.
+
+„Artefakt stören“ und „Subjektives Manaloch“ erreichen Sakrales nicht.
+
+- Bei Attributs-Artefakten und bei Gegenständen mit einem regelwidrig gebannten Zauber, etwa „Warp“, sind Gegenstand und Wirkung sakral.
 - Bei jeder anderen Reliquie ist die Weihe sakral. Ein zusätzlich gebundener Zauber, der den Artefaktregeln entspricht, bleibt magisch und kann unterbrochen werden.
 
 ### Zauber, die Wirkungen von der Aura entfernen
@@ -295,7 +304,7 @@ Eine reine Waffe kann Götter verletzen. Sie stammt aus derselben Machtstufe wie
 
 ### Weihe und Antimagie
 
-Die Weihe ist sakral. Keine Antimagie lässt sie ausfallen, auch nicht „Aura entkernen“ oder „Manaloch“.
+Die Weihe ist sakral. Keine Antimagie beendet sie. „Aura entkernen“ und „Manaloch“ reißen sie für einen Sekundenbruchteil ab, dann ist sie wieder da.
 
 Ein Zauber, der nach den Artefaktregeln in denselben Gegenstand gebunden ist, folgt dagegen den Regeln für Artefakte: Im „Manaloch“ hört die Verzauberung einer geweihten Waffe auf, ihre Weihe bleibt.
 
@@ -307,7 +316,7 @@ Die Weihe endet nicht zwangsläufig, wenn der Gegenstand zerstört wird. Die Bru
 
 ### Weihe auf Zeit
 
-Ein Gegenstand kann auch nur für eine begrenzte Zeit als geweiht oder heilig gelten. Unnatürliche Materialien zum Beispiel halten einen Segen nur bis zum nächsten Mond. Eine solche Weihe wirkt wie der Weihegrad und endet nur mit ihrer Dauer. Antimagie wirkt nicht darauf.
+Ein Gegenstand kann auch nur für eine begrenzte Zeit als geweiht oder heilig gelten. Unnatürliche Materialien zum Beispiel halten einen Segen nur bis zum nächsten Mond. Eine solche Weihe wirkt wie der Weihegrad und endet nur mit ihrer Dauer. Antimagie beendet sie nicht.
 
 ### Einen Weihegrad erkennen
 
@@ -319,6 +328,7 @@ Weihwasser entsteht durch das Wunder „Wasser weihen“ und hat keinen Weihegra
 
 ## Beispiele
 
-- **Warp mit kleinem Wirkungsgrad.** Ein Artefakt „Warp“ hat den Zaubergrad 5. Der Magier stellt es mit Wirkungsgrad 1 her. Der Artefakt-Grad ist 5. Das Artefakt wirkt schwach, denn seine Reichweite hängt am Wirkungsgrad. Zwischen Auslösewort und Wirkung vergehen 5 Sekunden. Weil „Warp“ gegen die Artefaktregeln gebannt ist, erreicht Antimagie es nicht.
+- **Warp mit kleinem Wirkungsgrad.** Ein Artefakt „Warp“ hat den Zaubergrad 5. Der Magier stellt es mit Wirkungsgrad 1 her. Der Artefakt-Grad ist 5. Das Artefakt wirkt schwach, denn seine Reichweite hängt am Wirkungsgrad. Zwischen Auslösewort und Wirkung vergehen 5 Sekunden. Weil „Warp“ gegen die Artefaktregeln gebannt ist, ist das Artefakt sakral, und „Artefakt stören“ erreicht es nicht.
 - **Attributs-Artefakt.** Ein Attributs-Artefakt hat den Zaubergrad 10 und einen Wirkungsgrad von 1 bis 3. Der Artefakt-Grad ist 10.
-- **Manaloch gegen ein Attributs-Artefakt.** Der Träger eines Attributs-Artefakts gerät in ein „Manaloch“. Der Bonus auf das Attribut bleibt, denn das Artefakt und seine Wirkung sind sakral.
+- **Manaloch gegen ein Attributs-Artefakt.** Der Träger eines Attributs-Artefakts gerät in ein „Manaloch“. Der Bonus auf das Attribut reißt für einen Sekundenbruchteil ab und ist sofort wieder da, denn das Artefakt und seine Wirkung sind sakral.
+- **Manaloch gegen einen sakralen Schild.** Ein ausgelöster sakraler Schild gerät in ein „Manaloch“. Er ist beendet und kann erst am nächsten magischen Tag wieder ausgelöst werden.
