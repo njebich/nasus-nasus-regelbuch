@@ -57,6 +57,12 @@ Bonus auf Attacke und Parade, Stärke-Malus, Klingenbrecher, Klingenschutz und W
 
 Bei 17 der 241 Grundtypen fehlt der Wert für die Rezept-Erschwerung. Für sie ist eine Handwerksprobe erst möglich, wenn der Meister nach eigenem Ermessen einen Wert festlegt.
 
+## Besondere Werkstoffe
+
+**Silber.** Silberwaffen gelten als magisch, auch ohne Verzauberung.
+
+**Diamantspat.** Im Tageslicht verliert ein Gegenstand aus Diamantspat je Tick dauerhaft 1 Klingenschutz und 1 Klingenbrecher. Erreicht einer der beiden 0, zerfällt er zu Staub. Ein Tick dauert 1 Sekunde. Ist der Gegenstand verzaubert, dauert ein Tick (Artefaktgrad + 1) Sekunden. In der Dämmerung dauert jeder Tick dreimal so lang.
+
 ### Mindeststärke
 
 Jede Waffe hat eine Mindeststärke für den einhändigen und eine für den zweihändigen Griff. Was dem Helden bei zu wenig Stärke geschieht, steht in [[Nahkampf]].

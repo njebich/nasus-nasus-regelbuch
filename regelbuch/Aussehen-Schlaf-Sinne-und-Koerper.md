@@ -64,6 +64,20 @@ Die Modifikatoren der dritten Spalte gelten für alle Proben auf [[Grundfertigke
 
 Nicht betroffen sind Proben ohne Ausstrahlung oder Eigenschaftsbonus Ausstrahlung, außerdem Kampfproben, Zauberproben und reine Eigenschaftsproben, auch die Probe auf die blanke Ausstrahlung.
 
+### Das Aussehen durch Verwandlung ändern
+
+Der Zauber Verwandlung ([[Spruchmagie]]) kann das Aussehen auf dieser Skala verschieben, auch lange nach der Erschaffung. Der Magus bestimmt die neue Stufe. Geht es nach oben, kostet das die Differenz in EP, notfalls auf Kredit. Geht es nach unten, werden die EP gutgeschrieben.
+
+Während der Effektdauer muss das Ziel bewegungslos bleiben. Jede Bewegung, auch eine unfreiwillige, lässt den Zauber fallen. Dann sinkt das Aussehen vom bisherigen Stand, und die EP werden gutgeschrieben:
+
+| Abbruch in | Das Aussehen sinkt um |
+|---|---|
+| Minute 1 | 1 Stufe |
+| Minute 2 | 3 Stufen |
+| Minute 3 | 1 Stufe |
+
+Tiefer als Abstoßend sinkt es nicht. Die Änderung bleibt. Antimagie hebt sie nicht auf, nur eine neue Verwandlung ändert sie. Ein Artefakt mit diesem Zauber wirkt genauso.
+
 ### Wiedererkennen: die Probe des Zeugen
 
 Will jemand das Gesicht des Helden später beschreiben, legt er eine [[Glossar#Int|Intelligenz]]probe ab. Bei Abstoßend, Hässlich, Schön und Atemberaubend fällt sie leichter: um 6, 3, 3 und 6. Es fällt allen leicht, sich an den Helden zu erinnern. Bei Unterdurchschnittlich, Normal und Hübsch ändert das Aussehen die Probe nicht.

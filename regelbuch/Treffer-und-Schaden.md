@@ -354,6 +354,24 @@ Die Zustände folgen einander in dieser Reihe: Bewusstlos, Kampfunfähig, Sturz,
 
 Misslingt die Probe, kann der Held in manchen Fällen mit dem Mentalen Fokus eine zweite Chance bekommen ([[Magie-Wirkungsdauer-und-Konzentration|Magie: Wirkungsdauer und Konzentration]]). Gelingen zwei Proben nacheinander gut, kann der Held in Blutrausch verfallen (siehe unten).
 
+### Schmerz
+
+Schmerz aus einem Zauber oder Gift hat sieben Stufen. Jede Stufe erschwert die Selbstbeherrschungsprobe. Sie wird wie oben in der Selbstbeherrschungstabelle ausgewertet.
+
+| Schmerz | Erschwerung |
+|---|---:|
+| unangenehm | 0 |
+| schmerzhaft | 7 |
+| qualvoll | 14 |
+| unerträglich | 21 |
+| mörderisch | 28 |
+| höllisch | 35 |
+| unvorstellbar | 42 |
+
+Die [[Spruchmagie|Zauber]] In Pflanze verwandeln, Verwandlung, In Tier verwandeln, Last des Alters und Verjüngung sind qualvoll. Das Ziel würfelt je Minute Effektdauer eine Probe, die erste sofort. Der Zauber Kiemen ist unangenehm und verlangt eine einzige Probe. Ein Artefakt mit einem dieser Zauber wirkt genauso.
+
+**Erzählhilfe.** Der Meister kann die Wörter auch bei jedem Treffer benutzen. Maßgeblich ist, um wie viel die Selbstbeherrschungsprobe tatsächlich erschwert ist, am Kopf also mit dem Kopfzuschlag: 1–6 unangenehm, 7–13 schmerzhaft, 14–20 qualvoll, 21–27 unerträglich, 28–34 mörderisch, 35–41 höllisch, ab 42 unvorstellbar. An der Probe ändert das nichts.
+
 ### Der Zustand „Verlorenen Gegenstand aufheben“
 
 Der Zustand folgt auf einen Waffenverlust. Quellen sind die Zeile 12 der Selbstbeherrschungstabelle und die Fähigkeit Entwaffnen ([[Kampf-Talente]]). Er gilt für die Waffe der Haupthand. Ist die Haupthand leer, gilt er für die Waffe der Nebenhand.

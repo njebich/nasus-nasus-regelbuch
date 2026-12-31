@@ -51,6 +51,38 @@ Der Held wird regelkonform, indem der Spieler bei so vielen Hauszaubern wie nöt
 
 Außerhalb einer laufenden Session darf der Spieler jederzeit zurücksteigern und bekommt alle Entwicklungspunkte voll erstattet. Jede Rückgabe wird aufgeschrieben und am Tisch bekannt gegeben. Während einer laufenden Session sind die Talentwahlen gesperrt, die Magier-TaP können dann nicht sinken ([[Zeit-und-Spielablauf]]).
 
+## Wie gut der Magus eine Schule beherrscht
+
+Jede Spruchmagie-Schule hat eigene Titel. Sie richten sich nach den Entwicklungspunkten (EP), die der Held in die Zauber dieser Schule gesteckt hat.
+
+| Titel | EP in der Schule |
+|---|---:|
+| keine Kenntnis | 0 |
+| Novize | ab 1 |
+| Adept | ab 150 |
+| Magus | ab 300 |
+| Magister | ab 500 |
+| Großmagus | ab 750 |
+| Magus Superior | ab 1050 |
+| Erzmagus | ab 1400 |
+| Koryphäe | ab 1800 |
+
+Die [[Talente-die-Maxima-anheben|Talente]] Magus, Großmagus und Erzmagus einer Schule kann der Held kaufen, sobald er den gleichnamigen Titel in dieser Schule hat und den Mindestkreis erreicht.
+
+### Antimagie gegen eine Schule
+
+Es zählen immer die EP, die der Sprecher der Antimagie in der betroffenen Schule hat.
+
+| Titel des Sprechers | Schule hemmen | Schule erschweren |
+|---|---|---|
+| unter Magister | um 25 % gehemmt | einfache Erschwerung |
+| ab Magister | um 50 % gehemmt | 1,5-fache Erschwerung |
+| ab Erzmagus | um 75 % gehemmt | doppelte Erschwerung |
+
+**Schule hemmen** kürzt bei Zaubern mit Zahlenwert die Wirkung und die Wirkungsdauer. Bei Zaubern, deren Wirkung man nicht kürzen kann, sinkt nur die Wirkungsdauer. Ist sie permanent, bleibt der Zauber ungehemmt. Die Zone gilt für alle, auch für den Sprecher.
+
+**Schutz vor Schule** kann der Held erst ab Magister in der jeweiligen Schule steigern.
+
 ## Der Zauberwert
 
 Ein Zauber ist nur versuchbar, wenn die Fertigkeit im Zauber mindestens 1 ist und der Zauberwert nach allen Abzügen mindestens 1 bleibt. Sonst ist der Zauber nicht wirkbar. Ein Zauberwert von genau 1 genügt.

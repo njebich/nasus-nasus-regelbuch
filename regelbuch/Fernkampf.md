@@ -274,6 +274,13 @@ Der Malus auf den Reichweitenmodifikator beschädigt die Waffe selbst, nicht die
 
 Ist das Ergebnis einer Formel 0 oder kleiner, ist der Abzug an diesem Band 0. Der Reichweitenmodifikator wird nie besser. Der Abzug wird vom Reichweitenmodifikator mit seinem Vorzeichen abgezogen.
 
+## Besondere Pfeil- und Bolzenspitzen
+
+- **Silber:** Die Spitze gilt als magisch, auch ohne Verzauberung.
+- **Diamantspat:** Die Spitze hat Klingenbrecher 15 und Klingenschutz 15 und zerfällt im Tageslicht wie jeder Gegenstand aus Diamantspat ([[Nahkampfwaffen]]).
+- **Glas:** Die Splitter haben keine eigene Regel. Die [[Glossar#BE|BE]] der Spitze bildet sie ab.
+- **Hohlkörper:** Die Spitze kann jeden flüssigen Stoff mit festgelegter Wirkung tragen. Er trifft beim Aufprall die getroffene Trefferzone und wirkt, wie sein Eintrag es beschreibt.
+
 ## Ausdauerkosten im Fernkampf
 
 Jede Fernkampfhandlung kostet Ausdauer ([[Ausdauer]]). Die Kosten hängen von der Mindeststärke der Waffe ab, einem Wert aus dem Waffenkatalog. Jede Teilung wird aufgerundet.
