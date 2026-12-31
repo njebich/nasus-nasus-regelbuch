@@ -1,12 +1,12 @@
 ---
 title: Bewegung
-aliases: [Bewegung, Hexraster, Hexfeld, Gehen, Sprint, Sprinten, Laufen, Hochsprung, Weitsprung, Springen, Sprung, Kampf-Sprung-Probe, Kriechen, Bewegungsgeschwindigkeit, Felder pro Kampfrunde, Ausdauerkosten Bewegung]
+aliases: [Bewegung, Hexraster, Hexfeld, Gehen, Sprint, Sprinten, Laufen, Hochsprung, Weitsprung, Springen, Sprung, Kampf-Sprung-Probe, Kriechen, Bewegungsgeschwindigkeit, Felder pro Kampfrunde, Ausdauerkosten Bewegung, Atmen, Atemnot, Luftvorrat, Luft anhalten, Ertrinken, Ersticken, Luftatmen, Wasseratmen]
 status: entwurf
 ---
 
 # Bewegung
 
-Der Held geht, läuft, sprintet und springt. Seine Geschwindigkeit gilt in Metern pro Sekunde, im Kampf auf dem Hexraster in Feldern pro Kampfrunde. Dieses Kapitel nennt das Raster, die Werte der Fortbewegungsarten und der Sprünge, den Einfluss fehlender Gliedmaßen und die Ausdauerkosten. Klettern und Schwimmen stehen in [[Klettern-und-Schwimmen]], die Traglast in [[Tragen]]. Wie eine Bewegung als Aktion in die Kampfrunde passt, steht in [[Kampfrunde-Aktionen-Initiative-und-Sicht]].
+Der Held geht, läuft, sprintet und springt. Seine Geschwindigkeit gilt in Metern pro Sekunde, im Kampf auf dem Hexraster in Feldern pro Kampfrunde. Dieses Kapitel nennt das Raster, die Werte der Fortbewegungsarten und der Sprünge, den Einfluss fehlender Gliedmaßen, die Ausdauerkosten sowie Atmen und Atemnot. Klettern und Schwimmen stehen in [[Klettern-und-Schwimmen]], die Traglast in [[Tragen]]. Wie eine Bewegung als Aktion in die Kampfrunde passt, steht in [[Kampfrunde-Aktionen-Initiative-und-Sicht]].
 
 ## Das Hexraster
 
@@ -121,6 +121,44 @@ Jede Fortbewegung kostet Ausdauer ([[Ausdauer]]):
 Der Sprung kostet bei allen vier Sprungarten −5. Jede Anlauf-Runde kostet zusätzlich die Ausdauer eines Sprints und wird getrennt gebucht.
 
 Stunde, Minute und Sekunde sind Zeiteinheiten der Spielwelt. Sie gelten unabhängig von der Dauer einer Kampfrunde.
+
+## Atmen und Atemnot
+
+### Wer was atmet
+
+Luftatmen und Wasseratmen sind Fähigkeiten. Jedes Wesen, das atmet, hat mindestens eine davon, Amphibien haben beide. Luftatmen wird nicht eigens angegeben: Der Zwerg atmet Luft, die Möwe auch. Wer nicht atmet, erleidet keine Atemnot. Kiemen verleihen Wasseratmen.
+
+### Luftvorrat
+
+Ist ein Wesen dort, wo es nicht atmen kann, läuft sein Luftvorrat. Das gilt für den Taucher unter Wasser ebenso wie für den Fisch an Land. Der Vorrat ist die Zeit, die das Wesen die Luft anhalten kann:
+
+```text
+Luftvorrat in Sekunden = (Willenskraft + Konstitution + 12 × FW Luft anhalten) × 3
+```
+
+Solange der Vorrat reicht, hat der Luftmangel keine Folge.
+
+### Atemnot
+
+Ist der Vorrat verbraucht, verliert das Wesen je Schaden-Takt 1 Gesundheit und bekommt 1 Behinderung, bis es wieder atmen kann. Der Leberschutz fängt den Verlust ab.
+
+```text
+Schaden-Takt in Sekunden = Konstitutionsbonus + Athletikbonus + Vitalität + 1, mindestens 10
+```
+
+Solange ein Wesen atmet, ist sein Luftvorrat voll und es nimmt keinen Schaden aus Atemnot. Die Behinderung aus Atemnot sinkt dabei um 1 je Abbau-Takt:
+
+```text
+Abbau-Takt in Sekunden = 10 − (Konstitutionsbonus + Athletikbonus + Vitalität) / 5
+```
+
+Die Teilung wird aufgerundet. Der Abbau-Takt beträgt höchstens 10 und mindestens 1 Sekunde.
+
+### Lufttrank und Froschlunge
+
+Der Lufttrank ([[Alchemika]]) füllt den Vorrat sofort auf. Für seine Wirkungsdauer wird der Vorrat nicht verbraucht, und die Behinderung baut sich ab.
+
+Die Froschlunge ([[KI]]) ist kein Atmen. Sie verlängert die Zeit, die ein Wesen ohne Luft auskommt, um ihre Wirkungsdauer. Ist der Vorrat beim Einsatz schon verbraucht, hört der Schaden sofort auf, bis die hinzugekommene Zeit verbraucht ist. Verlorene Gesundheit kommt nicht zurück. Die Behinderung bleibt bestehen, neue kommt in dieser Zeit nicht dazu.
 
 ## Beispiele
 

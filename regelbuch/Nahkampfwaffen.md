@@ -103,7 +103,7 @@ Preis       = wie oben
 
 Der Preis wird anders gerundet als die übrigen Werte: Die ganze Rechnung läuft ohne Rundung durch. Erst das Endergebnis wird einmal auf drei Stellen nach dem Komma aufgerundet, also auf ganze Fuffzisch.
 
-Hat ein Grundtyp keinen Materialpreis-Faktor, hat die Waffe keinen Preis. Das betrifft die unbewaffneten Kampfstile: Ringen, Boxen, Biss, Huftritt und die 7 exotischen Kampfstile einzelner Völker. Ihre übrigen Werte entstehen wie bei jeder anderen Waffe.
+Hat ein Grundtyp keinen Materialpreis-Faktor, hat die Waffe keinen Preis. Das betrifft die unbewaffneten Angriffsarten Biss und Huftritt und die sieben Kampfstile (Boxen, Elfische Kunst der Selbstverteidigung, Goblinische Kampfkunst, Katzenmenschen Kampfkunst, Orkisch’ Raufen, Ringen, Schattenkampf). Ihre übrigen Werte entstehen wie bei jeder anderen Waffe. Biss, Huftritt und die Kampfstile sind derzeit noch nicht im Spiel. Jedes spielbare Volk macht nur seinen normalen unbewaffneten Schaden, ob mit Faust, Tritt oder Biss.
 
 ## Die Verfügbarkeit
 

@@ -55,7 +55,7 @@ Jede Krit-Zeile eines vorhandenen Körperteils braucht eine anatomische Vorausse
 - **Stand** (Fuß). Voraussetzung: ein Standorgan am Boden. Wirkung: Eine Probe aus Körperbeherrschung und Athletik, erschwert um TP. Misslingt sie, folgt der Sturz nach „Der Sturz am Fuß“. Kein Ersatz.
 - **Flug** (Hand eines Flügels). Voraussetzung: ein Flügel. Wirkung: Bei misslungener Selbstbeherrschungsprobe ist der Flügel W4 KR nicht benutzbar. Ersatz: Flügelspitze.
 
-Wirkungen, die eine Ersatzzeile von der Zeile des Helden übernimmt, gelten unverändert. Die Normalzeile des Kopfes behält bei jedem Kopf ihre Wirkung: Die Selbstbeherrschungsprobe ist um TP mal 2 erschwert.
+Wirkungen, die eine Ersatzzeile von der Zeile des Helden übernimmt, gelten unverändert. Die Normalzeile des Kopfes behält bei jedem Kopf ihre Wirkung: Für die Selbstbeherrschungsprobe zählen die Trefferpunkte doppelt: Der Probenwert wird um TS − 2 × TP verändert.
 
 Jede Krit-Zeile wird in dieser Reihenfolge geprüft:
 

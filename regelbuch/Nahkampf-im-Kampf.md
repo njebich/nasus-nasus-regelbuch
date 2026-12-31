@@ -147,7 +147,7 @@ Trifft keiner der drei Auslöser zu, gibt es keinen Bruchtest.
 
 **Nur ein Wurf je Parade.** Treffen bei derselben Parade mehrere Auslöser zu, zum Beispiel nAT gegen nPA und eine Waffenklassen-Differenz mit Bruchtest, wird nur ein einziger Bruchtest gewürfelt. Mehrere Auslöser ergeben nicht mehrere Würfe und nicht mehrfachen Schaden.
 
-**Ausnahme Klingenbrecher 0 und Klingenschutz 0.** Hat die maßgebliche Waffe oder Ausrüstung einer Seite sowohl den Klingenbrecher-Wert 0 als auch den Klingenschutz-Wert 0, wird für diese Seite kein Bruchtest gewürfelt, welcher Auslöser auch zutrifft. Das betrifft zum Beispiel die Spezialisierung „Unbewaffnet“ (Biss, Huftritt) und die reinen Kampfkunst-Einträge. Ist mindestens einer der beiden Werte größer als 0, gilt die Probe normal.
+**Ausnahme Klingenbrecher 0 und Klingenschutz 0.** Hat die maßgebliche Waffe oder Ausrüstung einer Seite sowohl den Klingenbrecher-Wert 0 als auch den Klingenschutz-Wert 0, wird für diese Seite kein Bruchtest gewürfelt, welcher Auslöser auch zutrifft. Das betrifft zum Beispiel den normalen unbewaffneten Angriff (Faust, Tritt, Biss). Ist mindestens einer der beiden Werte größer als 0, gilt die Probe normal.
 
 ### Die Waffenklassen-Differenz
 

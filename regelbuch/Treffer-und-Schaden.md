@@ -61,7 +61,7 @@ Die Trefferpunkte (TP, [[Glossar#TP|TP]]) sind der Schaden nach der Rüstung, di
 
 - **Auge, Ellenbogen, Knie.** Die Trefferpunkte werden mit 2 malgenommen. Das gilt für das Auge (1), den rechten Ellenbogen (52), den linken Ellenbogen (65), das rechte Knie (78–79) und das linke Knie (88–89).
 - **Hals.** Bei TP > TS entsteht eine zusätzliche Blutung.
-- **Kopf.** Die Selbstbeherrschungsprobe ist zusätzlich um TP × 2 erschwert.
+- **Kopf.** Für die Selbstbeherrschungsprobe zählen die Trefferpunkte doppelt: Der Probenwert wird um TS − 2 × TP verändert statt um TS − TP.
 - **Herz und/oder Lunge, Organe (Unterleib).** Bei TP > TS entsteht eine zusätzliche Blutung.
 - **Schultergelenk.** Bei TP > TS kann der Arm auf der Seite des Gelenks W4 + 2 Kampfrunden (KR) nicht benutzt werden. Alle zweihändigen Nahkampf- und Fernkampf-Fähigkeiten sind in dieser Zeit gesperrt. Zusätzlich sinken die Attackeklasse und die Paradeklasse um je 1. Der Wurf 14 betrifft den linken, der Wurf 15 den rechten Arm.
 - **Hand.** Misslingt die Selbstbeherrschungsprobe, ist die Waffe entwaffnet: Die Paradeklasse sinkt für den Rest der laufenden Kampfrunde um 1. Danach braucht der Held W4 Kampfrunden, um die Waffe zu lokalisieren, und nimmt sie in der Kampfrunde danach auf. Das gilt für die rechte (53–54) wie für die linke Hand (66–67).
@@ -129,7 +129,7 @@ Es ist eine Option und kein Zwang. Der Angreifer darf auch bei einer guten, meis
 
 **Die schlimmste Unterzone** jeder Hauptzone, von der schlimmsten zur mildesten:
 
-- **Kopf:** Auge (Trefferpunkte × 2), Hals (1 zusätzliche Blutung), Kopf (Selbstbeherrschungsprobe um TP × 2 erschwert).
+- **Kopf:** Auge (Trefferpunkte × 2), Hals (1 zusätzliche Blutung), Kopf (Trefferpunkte zählen für die Selbstbeherrschungsprobe doppelt).
 - **Brust:** Schultergelenk (bei TP > TS ist der Arm W4 + 2 Kampfrunden nicht benutzbar), Herz und/oder Lunge (1 zusätzliche Blutung), Brust (kein Zusatzeffekt).
 - **Unterleib:** Organe (1 zusätzliche Blutung), Unterleib (kein Zusatzeffekt).
 - **Arm** (links und rechts): Ellenbogen (Trefferpunkte × 2), Hand (bei misslungener Selbstbeherrschungsprobe zusätzlich entwaffnet), Arm (kein Zusatzeffekt).
@@ -163,7 +163,7 @@ Jede Schadensquelle hat genau eine von drei Schadensarten: Scharf, Durchbohrend 
 ### Waffen und Sturz
 
 - **Nahkampfwaffen.** Jede Nahkampfwaffe hat genau eine Schadensart, gleich unter wie vielen Spezialisierungen sie trainierbar ist. Mehrere Spezialisierungen betreffen nur das Training und die Werte für Attacke und Parade, nicht die Schadensart. Das gilt auch für das orkische Bat’leth, die Doppelsense und die Armklingen ([[Nahkampfwaffen]]).
-- **Armklingen und Kampfstile.** Die vier Klauen-Zeilen der Armklingen (Drei Langklauen, Klaue, Pranke, Zwei Klauen) sind Scharf. Die übrigen fünf Armklingen-Zeilen behalten ihre Schadensart aus dem Waffenkatalog. Die sieben exotischen Kampfstile (Boxen, Elfische Kunst der Selbstverteidigung, Goblinische Kampfkunst, Katzenmenschen Kampfkunst, Orkisch’ Raufen, Ringen, Schattenkampf) sind Stumpf.
+- **Armklingen.** Die vier Klauen-Zeilen der Armklingen (Drei Langklauen, Klaue, Pranke, Zwei Klauen) sind Scharf. Die übrigen fünf Armklingen-Zeilen behalten ihre Schadensart aus dem Waffenkatalog.
 - **Schusswaffen.** Jede reine Schusswaffe (Bogen, Armbrust, Feuerwaffe, Blasrohr) ist Durchbohrend. Das Blasrohr richtet also wie alle Fernkampfwaffen durchbohrenden Schaden an. Einzige Ausnahme ist die Balläster, eine Armbrust, die eine murmelgroße Stahlkugel statt eines Bolzens schießt: Sie ist Stumpf.
 - **Wurfwaffen.** Eine geworfene Waffe behält auf Distanz ihre Schadensart als Nahkampfwaffe. Ein Wurfmesser ist Scharf, im Nahkampf wie im Wurf.
 - **Sturz.** Sturzschaden ist immer Stumpf.
@@ -291,7 +291,7 @@ Nach einer möglichen Minderung durchläuft jede Zonensumme die Schadenspipeline
 
 ## Die Selbstbeherrschungsprobe
 
-Die Selbstbeherrschungsprobe (SB-Probe, [[Glossar#SB|SB]]) klärt, wie der Held auf schweren Trefferschaden reagiert. Sie entscheidet, ob ein Treffer über den Verlust von Lebensenergie und Gesundheit hinaus einen Kontrollverlust auslöst, von Benommenheit bis Bewusstlosigkeit, und zusätzliche Behinderung erzeugt. Sie ist eine Tabellenprobe: Ein misslungener Wurf wird nach seinem Betrag in der Selbstbeherrschungstabelle nachgeschlagen.
+Die Selbstbeherrschungsprobe (SB-Probe, [[Glossar#SB|SB]]) klärt, wie der Held auf schweren Trefferschaden oder auf eine Wirkung reagiert, die diese Probe verlangt. Bei einem Treffer entscheidet sie, ob er über den Verlust von Lebensenergie und Gesundheit hinaus einen Kontrollverlust auslöst, von Benommenheit bis Bewusstlosigkeit, und zusätzliche Behinderung erzeugt. Sie ist eine Tabellenprobe: Ein misslungener Wurf wird nach seinem Betrag in der Selbstbeherrschungstabelle nachgeschlagen.
 
 ### Die Trefferschwelle
 
@@ -304,7 +304,7 @@ Die Trefferschwelle (TS) ist Vitalität + 5 plus die Summe aller Modifikatoren, 
 
 ### Wann die Probe fällig wird
 
-Die Probe ist nicht automatisch. Sie wird nur gewürfelt, wenn die Trefferpunkte (TP) einer Zonengruppe die Trefferschwelle übersteigen (TP > TS). Sonst gibt es weder eine Probe noch eine Auswirkung. Die einzige Ausnahme: Eine Fähigkeit des Angriffs verlangt die Probe ausdrücklich unabhängig davon, zum Beispiel bestimmte Effekte der Magiebeschwörung in der Spruchmagie.
+Die Probe wird gewürfelt, wenn die Trefferpunkte (TP) einer Zonengruppe die Trefferschwelle übersteigen (TP > TS) oder wenn eine Wirkung sie verlangt. Bei Schaden wird der Probenwert um TS − TP verändert. Das gilt auch, wenn ein Angriff die Probe verlangt, ohne dass die Trefferpunkte die Trefferschwelle übersteigen. Verlangt eine andere Wirkung die Probe, gilt nur die Erschwerung, die diese Wirkung vorgibt.
 
 Maßgeblich sind die Trefferpunkte nach dem Leberschutz. Was der Leberschutz aufnimmt, löst keine Probe aus und zählt nicht zur Summe. Erschöpft sich der Leberschutz mitten in einem Treffer, zählt für Auslösung und Summe nur der Teil dieses einen Treffers, der über den Leberschutz hinausgeht.
 
@@ -315,16 +315,19 @@ Maßgeblich sind die Trefferpunkte nach dem Leberschutz. Was der Leberschutz auf
 
 ```text
 Probenwert = (Mut + Willenskraft + Konstitution + Stärke + Selbstbeherrschung) / 7
-           + Vitalität + 12 + TS − TP
+           + Vitalität + 12
+
+bei Schaden zusätzlich: + TS − TP
 ```
 
 Mut, Willenskraft, Konstitution und Stärke sind [[Eigenschaften]]. Selbstbeherrschung ist eine [[Sonderfertigkeiten|Sonderfertigkeit]]. Vitalität ist ein [[Attribute|Attribut]]. Sie geht doppelt ein, als eigener Term und in der Trefferschwelle.
 
-Im Zähler stehen fünf Werte, der Teiler ist 7. Die Division wird sofort aufgerundet, erst dann werden die übrigen Terme addiert. Übersteigen die Trefferpunkte die Trefferschwelle, ist TS − TP negativ. Die Erschwerung ist also nur so groß wie der Betrag, um den die Trefferpunkte die Trefferschwelle übersteigen, nicht so groß wie die Trefferpunkte selbst. Der Probenwert kann bei hohem Schaden negativ werden. Eine Untergrenze gibt es nicht.
+Im Zähler stehen fünf Werte, der Teiler ist 7. Die Division wird sofort aufgerundet, erst dann werden die übrigen Terme addiert. Bei Schaden gilt: Übersteigen die Trefferpunkte die Trefferschwelle, ist TS − TP negativ. Die Erschwerung ist also nur so groß wie der Betrag, um den die Trefferpunkte die Trefferschwelle übersteigen, nicht so groß wie die Trefferpunkte selbst. Der Probenwert kann bei hohem Schaden negativ werden. Eine Untergrenze gibt es nicht.
+
+Am Kopf zählen die Trefferpunkte für die Erschwerung doppelt: Trifft der auslösende Treffer die Zone Kopf, wird der Probenwert um TS − 2 × TP verändert statt um TS − TP. Für Kreaturen mit mehreren Köpfen gilt das für die Kopf-Zeile jedes Kopfes ([[Kreaturen-im-Kampf]]).
 
 Zusätzlich erschwert:
 
-- **Kopf.** Trifft der auslösende Treffer die Zone Kopf, ist die Probe zusätzlich um TP × 2 erschwert. Für Kreaturen mit mehreren Köpfen gilt das für die Kopf-Zeile jedes Kopfes ([[Kreaturen-im-Kampf]]).
 - **Behinderung der Gruppe.** Ist in derselben Zonengruppe die Lebensenergie auf 0 gefallen und hat dabei eine Behinderung erzeugt, zählt für diese eine Probe nur der höhere der beiden Werte von Körperlicher und Mentaler Behinderung (KBE, MBE), nicht ihre Summe. Jede andere Behinderung des Helden zählt wie bei jeder Probe zusätzlich ([[Behinderung-und-Erschwerung]]).
 
 Gewürfelt wird W30 − W12. Die Probendifferenz ist der Probenwert minus der Wurf.
@@ -370,7 +373,7 @@ Schmerz aus einem Zauber oder Gift hat sieben Stufen. Jede Stufe erschwert die S
 
 Die [[Spruchmagie|Zauber]] In Pflanze verwandeln, Verwandlung, In Tier verwandeln, Last des Alters und Verjüngung sind qualvoll. Das Ziel würfelt je Minute Effektdauer eine Probe, die erste sofort. Der Zauber Kiemen ist unangenehm und verlangt eine einzige Probe. Ein Artefakt mit einem dieser Zauber wirkt genauso.
 
-**Erzählhilfe.** Der Meister kann die Wörter auch bei jedem Treffer benutzen. Maßgeblich ist, um wie viel die Selbstbeherrschungsprobe tatsächlich erschwert ist, am Kopf also mit dem Kopfzuschlag: 1–6 unangenehm, 7–13 schmerzhaft, 14–20 qualvoll, 21–27 unerträglich, 28–34 mörderisch, 35–41 höllisch, ab 42 unvorstellbar. An der Probe ändert das nichts.
+**Erzählhilfe.** Bei jedem Treffer mit Selbstbeherrschungsprobe steht für den Meister neben der Erschwerung das Wort der Schmerzstufe, zum Beispiel „Selbstbeherrschung 16, qualvoll“. Der Meister kann es zum Erzählen benutzen. Maßgeblich ist, um welchen Zahlenwert die Probe tatsächlich erschwert ist: 1–6 unangenehm, 7–13 schmerzhaft, 14–20 qualvoll, 21–27 unerträglich, 28–34 mörderisch, 35–41 höllisch, ab 42 unvorstellbar.
 
 ### Der Zustand „Verlorenen Gegenstand aufheben“
 
@@ -397,13 +400,14 @@ Der Held hat Trefferpunkte nach dem Leberschutz von 15 und die Trefferschwelle 1
 
 ```text
 (8 + 6 + 10 + 9 + 4) / 7 = 37 / 7 = 5,29, aufgerundet 6
-Probenwert = 6 + 7 + 12 + 12 − 15 = 22
+Probenwert = 6 + 7 + 12 = 25
+bei diesem Treffer: 25 + 12 − 15 = 22
 Wurf = 25, Probendifferenz = 22 − 25 = −3, Betrag 3
 ```
 
 Der Betrag 3 liegt in der Zeile 1–5: KBE +1, MBE +1, Benommenheit (Kampfklasse −1, 1 Kampfrunde).
 
-Traf derselbe Treffer zusätzlich die Zone Kopf, wäre der Probenwert um TP × 2 = 30 erschwert.
+Traf derselbe Treffer die Zone Kopf, wäre die Probe nicht um 3, sondern um 18 erschwert (12 − 2 × 15): 25 − 18 = 7.
 
 Zwei Treffer auf die Brust in derselben Kampfrunde: Der erste bringt TP 8, das liegt unter der Trefferschwelle 12, es gibt keine Probe. Der zweite bringt TP 6, die Summe ist 14 und übersteigt 12. Die erste Probe fällt erst beim zweiten Treffer, mit dem Wert 14.
 
