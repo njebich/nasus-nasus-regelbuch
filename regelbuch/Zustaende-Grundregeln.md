@@ -49,25 +49,31 @@ Die Zustände der Beherrschungs-Zauber (Schule Beherrschung in der [[Spruchmagie
 - **Gleicher Grad.** Der neue Zauber gewinnt, der alte Zustand endet.
 - **Der aktive Zustand hat den niedrigeren Grad.** Der neue Zauber gewinnt wie gewöhnlich, der alte Zustand endet (Muster 2).
 
-Welche Paare exklusiv sind, steht in der folgenden Übersicht. Sie gilt für die Zustände Befehligt, Beherrscht, Kontrolliert, Tick/Zwangsverhalten und Stumm ([[Zustaende-Katalog|Bewegungs- und Handlungskontrolle]]) sowie Konfus, Zorn, Verwirrung, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fixiert ([[Zustaende-Katalog|Emotion, Stimmung und Verhalten]]). Massen Raserei und Massen Besänftigung sind derselbe Zustand wie Berserker und Besänftigt, nur mit Massen-Parametern. Sie stehen in derselben Zeile.
+Welche Paare exklusiv sind, steht in der folgenden Übersicht. Sie gilt für die Zustände Befehligt, Beherrscht, Kontrolliert, Tick/Zwangsverhalten und Stumm ([[Zustaende-Katalog|Bewegungs- und Handlungskontrolle]]) sowie Konfus, Zorn, Verwirrung, Raserei, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fasziniert ([[Zustaende-Katalog|Emotion, Stimmung und Verhalten]]). Massen-Raserei und Massen Besänftigung sind derselbe Zustand wie Raserei und Besänftigt, nur mit Massen-Parametern. Sie stehen in derselben Zeile.
 
 **Mit jedem anderen Zustand dieser Übersicht stapelbar** (nie exklusiv): Tick/Zwangsverhalten und Stumm.
 
 **Exklusiv, die Gradregel greift:**
 
-- **Befehligt** mit Beherrscht, Kontrolliert, Konfus, Zorn, Verwirrung, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fixiert.
-- **Beherrscht** mit Befehligt, Kontrolliert, Konfus, Zorn, Verwirrung, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fixiert.
-- **Kontrolliert** mit Befehligt, Beherrscht, Konfus, Zorn, Verwirrung, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fixiert.
-- **Zorn** mit Befehligt, Beherrscht, Kontrolliert, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fixiert.
-- **Berserker** mit Befehligt, Beherrscht, Kontrolliert, Zorn, Verwirrung, Besänftigt, Zögernd und Lachanfall/Traurigkeit.
-- **Verwirrung** mit Befehligt, Beherrscht, Kontrolliert und Berserker.
-- **Besänftigt** mit Befehligt, Beherrscht, Kontrolliert, Zorn und Berserker.
-- **Zögernd** mit Befehligt, Beherrscht, Kontrolliert, Zorn und Berserker.
-- **Lachanfall/Traurigkeit** mit Befehligt, Beherrscht, Kontrolliert, Zorn und Berserker.
-- **Fixiert** mit Befehligt, Beherrscht, Kontrolliert und Zorn.
+- **Befehligt** mit Beherrscht, Kontrolliert, Konfus, Zorn, Verwirrung, Raserei, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fasziniert.
+- **Beherrscht** mit Befehligt, Kontrolliert, Konfus, Zorn, Verwirrung, Raserei, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fasziniert.
+- **Kontrolliert** mit Befehligt, Beherrscht, Konfus, Zorn, Verwirrung, Raserei, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fasziniert.
+- **Zorn** mit Befehligt, Beherrscht, Kontrolliert, Raserei, Besänftigt, Zögernd, Lachanfall/Traurigkeit und Fasziniert.
+- **Raserei** mit Befehligt, Beherrscht, Kontrolliert, Zorn, Verwirrung, Besänftigt, Zögernd und Lachanfall/Traurigkeit.
+- **Verwirrung** mit Befehligt, Beherrscht, Kontrolliert und Raserei.
+- **Besänftigt** mit Befehligt, Beherrscht, Kontrolliert, Zorn und Raserei.
+- **Zögernd** mit Befehligt, Beherrscht, Kontrolliert, Zorn und Raserei.
+- **Lachanfall/Traurigkeit** mit Befehligt, Beherrscht, Kontrolliert, Zorn und Raserei.
+- **Fasziniert** mit Befehligt, Beherrscht, Kontrolliert und Zorn.
 - **Konfus** mit Befehligt, Beherrscht und Kontrolliert.
 
 Jedes andere Paar dieser Zustände ist unabhängig stapelbar. Befehligt, Beherrscht und Kontrolliert sind also untereinander und mit allem außer Tick/Zwangsverhalten und Stumm exklusiv, und Konfus verträgt sich mit allen übrigen Zuständen außer diesen drei.
+
+## Zustand und Quelle
+
+Ein Zustand beschreibt nur, was für den Betroffenen gilt, solange er anliegt. Wirkungsdauer, Gegenprobe, Ziel und Grad stehen bei der Quelle, die ihn auslöst, etwa beim Zauber. Hat eine Quelle mehrere Wirkungen, gilt ihre Wirkungsdauer für alle, wenn bei einer Wirkung nichts anderes steht.
+
+Kommt derselbe Zustand aus mehreren Quellen, liegt er einmal an und endet erst mit der letzten. Ein Wert stapelt nur, wenn die Quelle das sagt. Endet ein Zustand von selbst, etwa durch einen Angriff, laufen die übrigen Wirkungen der Quelle weiter.
 
 ## Wann ein Zustand von selbst endet
 
@@ -110,7 +116,7 @@ Nicht jede Wirkung, gegen die das Opfer eine Gegenprobe würfelt, ist ein Zustan
 - **Zwei Blutungen.** Ein Treffer mit einer Waffe mit der Eigenschaft „Starke Blutung“ erzeugt eine Wunde, die eine Blutung auslöst, und eine zusätzliche Blutung. Das sind zwei Blutungen, die sich addieren: −2 Gesundheit pro Minute, ohne Deckel. Die Blutungen laufen auch bei Bewusstlosigkeit weiter. Die Fähigkeit Blutmagie II erzeugt keine eigene Blutung. Er stellt nur sicher, dass mindestens eine Wunde besteht.
 - **Zwei Abhängigkeiten.** Ein Held hat Psychische und Physische Abhängigkeit zugleich. Beide ergänzen einander, keine schließt die andere aus. Beide sind symptomlos, der Meister entscheidet über die Auswirkung. Der Zauber „Zwang unterdrücken“ hebt nur die psychische für seine Wirkungsdauer auf, „Entzug lindern“ halbiert nur die physische. Eine dauerhafte Heilung ist nicht bekannt.
 - **Schmerz unterdrückt.** Der Held steht unter „Schmerz unterdrückt“ (Beherrschung, Grad 3). Er trägt eine generelle Behinderung von 1, also 1 körperliche und 1 mentale Behinderung. Seine Trefferschwelle ist vervierfacht, und die Behinderung, die aus Schaden stammt, zählt 0. Der Zustand endet mit dem Ablauf der Zeit, mit einer erfolgreichen Gegenprobe oder wenn der Magus die Aufrechterhaltung aufgibt. Dann kehrt die unterdrückte Behinderung vollständig zurück. Geheilt ist nichts.
-- **Die Gradregel.** Ein Charakter steht unter Zorn (Grad 3). Ein zweiter Magus wirkt Berserker (Grad 4) auf ihn. Berserker und Zorn sind exklusiv, und der neue Grad 4 ist höher als der aktive 3: Berserker gewinnt, Zorn endet. Wäre ein Berserker von Grad 3 gewirkt worden, wäre er gescheitert wie eine nicht erfolgreiche Zauberprobe, mit halben Manakosten, und Zorn bliebe aktiv.
-- **Der Bruch der Trefferschwelle.** Ein Opfer von Konfus erleidet Schaden über seiner Trefferschwelle. Konfus endet ohne Probe. Steht es gleichzeitig unter Fixiert (mit Konfus unabhängig stapelbar), endet Fixiert dadurch nicht.
+- **Die Gradregel.** Ein Charakter steht unter Zorn (Grad 3). Ein zweiter Magus wirkt Raserei (Grad 4) auf ihn. Raserei und Zorn sind exklusiv, und der neue Grad 4 ist höher als der aktive 3: Raserei gewinnt, Zorn endet. Wäre eine Raserei von Grad 3 gewirkt worden, wäre sie gescheitert wie eine nicht erfolgreiche Zauberprobe, mit halben Manakosten, und Zorn bliebe aktiv.
+- **Der Bruch der Trefferschwelle.** Ein Opfer von Konfus erleidet Schaden über seiner Trefferschwelle. Konfus endet ohne Probe. Steht es gleichzeitig unter Zorn (mit Konfus unabhängig stapelbar), endet Zorn dadurch nicht.
 - **Akute Lebensgefahr.** Ein Opfer von Lachanfall wird angegriffen. Der Lachanfall endet ohne Probe.
 - **Kein Zustand.** Ermutigen (Grad 1) wird gewirkt, die Gegenprobe des Opfers misslingt. Es entsteht keine Zustands-Eintragung. Die Entscheidung „ermutigt zur Tat“ ist sofort endgültig.

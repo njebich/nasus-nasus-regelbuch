@@ -1,6 +1,6 @@
 ---
 title: "Zustände: Katalog"
-aliases: [Zustände: Katalog, Zustaende-Katalog, Zustandskatalog, Zustände, Bewusstsein und Vitalstatus, Bewegungs- und Handlungskontrolle, Emotion, Stimmung und Verhalten, Körperliche Schadensfolgen, Abhängigkeit und Sucht, Schmerzsteuerung, Umwelt und Elementfolge, Schlaf, Koma, Bewusstlos, Bewusstlosigkeit, Herzstillstand, Wehrlos, Versteinert, Beherrscht, Kontrolliert, Tick, Zwangsverhalten, Stumm, Konfus, Zorn, Verwirrung, Berserker, Massen Raserei, Besänftigt, Massen Besänftigung, Zögernd, Lachanfall, Traurigkeit, Fixiert, Magische Verbindungen, Geistesbund]
+aliases: [Zustände: Katalog, Zustaende-Katalog, Zustandskatalog, Zustände, Bewusstsein und Vitalstatus, Bewegungs- und Handlungskontrolle, Emotion, Stimmung und Verhalten, Körperliche Schadensfolgen, Abhängigkeit und Sucht, Schmerzsteuerung, Umwelt und Elementfolge, Schlaf, Koma, Bewusstlos, Bewusstlosigkeit, Herzstillstand, Wehrlos, Versteinert, Beherrscht, Kontrolliert, Tick, Zwangsverhalten, Stumm, Konfus, Zorn, Verwirrung, Raserei, Massen-Raserei, Besänftigt, Massen Besänftigung, Zögernd, Lachanfall, Traurigkeit, Fasziniert, Magische Verbindungen, Geistesbund]
 status: entwurf
 ---
 
@@ -14,7 +14,7 @@ Der Katalog hat acht Blöcke:
 
 1. **Bewusstsein und Vitalstatus:** Wehrlos, Schlaf, Koma, Bewusstlos, Herzstillstand.
 2. **Bewegungs- und Handlungskontrolle:** Versteinert, Befehligt, Beherrscht, Kontrolliert, Tick/Zwangsverhalten, Stumm.
-3. **Emotion, Stimmung und Verhalten:** Konfus, Zorn, Verwirrung, Berserker, Besänftigt, Zögernd, Lachanfall/Traurigkeit, Fixiert.
+3. **Emotion, Stimmung und Verhalten:** Konfus, Zorn, Verwirrung, Raserei, Besänftigt, Zögernd, Lachanfall/Traurigkeit, Fasziniert.
 4. **Körperliche Schadensfolgen:** Blutung, Wunde, Brüche, Amputation, Krankheit und Gift.
 5. **Abhängigkeit und Sucht:** Psychische und Physische Abhängigkeit.
 6. **Schmerzsteuerung:** Schmerz unterdrückt, Adrenalinschub.
@@ -232,77 +232,77 @@ Für die Gegenproben gilt die Beschreibung unter „Die Gegenprobe gegen Beherrs
 
 ### Konfus
 
-**Auslöser.** Der Zauber Konfus (Beherrschung, Grad 3). Das Opfer kann Freund und Feind nicht mehr unterscheiden und greift zufällig ein Ziel an. Gegenprobe auf Intelligenz, alle 10 Sekunden.
+**Auslöser.** Der Zauber Konfus (Beherrschung, Grad 3). Wirkungsdauer Macht in Sekunden. Gegenprobe auf Intelligenz, alle Magie Sekunden.
 
-**Wirkung.** Das Ziel ist zufällig unter allen Freunden und Feinden in Reichweite, und für das Opfer sind sie nicht zu unterscheiden. Es wird einmal beim Eintritt der Wirkung bestimmt und bleibt für die ganze Wirkungsdauer gleich. Bei jeder Handlung neu zu würfeln ist nicht vorgesehen. Konfus erzwingt keinen Kampf: Ist das Opfer nicht im Kampf, passiert nichts, bis es dazu kommt. Auch der Magus selbst kann getroffen werden. Er ist nicht ausgenommen.
+**Wirkung.** Das Opfer kann Freund und Feind nicht unterscheiden. Sein Ziel wird zufällig unter allen in Reichweite bestimmt, auch der Magus kann getroffen werden. Das Ziel bleibt, solange der Zustand anliegt. Wird es kampfunfähig, wird sofort ein neues bestimmt. Konfus erzwingt keinen Kampf: Ist das Opfer nicht im Kampf, passiert nichts, bis es dazu kommt.
 
-Wird das aktuelle Ziel kampfunfähig, wird sofort ein neues Ziel zufällig bestimmt. Der Konfuse kann nicht erkennen, ob das alte Ziel tot oder nur kampfunfähig ist. Für den Auslöser ist der Unterschied bedeutungslos.
-
-**Dauer und Ende.** Erleidet das Opfer Schaden über seiner Trefferschwelle, endet Konfus sofort und ohne Probe ([[Zustaende-Grundregeln]]).
+**Ende.** Schaden über der Trefferschwelle beendet Konfus ohne Probe ([[Zustaende-Grundregeln]]).
 
 ### Zorn
 
-**Auslöser.** Der Zauber Zorn (Beherrschung, Grad 3). Wirkungsdauer Macht ÷ 3 Sekunden. Gegenprobe auf Intelligenz, alle 10 Sekunden.
+**Auslöser.** Der Zauber Zorn (Beherrschung, Grad 3). Wirkungsdauer Macht ÷ 3 Sekunden. Gegenprobe auf Intelligenz, alle Magie Sekunden.
 
-**Wirkung.** Das Opfer greift das nächstliegende Ziel an, das es am wenigsten mag. Sind alle Ziele in Reichweite neutral oder freundlich, passiert nichts, bis ein unsympathisches Ziel oder ein Feind in Sicht kommt.
+**Wirkung.** Das Opfer greift das nächste Ziel in Reichweite an, das ihm unsympathisch ist. Wer das ist, entscheidet der Meister. Gibt es kein solches Ziel, passiert nichts, bis eines in Sicht kommt.
 
 ### Verwirrung
 
-**Auslöser.** Der Zauber Verwirrung (Beherrschung, Grad 4). Gegenprobe auf Intelligenz, einmalig.
+**Auslöser.** Der Zauber Verwirrung (Beherrschung, Grad 4). Wirkungsdauer W6 + 3 × Magie Sekunden. Gegenprobe auf Intelligenz, einmalig.
 
-**Wirkung.** Das Opfer hat eine Amnesie von W6 + 3 × Magie Sekunden. Es vergisst seine Identität, den Ort und seine aktuelle Tätigkeit. Alle Bekannten werden zu Fremden. Es kann keine WHK anwenden. Das ist eine reine Anwendungssperre, die Werte bleiben unberührt. Seine Kampffertigkeiten sind vollständig unbeeinflusst.
+**Wirkung.** Das Opfer hat eine Amnesie: Es vergisst, wer es ist, wo es ist und was es gerade tut. Alle Bekannten werden zu Fremden. Es kann keine WHK anwenden, die Werte bleiben unverändert. Kampffertigkeiten sind nicht betroffen. Es kann Freund und Feind nicht sicher unterscheiden, wen es wofür hält, entscheidet der Meister.
 
-**Besonderheiten.** Eine Sonderregel gilt nur, wenn die Verwirrung erst während eines laufenden Kampfes eintritt: Das Opfer verliert 1 Kampfrunde lang die Initiative, seine Paradeklasse und Ausweichklasse sinken um 1, und es darf nur parieren und ausweichen. In den 2 Kampfrunden danach kann es normal parieren und ausweichen, aber nicht angreifen. War der Zustand schon vor dem Kampf aktiv, entfällt diese Folge. Der Verwirrte reagiert dann direkt auf Angreifer, kann Freund und Feind aber weiterhin nicht intuitiv unterscheiden.
+**Tritt Verwirrung während eines Kampfes ein:**
 
-**Beispiel.** Ein Charakter, dessen Verwirrung schon vor Kampfbeginn aktiv war, gerät in einen Kampf. Es gibt keine Sonderfolge über 3 Kampfrunden. Er reagiert direkt auf Angreifer, verwechselt aber bei jeder eigenen Zielwahl weiterhin möglicherweise Freund und Feind.
+| Kampfrunde | Das Opfer darf | Zusätzlich |
+|---|---|---|
+| 1. | nur parieren oder ausweichen | Kampfklasse −1, es ist Ini-Letzter |
+| 2. und 3. | nur parieren oder ausweichen | – |
+| ab der 4. | alles, auch angreifen | – |
 
-### Berserker und Massen Raserei
+Beginnt der Kampf, während das Opfer schon verwirrt ist, gibt es diese drei Runden nicht.
 
-**Auslöser.** Berserker (Beherrschung, Grad 4) trifft ein Einzelziel, Massen Raserei (Beherrschung, Grad 7) eine Fläche. Die Wirkung ist wortgleich, die Gegenprobe nicht:
+### Raserei
 
-- **Berserker:** Gegenprobe auf Intelligenz, alle 5 Sekunden.
-- **Massen Raserei:** Massen-Gegenprobe auf Mut, alle Magie × 3 Sekunden.
+**Auslöser.** Raserei (Beherrschung, Grad 4) trifft ein Einzelziel, Massen-Raserei (Beherrschung, Grad 7) eine Fläche. Beide wirken Macht ÷ 2 Sekunden.
 
-**Wirkung.** Das Opfer greift ein Ziel in Reichweite an, das es selbst frei wählt. Das können auch Freunde und Neutrale sein, wenn kein unsympathisches Ziel da ist. Darin unterscheidet sich Berserker von Zorn, das auf ein unsympathisches Ziel wartet. Das Opfer darf keine Zauber wirken, solange der Zustand läuft. Initiative und Mut steigen um 3.
+- **Raserei:** Gegenprobe auf Intelligenz, alle 5 Sekunden.
+- **Massen-Raserei:** Massen-Gegenprobe auf Mut, alle Magie × 3 Sekunden.
 
-**Beispiel.** Massen Raserei trifft eine Gruppe von 3 Zielen mit Mut 10, 12 und 15, der Magus hat Macht 50. Jedes Ziel würfelt einzeln eine Probe auf seinen Mut. Zum Mut kommt die Summe der Macht-Werte der drei Ziele, abgezogen wird die Macht des Magus von 50.
+**Wirkung.** Das Opfer muss ein Ziel in Reichweite angreifen, das es frei wählt. Das können auch Freunde und Neutrale sein, wenn kein unsympathisches Ziel da ist. Anders als bei Zorn wartet es nicht. Es darf nicht zaubern. Initiative und Mut steigen um 3.
 
 ### Besänftigt
 
-**Auslöser.** Besänftigen (Beherrschung, Grad 2, Einzelziel) und Massen Besänftigung (Beherrschung, Grad 5).
+**Auslöser.** Besänftigen (Beherrschung, Grad 2, Einzelziel) wirkt Magie Minuten, Massen-Besänftigung (Beherrschung, Grad 5) Macht Minuten.
 
 - **Besänftigen:** Gegenprobe auf Willenskraft, einmalig.
-- **Massen Besänftigung:** Massen-Gegenprobe auf Willenskraft, alle 60 Sekunden.
+- **Massen-Besänftigung:** Massen-Gegenprobe auf Willenskraft, alle 60 Sekunden.
 
-**Wirkung.** Das Opfer verliert jeden Drang zu töten. Es bleibt aber ruhig-nachtragend: Nach dem Ende des Zaubers kann es jederzeit wieder wütend werden, auch ohne neuen Auslöser.
+**Wirkung.** Das Opfer verliert jeden Drang zu töten. Es bleibt ruhig, aber nachtragend: Nach dem Ende kann es jederzeit wieder wütend werden, auch ohne neuen Anlass.
 
-**Dauer und Ende.** Der Zustand endet sofort und ohne Probe, wenn das Opfer einen Angriff auf die eigene Gruppe wahrnimmt, gleichgültig, ob der Angriff trifft. Das gilt für beide Varianten.
+**Ende.** Nimmt das Opfer einen Angriff auf die eigene Gruppe wahr, endet der Zustand ohne Probe, auch wenn der Angriff nicht trifft.
 
 ### Zögernd
 
-**Auslöser.** Der Zauber Zögern (Beherrschung, Grad 2). Dauer 1W4 + Magie Sekunden. Gegenprobe auf Intelligenz, einmalig.
+**Auslöser.** Der Zauber Zögern (Beherrschung, Grad 2). Wirkungsdauer W4 + Magie Sekunden. Gegenprobe auf Intelligenz, einmalig.
 
-**Wirkung.** Erlaubt sind Parieren und defensives Ausweichen. Verboten sind offensives Ausweichen (auch Riposten über die Differenz der Paradeklassen), Attacke, Fernkampfangriff und Zielen, und jedes neue Zaubern ([[Kampfrunde-Aktionen-Initiative-und-Sicht]]).
+**Wirkung.** Das Opfer darf sich nur verteidigen: parieren und defensiv ausweichen. Es darf nicht angreifen, nicht zielen, nicht offensiv ausweichen und nicht aus der Parade heraus zurückschlagen ([[Kampfrunde-Aktionen-Initiative-und-Sicht]]). Es darf keinen neuen Zauber beginnen.
 
-**Besonderheiten.** Ein Zauber, den das Opfer beim Eintritt des Zögerns schon begonnen hat, wird nicht abgebrochen. Er wird zu Ende gesprochen, aber bis zum Ende des Zögerns gehalten. Erst danach beginnt die Effektdauer ([[Magie-Wirkungsdauer-und-Konzentration|Magie: Wirkungsdauer und Konzentration]]).
-
-**Beispiel.** Ein Charakter beginnt, einen Zauber zu wirken, und wird währenddessen vom Zögern getroffen. Der Zauber wird trotzdem zu Ende gesprochen, aber gehalten. Erst wenn das Zögern endet, beginnt die Effektdauer.
+**Begonnene Zauber.** Ein schon begonnener Zauber wird zu Ende gesprochen und gehalten. Er wirkt erst, wenn Zögernd endet. Läuft vorher die Haltezeit ab, muss er fallen gelassen werden ([[Magie-Wirkungsdauer-und-Konzentration|Magie: Wirkungsdauer und Konzentration]]).
 
 ### Lachanfall und Traurigkeit
 
-**Auslöser.** Lachanfall und Traurigkeit sind ein Eintrag mit einem Parameter: dem Gefühl. Beide Zauber gehören zur Beherrschung, Grad 2. Gegenprobe beider auf Willenskraft, einmalig.
+**Auslöser.** Die Zauber Lachanfall und Traurigkeit (Beherrschung, Grad 2). Der Lachanfall wirkt Magie ÷ 2 Minuten, die Traurigkeit Magie Minuten. Gegenprobe auf Willenskraft, einmalig.
 
-**Wirkung.** Das Opfer erlebt einen unkontrollierten Gefühlsausbruch, Lachen oder Weinen. Es bleibt geistig klar, ist aber wehrlos (siehe „Wehrlos“) und vollständig handlungsunfähig.
+**Wirkung.** Unkontrollierter Gefühlsausbruch. Das Opfer ist geistig klar, aber wehrlos (siehe „Wehrlos“) und kann nicht handeln.
 
-**Dauer und Ende.** Der Lachanfall dauert Magie ÷ 2 Minuten, die Traurigkeit Magie Minuten. Der Unterschied ist Absicht. Wird das Opfer in akuter Lebensgefahr, zum Beispiel durch einen Angriff, endet der Zustand sofort und ohne Probe ([[Zustaende-Grundregeln]]).
+**Ende.** Akute Lebensgefahr beendet den Zustand ohne Probe ([[Zustaende-Grundregeln]]).
 
-### Fixiert
+### Fasziniert
 
-**Auslöser.** Der Massenzauber Aufmerksamkeit (Beherrschung, Grad 4), mit Kugel-Reichweite. Massen-Gegenprobe auf Intelligenz, alle 5 Sekunden.
+**Auslöser.** Der Massenzauber Aufmerksamkeit (Beherrschung, Grad 4). Wirkungsdauer Magie Minuten. Massen-Gegenprobe auf Intelligenz, alle 5 Sekunden.
 
-**Wirkung.** Jedes Opfer starrt schlagartig auf den Magus und bleibt geistig klar. Nur aktives Handeln ist blockiert. Verteidigen, also Parieren und Ausweichen, bleibt möglich: Anders als bei Lachanfall und Traurigkeit ist das Opfer nicht wehrlos.
+**Wirkung.** Das Opfer starrt schlagartig auf den Magus und ist geistig klar. Es kann nicht aktiv handeln, darf aber parieren und ausweichen. Es ist nicht wehrlos.
 
-**Dauer und Ende.** Der Zauber ist anhaltend, der Zustand läuft deshalb auch ohne Sichtkontakt zum Magus weiter. Er endet sofort und ohne Probe, wenn das Opfer selbst angegriffen wird oder in akuter Lebensgefahr ist ([[Zustaende-Grundregeln]]).
+**Ende.** Akute Lebensgefahr beendet den Zustand ohne Probe ([[Zustaende-Grundregeln]]).
 
 ## Körperliche Schadensfolgen
 
