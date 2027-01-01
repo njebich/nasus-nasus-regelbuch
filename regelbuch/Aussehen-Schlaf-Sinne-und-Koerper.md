@@ -17,7 +17,7 @@ Besondere Fähigkeiten, Schwächen und das Kind der Fröhlichkeit stehen im Kapi
 Aussehen und Schlaf sind Pflichtprofile. Der Spieler wählt für jedes genau eine Stufe, und die Stufen schließen einander aus. Wählt er nichts, gilt bei beiden die Stufe Normal.
 
 - Bei der Erschaffung lässt sich die Stufe frei wechseln. Die EP werden 1:1 abgerechnet.
-- Mit dem Abschluss der Erschaffung steht die Stufe fest. Danach ändert nur der Meister sie, auch weg von Normal.
+- Mit dem Abschluss der Erschaffung steht die Stufe fest. Danach ändert nur der Meister sie, auch weg von Normal. Das Aussehen kann außerdem eine Wirkung verschieben, die das ausdrücklich kann.
 - Vor dem Abschluss weist das Regelwerk den Spieler auf jede Stufe hin, die von Normal abweicht. Normal selbst erscheint dort nicht.
 
 ### Zusatzmerkmale, Sehen und Körper
@@ -48,25 +48,25 @@ Auch Zauber und Alchemika können ein Sicht-Merkmal befristet verleihen oder, wi
 
 Das Aussehen bestimmt, wie leicht der Held mit seiner Ausstrahlung Eindruck macht und wie leicht sich andere an sein Gesicht erinnern. Es gibt sieben Stufen. Jeder Spieler darf jede Stufe wählen, unabhängig von der Ausstrahlung seines Helden.
 
-| Stufe | EP | Proben, in die die Ausstrahlung eingeht | Beschreibung durch einen Zeugen |
+| Stufe | EP | Grundfertigkeiten und Probe auf Ausstrahlung | WHK |
 |---|---|---|---|
-| Abstoßend | Held bekommt 180 | erschwert um 6 | Intelligenzprobe erleichtert um 6 |
-| Hässlich | Held bekommt 90 | erschwert um 4 | Intelligenzprobe erleichtert um 3 |
-| Unterdurchschnittlich | Held bekommt 30 | erschwert um 2 | unverändert |
+| Abstoßend | Held bekommt 180 | erschwert um 6 | erschwert um 3 |
+| Hässlich | Held bekommt 90 | erschwert um 4 | erschwert um 2 |
+| Unterdurchschnittlich | Held bekommt 30 | erschwert um 2 | erschwert um 1 |
 | Normal | 0 | unverändert | unverändert |
-| Hübsch | Held zahlt 30 | erleichtert um 2 | unverändert |
-| Schön | Held zahlt 90 | erleichtert um 4 | Intelligenzprobe erleichtert um 3 |
-| Atemberaubend | Held zahlt 180 | erleichtert um 6 | Intelligenzprobe erleichtert um 6 |
+| Hübsch | Held zahlt 30 | erleichtert um 2 | erleichtert um 1 |
+| Schön | Held zahlt 90 | erleichtert um 4 | erleichtert um 2 |
+| Atemberaubend | Held zahlt 180 | erleichtert um 6 | erleichtert um 3 |
 
 ### Wirkung auf Proben
 
-Die Modifikatoren der dritten Spalte gelten für alle Proben auf [[Grundfertigkeiten]], auf Wissens-, Handwerks- und Kulturfertigkeiten ([[Glossar#WHK|WHK]], Kapitel [[Wissens-Handwerks-und-Kulturfertigkeiten]]), in die die Ausstrahlung oder ihr Eigenschaftsbonus eingeht. Ein negatives Aussehen erschwert diese Proben, ein positives erleichtert sie ([[Behinderung-und-Erschwerung|Erschwerung]]).
+Das Aussehen wirkt nur auf drei Arten von Proben: auf Proben auf [[Grundfertigkeiten]], in die die Ausstrahlung eingeht, auf die Probe auf die Ausstrahlung selbst und auf Wissens-, Handwerks- und Kulturfertigkeiten ([[Glossar#WHK|WHK]], Kapitel [[Wissens-Handwerks-und-Kulturfertigkeiten]]), in die der Eigenschaftsbonus Ausstrahlung eingeht. Bei den WHK gilt der halbe Wert. Ein negatives Aussehen erschwert diese Proben, ein positives erleichtert sie ([[Behinderung-und-Erschwerung|Erschwerung]]).
 
-Nicht betroffen sind Proben ohne Ausstrahlung oder Eigenschaftsbonus Ausstrahlung, außerdem Kampfproben, Zauberproben und reine Eigenschaftsproben, auch die Probe auf die blanke Ausstrahlung.
+Auf alles andere wirkt es nicht, auch nicht auf Zauber, Wunder oder Mana.
 
 ### Das Aussehen durch Verwandlung ändern
 
-Der Zauber Verwandlung ([[Spruchmagie]]) kann das Aussehen auf dieser Skala verschieben, auch lange nach der Erschaffung. Der Magus bestimmt die neue Stufe. Geht es nach oben, kostet das die Differenz in EP, notfalls auf Kredit. Geht es nach unten, werden die EP gutgeschrieben.
+Der Zauber Verwandlung ([[Spruchmagie]]) kann das Aussehen auf dieser Skala verschieben, auch lange nach der Erschaffung. Der Magus bestimmt die neue Stufe. Geht es nach oben, kostet das die Differenz in EP. Reichen die EP nicht, gehen sie ins Minus ([[Abenteuer-Entwicklungs-und-Talentpunkte]]). Geht es nach unten, werden die EP gutgeschrieben.
 
 Während der Effektdauer muss das Ziel bewegungslos bleiben. Jede Bewegung, auch eine unfreiwillige, lässt den Zauber fallen. Dann sinkt das Aussehen vom bisherigen Stand, und die EP werden gutgeschrieben:
 
@@ -80,7 +80,7 @@ Tiefer als Abstoßend sinkt es nicht. Die Änderung bleibt. Antimagie hebt sie n
 
 ### Wiedererkennen: die Probe des Zeugen
 
-Will jemand das Gesicht des Helden später beschreiben, legt er eine [[Glossar#Int|Intelligenz]]probe ab. Bei Abstoßend, Hässlich, Schön und Atemberaubend fällt sie leichter: um 6, 3, 3 und 6. Es fällt allen leicht, sich an den Helden zu erinnern. Bei Unterdurchschnittlich, Normal und Hübsch ändert das Aussehen die Probe nicht.
+Will jemand das Gesicht eines Helden später treffend beschreiben, legt er eine [[Glossar#Int|Intelligenz]]probe ab. Das gilt für jeden Helden. Bei Abstoßend, Hässlich, Schön und Atemberaubend fällt sie leichter: um 6, 3, 3 und 6. Es fällt allen leicht, sich an den Helden zu erinnern. Bei Unterdurchschnittlich, Normal und Hübsch ändert das Aussehen die Probe nicht.
 
 ### Allerweltsgesicht (250 EP)
 
@@ -99,7 +99,7 @@ Hat der Held in einer Region Ruhm erlangt, kann der Meister die Wirkung des Alle
 
 ### Beispiele
 
-- **Schön (90 EP).** Der Spieler zahlt 90 EP. Der Held erhält auf alle Proben auf Grundfertigkeiten und WHK, in die die Ausstrahlung oder ihr Eigenschaftsbonus eingeht, eine Erleichterung um 4. Will ein Zeuge ihn später beschreiben, ist dessen Intelligenzprobe um 3 erleichtert.
+- **Schön (90 EP).** Der Spieler zahlt 90 EP. Proben auf Grundfertigkeiten mit Ausstrahlung und die Probe auf Ausstrahlung sind um 4 erleichtert, WHK mit dem Eigenschaftsbonus Ausstrahlung um 2. Will ein Zeuge ihn später beschreiben, ist dessen Intelligenzprobe um 3 erleichtert.
 - **Normal mit Allerweltsgesicht (250 EP), Eigenschaftsbonus Ausstrahlung 4.** Das Aussehen verändert keine Probe. Der Zeuge würfelt zuerst eine Sinnesschärfe-Probe, erschwert um 12 − 4 = 8, dann eine Intelligenzprobe, erschwert um 8. Nur wenn beide gelingen, ist seine Beschreibung aussagekräftig.
 - **Atemberaubend mit Allerweltsgesicht, Eigenschaftsbonus Ausstrahlung 4.** Der Zeuge würfelt die Sinnesschärfe-Probe, erschwert um 8. Seine Intelligenzprobe ist dann um 8 − 6 = 2 erschwert. Beide müssen gelingen.
 
@@ -118,7 +118,7 @@ Die Schlaftiefe bestimmt, wie gut sich der Held im Schlaf erholt und wie leicht 
 
 Die Regenerationsklasse verschiebt die Registufe des Helden ([[Gesundheit-und-Mana-Regeneration|Gesundheit und Mana: Regeneration]]). Das gilt für den Schlafwurf des Manas und für den Schlafwurf der Gesundheit und der Lebensenergie ([[Glossar#LE|LE]]) gleichermaßen.
 
-Die Verschiebung rechnet sich additiv mit dem Malus der getragenen Rüstung auf die Registufe und mit Alchemika, die auf die Regenerationsklasse wirken. Die Regigift-Familie senkt die Regenerationsklasse um 2, 4 oder 7 und erzwingt einen leichten Schlaf. Das Ergebnis bleibt auf der Skala der Registufe: Werte unter 0 zählen als 0, Werte über 7 als 7.
+Die Regenerationsklasse der Schlafstufe wird zur gültigen Regenerationsklasse addiert.
 
 ### Wahrnehmung im Schlaf
 

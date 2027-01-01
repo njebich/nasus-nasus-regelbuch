@@ -97,7 +97,7 @@ Jedes Talent hat feste Kosten im Katalog. Jedes Talent, das der Held aktuell hä
 
 Ein freiwilliger Kauf, der die verfügbaren EP oder die verfügbaren TaP unter 0 drücken würde, wird als Ganzes abgelehnt. Es wird nichts davon ausgeführt.
 
-Die einzige Ausnahme ist der Strafeintrag bei Wiederbelebung (siehe unten). Er ist kein freiwilliger Kauf und wird immer angewendet, auch wenn er die verfügbaren EP unter 0 drückt. Ein Held mit verfügbaren EP unter 0 ist ungültig und darf nicht gespielt werden, bis er durch Rückgabe anderer Käufe wieder mindestens 0 verfügbare EP hat.
+Es gibt zwei Ausnahmen: den Strafeintrag bei Wiederbelebung (siehe unten) und eine Wirkung, die das Aussehen nach oben verschiebt ([[Aussehen-Schlaf-Sinne-und-Koerper]]). Beide werden immer angewendet, auch wenn die verfügbaren EP unter 0 fallen. Der Held bleibt für das laufende Abenteuer spielbar. Danach ist er erst wieder spielbar, wenn er 0 oder mehr verfügbare EP hat, durch neue EP oder durch Rückgabe anderer Käufe.
 
 ## Für wen es gilt
 
