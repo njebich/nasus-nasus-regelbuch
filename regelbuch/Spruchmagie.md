@@ -212,6 +212,10 @@ Was aus dem Zauber wird, hängt von der Zauberart ab:
 
 Reicht das Mana für die fälligen Kosten, auch nach einer Pechsprobe, gibt es keinen Manabrand.
 
+## Nasium
+
+Auf eine Waffe oder einen Schild aus Nasium kostet jeder Zauber nur das halbe Mana. Der halbe Wert wird aufgerundet. „Aus Nasium“ heißt: Nasium ist das beim Bau gewählte Material. Einlagen, Drähte und Überzüge zählen nicht. Bei Rüstungen und Artefakten hat Nasium keine Wirkung.
+
 ## Ausdauerkosten
 
 Zaubern kostet zusätzlich zum Mana Ausdauer ([[Ausdauer]]). Beide Kosten werden unabhängig voneinander gezahlt.

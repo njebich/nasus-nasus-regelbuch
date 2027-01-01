@@ -64,8 +64,6 @@ Zwei Zauber der Artefaktmagie erschaffen ein Artefakt ([[Spruchmagie]]):
 | Wirkungsdauer | permanent | permanent |
 | Mana | Kosten des gebundenen Zaubers × 2 + 20 | 40 + Kosten des gebundenen Zaubers × 4 |
 
-**Nasium.** Wird ein Zauber in einen Gegenstand aus Nasium gebunden, zählen die Kosten des gebundenen Zaubers nur einfach statt doppelt oder vierfach. Die 20 oder 40 Mana kommen wie sonst dazu. Der Seelenstein richtet sich nach dem geringeren Mana.
-
 Was Vorbereitungs-, Effekt- und Wirkungsdauer bedeuten, steht in [[Magie-Wirkungsdauer-und-Konzentration|Magie: Wirkungsdauer und Konzentration]]. Die permanente Wirkungsdauer meint die Bindung: Sie besteht, bis das Artefakt zerstört wird, bei einmaligen wie bei permanenten Artefakten.
 
 Das Mana ist beim Magier dauerhaft gebunden. Es fehlt ihm, bis das Artefakt zerstört wird. Erst dann regeneriert es normal.
