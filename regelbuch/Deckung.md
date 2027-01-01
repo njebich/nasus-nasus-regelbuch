@@ -89,12 +89,12 @@ Die Dicke ist die durchschossene Wandstärke in Zentimetern. Der Meister schätz
 | Stein (Mauer, Fels, Steinplatte) | (15 − 3) / 2 = 6 | 6 |
 | Knochen, Chitin | (15 − 4) / 2 = 5,5, aufgerundet | 6 |
 | Bronze | (15 − 2) / 2 = 6,5, aufgerundet | 7 |
-| Eisen (Blech, Gitter, Beschlag) | (15 − 1) / 2 = 7 | 7 |
-| Erdwall (aufgeschütteter Wall, Schanze) | wie Eisen | 7 |
+| Eisen (Blech, Gitter, Beschlag) | (15 + 0) / 2 = 7,5, aufgerundet | 8 |
+| Erdwall (aufgeschütteter Wall, Schanze) | wie Eisen | 8 |
 | Stahl | (15 + 2) / 2 = 8,5, aufgerundet | 9 |
 | Sandsack (Sandsackbarrikade) | wie Stahl | 9 |
 
-Bei harten Materialien ist der Faktor die Hälfte aus 15 plus dem Rüstungsschutz-Modifikator des Materials, nach oben gerundet. Die 15 ist der mittlere der drei Schildgrößen (Buckler 12, Rundschild 15, Turmschild 18). Der Modifikator ist derselbe wie bei Schilden, Feineisen ist die Referenz mit 0. Stoff und Leder sind von Hand festgelegt, weil die Schildtabelle sie nicht brauchbar abbildet. Erde, Erdwall und Sandsack werden dem Material zugeordnet, das in der Tabelle als „wie“ genannt ist.
+Bei harten Materialien ist der Faktor die Hälfte aus 15 plus dem Rüstungsschutz-Modifikator des Materials, nach oben gerundet. Die 15 ist der mittlere der drei Schildgrößen (Buckler 12, Rundschild 15, Turmschild 18). Der Modifikator ist derselbe wie bei Schilden, Eisen hat 0. Stoff und Leder sind von Hand festgelegt, weil die Werte für Schilde sie nicht brauchbar abbilden. Erde, Erdwall und Sandsack werden dem Material zugeordnet, das in der Tabelle als „wie“ genannt ist.
 
 **Sonderfall Busch, Hecke und dichtes Laub:** fester Deckungs-RS 2, ohne Dicke. Es ist der Wert von Leder, aber ohne Multiplikation mit einer Dicke.
 
@@ -109,7 +109,7 @@ Bei harten Materialien ist der Faktor die Hälfte aus 15 plus dem Rüstungsschut
 | Holztür | 4 cm | 20 |
 | Eichenstamm | 40 cm | 200 |
 | Feldsteinmauer | 20 cm | 120 |
-| Erdwall | 50 cm | 350 |
+| Erdwall | 50 cm | 400 |
 | Sandsackreihe | 30 cm | 270 |
 | Hecke | – | 2 (fest) |
 

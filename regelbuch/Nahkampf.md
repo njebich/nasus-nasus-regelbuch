@@ -258,7 +258,7 @@ Jede Nahkampfwaffe und jedes Schild hat eine Waffenklasse. Sie macht das relativ
 
 ### Die Waffenklasse eines Gegenstands
 
-Die Waffenklasse ist die Basis-WK der Katalogzeile plus der Modifikator des Materials ([[Nahkampfwaffen]]). Bei Schilden ist es dieselbe Rechnung mit dem Material-Modifikator der Schilde. Sie kann negativ sein. Die Basiszeile Unbewaffnet hat die Basis-WK −2, ein kleines Messer −1. Es gibt kein Minimum und kein Maximum.
+Die Waffenklasse ist die Basis-WK der Katalogzeile plus der Modifikator des Materials ([[Nahkampfwaffen]]). Das gilt auch für Schilde. Sie kann negativ sein. Die Basiszeile Unbewaffnet hat die Basis-WK −2, ein kleines Messer −1. Es gibt kein Minimum und kein Maximum.
 
 Jede Rechnung mit der Waffenklasse rundet nach jedem Schritt auf das nächste halbe, bei negativen Werten vom Betrag weg.
 

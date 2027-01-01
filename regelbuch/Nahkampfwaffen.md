@@ -1,6 +1,6 @@
 ---
 title: Nahkampfwaffen
-aliases: [Nahkampfwaffen, Nahkampfwaffe, Waffenbau, Waffenkauf, Grundtyp, Material, Fertigung, Fertigungsstufe, Anpassung, Schaftmaterial, Waffenpreis, Mindeststärke, Rüstungsbrechend, Verfügbarkeit einer Waffe, Anpassungs-Service, Waffe anpassen, Von der Stange, angepasst, Perfekt angepasst]
+aliases: [Nahkampfwaffen, Nahkampfwaffe, Waffenbau, Waffenkauf, Grundtyp, Material, Fertigung, Fertigungsstufe, Anpassung, Schaftmaterial, Waffenpreis, Mindeststärke, Rüstungsbrechend, Verfügbarkeit einer Waffe, Anpassungs-Service, Waffe anpassen, Von der Stange, angepasst, Perfekt angepasst, Schild, Bespannung, Schildleder]
 status: entwurf
 ---
 
@@ -15,7 +15,7 @@ Wie der Held mit der Waffe kämpft, steht in [[Nahkampf]]. Wie gepanzerte Arme u
 Der Waffenkatalog führt fünf Listen. Andere Bausteine hat eine Nahkampfwaffe nicht.
 
 - **Grundtyp:** die Waffe selbst. Der Katalog kennt 241 Grundtypen in 25 Spezialisierungen.
-- **Material:** der Werkstoff. Es gibt 19 Materialien, zum Beispiel Eisen, Stahl, Holz, Leder und Adamantit.
+- **Material:** der Werkstoff. Es gibt 19 Materialien für Waffen, zum Beispiel Eisen, Stahl, Holz, Leder und Adamantit. Welche davon auch für Schilde gelten, steht unter „Schilde“.
 - **Fertigung:** die Güte der Arbeit. Es gibt 7 Fertigungsstufen, von der schlechtesten zur besten:
   Ausschuss, Goblin Massenfab., Massenfabrikation, Gesellenarbeit, Meisterarbeit, Großmeisterarbeit, Einzelstück.
   Jede Stufe hat einen Tageslohn. Je höher die Stufe, desto höher der Lohn.
@@ -116,7 +116,7 @@ Jeder Baustein hat eine Verfügbarkeit für die Alte Welt und eine für die Neue
 
 Für die fertige Waffe gilt je Welt der schlechteste Wert ihrer Bausteine: Grundtyp, Material, Fertigung, Anpassung und Schaftmaterial. M schlägt jede Zahl, NICHT KAUFBAR schlägt alles.
 
-M haben zurzeit nur Adamantit als Material und die Schaftmaterialien aus Adamantit. NICHT KAUFBAR sind die Grundtypen ohne Materialpreis-Faktor, also die unbewaffneten Kampfstile. Das Schaftmaterial „Standard“ hat in beiden Welten die Verfügbarkeit 1.
+M haben zurzeit nur Adamantit als Material, die Schaftmaterialien aus Adamantit und bei Schilden die Drachenschuppen. NICHT KAUFBAR sind die Grundtypen ohne Materialpreis-Faktor, also die unbewaffneten Kampfstile. Das Schaftmaterial „Standard“ hat in beiden Welten die Verfügbarkeit 1.
 
 ## Wann die Werte gelten
 
@@ -124,7 +124,29 @@ Die Werte entstehen beim Bau oder Kauf aus den gewählten Bausteinen. Wählt der
 
 ## Schilde
 
-Der Katalog führt 12 der 241 Grundtypen unter der Spezialisierung Schild. Schilde werden nicht nach den Regeln dieses Kapitels zusammengesetzt. Sie teilen mit den Waffen nur die Liste der Anpassungen.
+Ein Schild ist eine Nahkampfwaffe. Der Katalog führt 12 der 241 Grundtypen unter der Spezialisierung Schild. Alles, was in diesem Kapitel über Material, Fertigung, Anpassung, Preis und Verfügbarkeit steht, gilt auch für sie. Ein Schild hat kein Schaftmaterial und keinen zweihändigen Griff.
+
+### Materialien für Schilde
+
+Ein Schild besteht aus einem der Materialien für Waffen, nur nicht aus Leder: Lederschilde bestehen aus Schildleder. Dazu kommen Materialien, die es nur für Schilde gibt: Spinnenwebe, Schildleder und die Drachenschuppen in fünf Farben. Keine Waffe darf sie wählen.
+
+Bei Spinnenwebe gilt der Rüstungsschutz nur gegen Fernkampf. Eine Drachenschuppe halbiert den Schaden durch ihr Element: Rot Feuer, Blau Wasser, Grau Erde, Weiß Luft, Schwarz Magie.
+
+### Bespannung
+
+Zusätzlich zur Anpassung hat ein Schild eine Bespannung: Stoff, Spinnenwebe, Leder, Kohlharz oder eine Drachenschuppe. Sie verändert Klingenbrecher, Klingenschutz, Rüstungsschutz und Mindeststärke und hat einen festen Aufpreis. Besteht der Schild aus Drachenschuppe und ist auch mit Drachenschuppe bespannt, bleibt es bei der Hälfte.
+
+```text
+Rüstungsschutz = Grundtyp + Material + Bespannung
+Klingenbrecher = wie bei Waffen + Bespannung
+Klingenschutz  = wie bei Waffen + Bespannung
+Mindeststärke  = Mindeststärke des Grundtyps × Faktor des Materials × Faktor der Bespannung
+Preis          = wie bei Waffen + Aufpreis der Bespannung
+```
+
+Bei der Mindeststärke wird nach jeder Malnahme auf eine ganze Zahl aufgerundet. Bei der Verfügbarkeit zählt die Bespannung wie jeder andere Baustein.
+
+Beispiel: Ein Rundschild (Arbeitszeit 4 Tage, Materialpreis-Faktor 6,5) aus Eisen, Gesellenarbeit, Von der Stange, kostet 6,5 × 50 + 6 × 4 = 349 D. Mit Stoffbespannung sind es 369 D.
 
 ## Eine Waffe anpassen lassen
 
