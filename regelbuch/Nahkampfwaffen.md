@@ -59,7 +59,7 @@ Bei 17 der 241 Grundtypen fehlt der Wert für die Rezept-Erschwerung. Für sie i
 
 ## Besondere Werkstoffe
 
-**Silber.** Silberwaffen gelten als magisch, auch ohne Verzauberung.
+**Silber.** Silberwaffen, auch aus Alchemistensilber, gelten als magisch, auch ohne Verzauberung.
 
 **Diamantspat.** Im Tageslicht verliert ein Gegenstand aus Diamantspat je Tick dauerhaft 1 Klingenschutz und 1 Klingenbrecher. Erreicht einer der beiden 0, zerfällt er zu Staub. Ein Tick dauert 1 Sekunde. Ist der Gegenstand verzaubert, dauert ein Tick (Artefaktgrad + 1) Sekunden. In der Dämmerung dauert jeder Tick dreimal so lang.
 
