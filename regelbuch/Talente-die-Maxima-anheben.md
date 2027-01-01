@@ -36,7 +36,7 @@ Jedes Maximum-Talent nennt einen Bonus und ein Ziel. Der Bonus ist der Gesamtwer
 - **Eine ganze Kategorie.** Das Maximum jeder Fertigkeit der Kategorie steigt gleichzeitig, zum Beispiel alle Grundfertigkeiten, alle KI-Fähigkeiten oder alle PSI-Fähigkeiten.
 - **Eine ganze Familie mit gemeinsamem Namensanfang.** Das Maximum jeder Fertigkeit dieser Familie steigt, zum Beispiel alle Zauber einer Zauberschule.
 
-Die Talente zum Erhöhen von Kampffertigkeiten (acht Talente) wirken teils auf Fernkampf-Fertigkeiten, teils auf Nahkampf-Fertigkeiten. Auf Fernkampf zielen die Talente für Bögen, Schusswaffen und Feuerwaffen. Sie gehören zur Gruppe Schütze.
+Die Talente zum Erhöhen von Kampffertigkeiten (zehn Talente) wirken teils auf Fernkampf-Fertigkeiten, teils auf Nahkampf-Fertigkeiten. Auf Fernkampf zielen die Talente für Bögen, Schusswaffen, Feuerwaffen, Wurfwaffen und Blasrohre. Sie gehören zur Gruppe Schütze.
 
 Die Talente Konzentration Stufe 1 bis 3 erhöhen das Maximum des Mentalen Fokus. Konzentration und Mentaler Fokus sind derselbe Mechanismus ([[Magie-Wirkungsdauer-und-Konzentration|Mentaler Fokus]]).
 

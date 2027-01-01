@@ -10,6 +10,8 @@ Der Held kann auf eine seiner Wissens-, Handwerks- und Kulturfertigkeiten (WHK) 
 
 Alle 86 Hauptfertigkeiten rechnen mit derselben Grundformel. Die Auflösung hat zwei Formen: Wissen, Etikette und Kultur löst eine einfache Probe mit einem Wurf auf. Herstellen und Reparieren verlangen zwei Würfe, ein Werkzeug und ein Rezept.
 
+Welchen Titel der Held darin trägt, steht unter [[Abenteuer-Entwicklungs-und-Talentpunkte#Titel der Fertigkeiten|Titel der Fertigkeiten]].
+
 ## Wann gewürfelt wird
 
 Der Meister löst eine WHK-Probe bewusst aus. Er wählt Eigenschaft, Hauptfertigkeit und gegebenenfalls Spezialisierung, sobald der Spieler es verlangt oder der Meister es will. Eine WHK-Probe wird nie automatisch oder durch ein Ereignis ausgelöst.

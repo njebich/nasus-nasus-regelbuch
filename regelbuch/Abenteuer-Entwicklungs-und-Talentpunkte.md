@@ -105,6 +105,56 @@ EP und TaP gelten für jedes Individuum einer spielbaren Spezies, auch für Nich
 
 Kreaturen und Untote sind ausgenommen. Sie erhalten frei vergebene Werte im Statblock, ohne EP und TaP.
 
+## Titel der Fertigkeiten
+
+Wie gut ein Held etwas kann, sagt sein Titel. Der Titel richtet sich nach dem dauerhaften Wert. Zeitweilige Erhöhungen durch Zauber oder Artefakte ändern ihn nicht.
+
+### Grundfertigkeiten und Sonderfertigkeiten
+
+| Fertigkeitswert | Titel |
+|---|---|
+| 0 | ungeübt |
+| 1–3 | unsicher |
+| 4–6 | geübt |
+| 7–9 | sicher |
+| 10–12 | gewandt |
+| 13–15 | herausragend |
+| ab 16 | vollendet |
+
+### Wissens-, Handwerks- und Kulturfertigkeiten, Nahkampf und Fernkampf
+
+Jede Hauptfertigkeit hat einen Titel. Für ihn zählt man den Wert der Hauptfertigkeit und den Wert ihrer höchsten Spezialisierung zusammen. Ohne Spezialisierung zählt nur die Hauptfertigkeit.
+
+| Zusammen | WHK | Nahkampf | Fernkampf |
+|---|---|---|---|
+| 0 | keine Kenntnis | keine Kenntnis | keine Kenntnis |
+| 1–10 | Laie | Rekrut | Rekrut |
+| 11–20 | Geselle | Kämpfer | Schütze |
+| 21–30 | Meister | Veteran | Veteran |
+| 31–40 | Experte | Meister | Meister |
+| 41–50 | Großmeister | Großmeister | Großmeister |
+| ab 51 | Koryphäe | Legende | Legende |
+
+Beispiel: Ein Held hat Alchemie 6 und die Spezialisierung Tränke 6. Zusammen sind das 12, er ist Geselle.
+
+### KI und PSI
+
+Es zählen alle Entwicklungspunkte (EP), die in KI oder in PSI stecken.
+
+| EP | Titel |
+|---|---|
+| 0 | keine Kenntnis |
+| ab 1 | Schüler |
+| ab 150 | Jünger |
+| ab 300 | Wissender |
+| ab 500 | Meister |
+| ab 750 | Lehrmeister |
+| ab 1050 | Großmeister |
+| ab 1400 | Erzmeister |
+| ab 1800 | Erleuchteter |
+
+Die Titel der Spruchmagie stehen bei der [[Spruchmagie]].
+
 ## Rückgabe und Neuverteilung
 
 Außerhalb einer laufenden Session kann der Held jeden EP-Kauf und jeden TaP-Kauf frei rückgängig machen. Er bekommt die Punkte voll erstattet. Während einer Session ist die Rückgabe gesperrt, genau wie bei den [[Attribute|Attributen]].

@@ -8,6 +8,8 @@ status: entwurf
 
 Eine Sonderfertigkeit ist ein Wert, den der Held Punkt für Punkt kauft und der eine bestimmte Rechnung oder Probe verbessert: mehr Ausdauer, besseres Ausweichen, schnelleres Nachladen, mehr Mana. Es gibt 22 Sonderfertigkeiten. Jede beginnt bei 0.
 
+Welchen Titel der Held darin trägt, steht unter [[Abenteuer-Entwicklungs-und-Talentpunkte#Titel der Fertigkeiten|Titel der Fertigkeiten]].
+
 ## Kauf und Kosten
 
 Der Held kauft Sonderfertigkeiten mit Entwicklungspunkten ([[Abenteuer-Entwicklungs-und-Talentpunkte|Abenteuer-, Entwicklungs- und Talentpunkte]]). Jeder Punkt kostet 9 Entwicklungspunkte, bei jeder Sonderfertigkeit und auf jeder Höhe:

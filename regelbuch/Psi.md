@@ -10,6 +10,8 @@ Der Held wirkt eine Psi-Fähigkeit, indem er eine Psi-Stufe von 1 bis 7 wählt, 
 
 Halbierungen in diesem Kapitel werden sofort aufgerundet ([[Wuerfeln-und-Proben]]).
 
+Welchen Titel der Held darin trägt, steht unter [[Abenteuer-Entwicklungs-und-Talentpunkte#Titel der Fertigkeiten|Titel der Fertigkeiten]].
+
 ## Wer Psi wirken kann
 
 Der Held kann eine Psi-Fähigkeit nur wählen, wenn seine Aura und seine Magie beide größer als 0 sind ([[Attribute]]). Der Fertigkeitswert spielt dafür keine Rolle. Dieselbe Voraussetzung gilt für KI und Spruchmagie.

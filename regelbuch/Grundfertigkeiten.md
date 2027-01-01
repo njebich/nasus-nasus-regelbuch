@@ -8,6 +8,8 @@ status: entwurf
 
 Der Held kann auf eine seiner 20 Grundfertigkeiten würfeln, zum Beispiel auf Schleichen, Klettern oder Überzeugen. In die Probe gehen der Wert der Grundfertigkeit und eine Eigenschaft ein, die der Meister für diese eine Probe wählt.
 
+Welchen Titel der Held darin trägt, steht unter [[Abenteuer-Entwicklungs-und-Talentpunkte#Titel der Fertigkeiten|Titel der Fertigkeiten]].
+
 ## Was in die Probe eingeht
 
 Drei Dinge gehen in die Probe ein:

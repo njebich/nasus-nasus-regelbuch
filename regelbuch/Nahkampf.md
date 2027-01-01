@@ -10,6 +10,8 @@ Im Nahkampf greift der Held mit einer Waffe an, wehrt mit ihr einen Angriff ab o
 
 Teilungen und Malnahmen in den Formeln dieses Kapitels werden sofort aufgerundet, bevor der nächste Schritt folgt ([[Wuerfeln-und-Proben]]). Die Waffenklasse rundet auf halbe Punkte (siehe unten).
 
+Welchen Titel der Held darin trägt, steht unter [[Abenteuer-Entwicklungs-und-Talentpunkte#Titel der Fertigkeiten|Titel der Fertigkeiten]].
+
 ## Die Werte des Helden
 
 ### Hauptfertigkeit

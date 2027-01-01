@@ -10,6 +10,8 @@ Im Fernkampf schießt oder wirft der Held auf ein Ziel. Wie gut ihm das gelingt,
 
 Teilungen und Malnahmen in den Formeln dieses Kapitels werden sofort aufgerundet, bevor der nächste Schritt folgt ([[Wuerfeln-und-Proben]]).
 
+Welchen Titel der Held darin trägt, steht unter [[Abenteuer-Entwicklungs-und-Talentpunkte#Titel der Fertigkeiten|Titel der Fertigkeiten]].
+
 ## Der Basiswert
 
 Der Basiswert des Helden für den Fernkampf ist:

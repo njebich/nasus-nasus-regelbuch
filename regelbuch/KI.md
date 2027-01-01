@@ -10,6 +10,8 @@ KI ist innere Kraft, die sich für den Adepten wie eine jederzeit abrufbare beso
 
 KI ist ausschließlich lebenden Wesen zugänglich. Nicht einmal Thaumaturgen in der Spielwelt sind sicher, ob KI überhaupt Magie ist.
 
+Welchen Titel der Held darin trägt, steht unter [[Abenteuer-Entwicklungs-und-Talentpunkte#Titel der Fertigkeiten|Titel der Fertigkeiten]].
+
 ## Voraussetzung
 
 Der Held kann KI nur einsetzen, wenn sowohl seine Aura als auch seine Magie größer als 0 sind (siehe [[Attribute]]). Dieselbe Bedingung gilt für jede Form der Magie.
