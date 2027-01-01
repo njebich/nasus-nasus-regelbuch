@@ -77,6 +77,10 @@ Deckungs-RS = Faktor des Materials je Zentimeter × Dicke in Zentimetern
 
 Die Dicke ist die durchschossene Wandstärke in Zentimetern. Der Meister schätzt sie grob, Nachkommastellen sind nicht nötig. Aufgerundet wird das Ergebnis, nicht die Dicke. Die Faktoren der Tabelle sind ganze Zahlen, die Rundung greift also nur bei einer krummen Dicke. Eine Obergrenze gibt es nicht: Dicke Deckung wie ein Baumstamm oder eine Mauer ergibt sehr hohe Werte, und die gedeckten Zonen sind dann praktisch unerreichbar. Das ist gewollt.
 
+Eine aufgestellte Pavese schützt mit dem Rüstungsschutz des Schildes aus Grundtyp, Material und Bespannung. Material und Dicke werden dafür nicht gerechnet. Wieder aufgenommen wird sie wie jeder Gegenstand.
+
+Die Pavese ist Deckung, sobald sie abgesetzt ist. Für einen 1,75 m großen Menschen gefertigt, ist sie 1 m hoch, für andere im Verhältnis der Körpergröße höher oder niedriger. An der Pavese ist vermerkt, für wen sie gefertigt wurde. Jeder kann sie tragen, ihre Höhe bleibt dabei gleich. Welche Trefferzonen sie deckt, ergibt sich aus ihrer Höhe und der Körpergröße dessen, der dahinter Deckung sucht.
+
 ### Faktoren der Materialien
 
 | Material | Rechnung | Faktor je cm |

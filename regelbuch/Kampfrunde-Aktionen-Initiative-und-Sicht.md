@@ -121,7 +121,10 @@ Aktionskosten und Ausdauer sind getrennt. Die Ausdauerkosten einer Kampfaktion s
 | Ablegen | 2 |
 | Einstecken | 3 |
 | Fallen lassen | 0 |
+| Aufstellen | 3 |
 | Finden | 3 |
+
+**Aufstellen** (3 AK) geht nur mit Gegenständen, die „Aufstellbar“ sind, also mit der Pavese. Der Held setzt sie erst mit „Ablegen“ (2 AK) ab, von da an ist sie Deckung ([[Deckung]]). In der folgenden Kampfrunde kann er sie aufstellen. Ab der Kampfrunde danach darf er seine Waffe darauf auflegen, und kniet er und zielt nicht, ist er vollständig gedeckt.
 
 Keine Aktionskosten haben Warten, Rufen, Orientierung und Warnen (Gegner identifizieren).
 

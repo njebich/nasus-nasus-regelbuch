@@ -119,7 +119,7 @@ Gesellschaftlich ist jede Grundfertigkeits-, WHK- oder Sprache-und-Kultur-Probe,
 
 ### Sprachtalent
 
-Der Held versteht alle Sprachen innerhalb kürzester Zeit. Während des Abenteuers darf der Meister ihm in einer Sprache eine Stufe [[Herkunft-Ort-Sprache-Schrift-Kultur|Sprachkenntnis]] geben, höchstens bis gute Kenntnis. Der Held braucht dafür vorher keine EP. Am Ende wird zuerst die Nachziehregel angewandt und multipliziert, dann wird die Stufe aus den neuen EP bezahlt. Die AP werden dabei nicht kleiner ([[Abenteuer-Entwicklungs-und-Talentpunkte]]).
+Der Held kann unbekannte Sprachen innerhalb kurzer Zeit lernen. Während des Abenteuers darf der Meister ihm dafür in einer Sprache eine Stufe [[Herkunft-Ort-Sprache-Schrift-Kultur|Sprachkenntnis]] geben, höchstens bis gute Kenntnis. Der Held braucht dafür vorher keine EP. Am Ende wird zuerst die Nachziehregel angewandt und multipliziert, dann wird die Stufe aus den neuen EP bezahlt. Die AP werden dabei nicht kleiner ([[Abenteuer-Entwicklungs-und-Talentpunkte]]).
 
 Bei allen gesellschaftlichen Proben bekommt er einen Bonus von 2.
 

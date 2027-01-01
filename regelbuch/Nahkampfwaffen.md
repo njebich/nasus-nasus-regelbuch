@@ -14,13 +14,13 @@ Wie der Held mit der Waffe kämpft, steht in [[Nahkampf]]. Wie gepanzerte Arme u
 
 Der Waffenkatalog führt fünf Listen. Andere Bausteine hat eine Nahkampfwaffe nicht.
 
-- **Grundtyp:** die Waffe selbst. Der Katalog kennt 241 Grundtypen in 25 Spezialisierungen.
-- **Material:** der Werkstoff. Es gibt 19 Materialien für Waffen, zum Beispiel Eisen, Stahl, Holz, Leder und Adamantit. Welche davon auch für Schilde gelten, steht unter „Schilde“.
-- **Fertigung:** die Güte der Arbeit. Es gibt 7 Fertigungsstufen, von der schlechtesten zur besten:
+- **Grundtyp:** die Waffe selbst. Der Katalog ordnet sie nach Spezialisierungen.
+- **Material:** der Werkstoff. Für Waffen gibt es zum Beispiel Eisen, Stahl, Holz, Leder und Adamantit. Welche davon auch für Schilde gelten, steht unter „Schilde“.
+- **Fertigung:** die Güte der Arbeit. Die Fertigungsstufen sind, von der schlechtesten zur besten:
   Ausschuss, Goblin Massenfab., Massenfabrikation, Gesellenarbeit, Meisterarbeit, Großmeisterarbeit, Einzelstück.
   Jede Stufe hat einen Tageslohn. Je höher die Stufe, desto höher der Lohn.
-- **Anpassung:** die Passform für den Träger. Es gibt 3 Stufen: Von der Stange, angepasst und Perfekt angepasst.
-- **Schaftmaterial:** nur bei Waffen mit Schaft. Es gibt 15 Schaftmaterialien.
+- **Anpassung:** die Passform für den Träger. Die Stufen sind: Von der Stange, angepasst und Perfekt angepasst.
+- **Schaftmaterial:** nur bei Waffen mit Schaft.
 
 ### Wer was wählen darf
 
@@ -32,7 +32,7 @@ Leder und Peitschen gehören fest zusammen. Peitschen (Hauptfertigkeit Unbewaffn
 
 ### Schaftmaterial
 
-Ein Schaftmaterial haben nur die Waffen von 7 der 25 Spezialisierungen:
+Ein Schaftmaterial haben nur die Waffen dieser Spezialisierungen:
 
 - bei den Hiebwaffen: Äxte, Beidhand-Hiebwaffen und Stumpfe Hiebwaffen, aber nicht Kettenwaffen,
 - alle vier Spezialisierungen der Stangenwaffen: Hellebarden, Lanzen, Speere und Stäbe.
@@ -55,7 +55,7 @@ Jeder Wert ist die Summe der Einträge, die die gewählten Bausteine für ihn f�
 
 Bonus auf Attacke und Parade, Stärke-Malus, Klingenbrecher, Klingenschutz und Waffenklasse können negativ werden. Holz hat zum Beispiel beim Klingenbrecher −11 und beim Klingenschutz −7.
 
-Bei 17 der 241 Grundtypen fehlt der Wert für die Rezept-Erschwerung. Für sie ist eine Handwerksprobe erst möglich, wenn der Meister nach eigenem Ermessen einen Wert festlegt.
+Manchen Grundtypen fehlt der Wert für die Rezept-Erschwerung. Für sie ist eine Handwerksprobe erst möglich, wenn der Meister nach eigenem Ermessen einen Wert festlegt.
 
 ## Besondere Werkstoffe
 
@@ -76,9 +76,7 @@ Mindeststärke zweihändig = Mindeststärke zweihändig des Grundtyps × Faktor 
                            + Wert der Anpassung + Wert des Schaftmaterials
 ```
 
-Das Material hat je einen Faktor für den einhändigen und den zweihändigen Griff. Führt es keinen Faktor, gilt 1. Die Faktoren liegen zwischen 0,5 und 1,3, zum Beispiel 0,8, 0,9 oder 1,2.
-
-Das Ergebnis der Malnahme wird sofort auf eine ganze Zahl aufgerundet, bevor Anpassung und Schaftmaterial dazukommen ([[Wuerfeln-und-Proben]]).
+Das Material hat je einen Faktor für den einhändigen und den zweihändigen Griff. Er steht in der Materialtabelle, ohne Eintrag gilt 1.
 
 ## Der Preis
 
@@ -116,7 +114,7 @@ Jeder Baustein hat eine Verfügbarkeit für die Alte Welt und eine für die Neue
 
 Für die fertige Waffe gilt je Welt der schlechteste Wert ihrer Bausteine: Grundtyp, Material, Fertigung, Anpassung und Schaftmaterial. M schlägt jede Zahl, NICHT KAUFBAR schlägt alles.
 
-M haben zurzeit nur Adamantit als Material, die Schaftmaterialien aus Adamantit und bei Schilden die Drachenschuppen. NICHT KAUFBAR sind die Grundtypen ohne Materialpreis-Faktor, also die unbewaffneten Kampfstile. Das Schaftmaterial „Standard“ hat in beiden Welten die Verfügbarkeit 1.
+NICHT KAUFBAR sind die Grundtypen ohne Materialpreis-Faktor, also die unbewaffneten Kampfstile. Das Schaftmaterial „Standard“ hat in beiden Welten die Verfügbarkeit 1.
 
 ## Wann die Werte gelten
 
@@ -124,7 +122,11 @@ Die Werte entstehen beim Bau oder Kauf aus den gewählten Bausteinen. Wählt der
 
 ## Schilde
 
-Ein Schild ist eine Nahkampfwaffe. Der Katalog führt 12 der 241 Grundtypen unter der Spezialisierung Schild. Alles, was in diesem Kapitel über Material, Fertigung, Anpassung, Preis und Verfügbarkeit steht, gilt auch für sie. Ein Schild hat kein Schaftmaterial und keinen zweihändigen Griff.
+Ein Schild ist eine Nahkampfwaffe. Schilde stehen im Katalog unter der Spezialisierung Schild. Alles, was in diesem Kapitel über Material, Fertigung, Anpassung, Preis und Verfügbarkeit steht, gilt auch für sie. Ein Schild hat kein Schaftmaterial.
+
+Zweihändig führen kann der Held nur den Rundschild groß, den Turmschild, die Pavese Hand und die Pavese. Alle anderen Schilde sind einhändig. Die zweihändige Mindeststärke der Schildart ist zwei Drittel der einhändigen; Material, Bespannung und Anpassung wirken darauf wie bei anderen Waffen. Beim zweihändigen Griff gelten die Regeln der Waffen, auch für die Waffenklasse ([[Nahkampf]]).
+
+Die Pavese lässt sich außerdem aufstellen und dient dann als tragbare Deckung. Wie man sie aufstellt, steht bei den Aktionen ([[Kampfrunde-Aktionen-Initiative-und-Sicht]]), wie sie schützt, unter [[Deckung]].
 
 ### Materialien für Schilde
 
@@ -144,7 +146,7 @@ Mindeststärke  = Mindeststärke des Grundtyps × Faktor des Materials × Faktor
 Preis          = wie bei Waffen + Aufpreis der Bespannung
 ```
 
-Bei der Mindeststärke wird nach jeder Malnahme auf eine ganze Zahl aufgerundet. Bei der Verfügbarkeit zählt die Bespannung wie jeder andere Baustein.
+Bei der Verfügbarkeit zählt die Bespannung wie jeder andere Baustein.
 
 Beispiel: Ein Rundschild (Arbeitszeit 4 Tage, Materialpreis-Faktor 6,5) aus Eisen, Gesellenarbeit, Von der Stange, kostet 6,5 × 50 + 6 × 4 = 349 D. Mit Stoffbespannung sind es 369 D.
 
