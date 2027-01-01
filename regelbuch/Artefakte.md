@@ -239,7 +239,7 @@ Die Wirkung eines Artefakts auf die Aura des Trägers zählt als Zauber auf der 
 
 ### Zauber gegen eine Schule und das Antimagische Feld
 
-Vier Zauber wirken nur auf Zauber, die zu einer Schule der Spruchmagie gehören: „Schule erschweren“ (Grad 3), „Schule hemmen“ (Grad 5, −25 % oder −50 % in der Zone), „Schutz vor Schule“ (Grad 6, persönliche Immunität) und „Antimagisches Feld“ (Grad 6, halbiert Zauberwirkungen in der Zone). Auf göttliche Zauber, also [[Wunder]] und Zauber ohne Schule, wirken sie nicht.
+Vier Zauber wirken nur auf Zauber, die zu einer Schule der Spruchmagie gehören: „Schule erschweren“ (Grad 3), „Schule hemmen“ (Grad 5, −25 %, −50 % oder −75 % in der Zone), „Schutz vor Schule“ (Grad 6, persönliche Immunität) und „Antimagisches Feld“ (Grad 6, halbiert Zauberwirkungen in der Zone). Auf göttliche Zauber, also [[Wunder]] und Zauber ohne Schule, wirken sie nicht.
 
 - Die Wirkung eines gewöhnlichen Artefakts gehört zur Schule des gebundenen Zaubers. „Schule hemmen“, „Schutz vor Schule“ und „Antimagisches Feld“ erreichen sie, wenn die Schule passt.
 - Der Bonus eines Attributs-Artefakts ist sakral. Keiner der vier Zauber erfasst ihn.

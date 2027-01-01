@@ -79,7 +79,9 @@ Es zählen immer die EP, die der Sprecher der Antimagie in der betroffenen Schul
 | ab Magister | um 50 % gehemmt | 1,5-fache Erschwerung |
 | ab Erzmagus | um 75 % gehemmt | doppelte Erschwerung |
 
-**Schule hemmen** kürzt bei Zaubern mit Zahlenwert die Wirkung und die Wirkungsdauer. Bei Zaubern, deren Wirkung man nicht kürzen kann, sinkt nur die Wirkungsdauer. Ist sie permanent, bleibt der Zauber ungehemmt. Die Zone gilt für alle, auch für den Sprecher.
+**Schule hemmen** kürzt bei Zaubern mit Zahlenwert die Wirkung und die Wirkungsdauer. Bei Zaubern, deren Wirkung man nicht kürzen kann, sinkt nur die Wirkungsdauer. Eine permanente Wirkungsdauer bleibt. Die Zone gilt für alle, auch für den Sprecher.
+
+Ein Zauber, der in der Zone gewirkt wird, ist gehemmt und bleibt es, auch außerhalb. Ein Zauber, der draußen gewirkt wird, ist nur dort gehemmt, wo er in der Zone wirkt. Ein laufender Zauber verliert bei jedem Betreten der Zone einen Teil seiner restlichen Wirkungsdauer.
 
 **Schutz vor Schule** kann der Held erst ab Magister in der jeweiligen Schule steigern.
 
