@@ -420,7 +420,7 @@ Es gibt keinen gemeinsamen Zustand „Vergiftet“. Jedes Gift wirkt auf eine vo
 - **Hässlichkeitsgift, Verwirrungsgift, Regigift:** Wertmodifikatoren für die Wirkungsdauer.
 - **Waffengift und Jagdgift** (acht Varianten): Giftschaden auf eine Trefferzone ([[Alchemika]]).
 - **Managift** (drei Stufen): ein einmaliger, unmittelbarer Verlust von Mana.
-- **Schmerzgift** (drei Stufen): eine einzelne erschwerte Selbstbeherrschungsprobe, ohne Folgewirkung.
+- **Schmerzgift** (drei Stufen): eine einzelne Selbstbeherrschungsprobe, ohne Folgewirkung: Leichtes Schmerzgift ist schmerzhaft (erschwert um 7), Schmerzgift qualvoll (erschwert um 14), Starkes Schmerzgift unerträglich (erschwert um 21).
 
 Die Körperliche Behinderung aus Giften zählt wie jede andere ([[Behinderung-und-Erschwerung]]).
 

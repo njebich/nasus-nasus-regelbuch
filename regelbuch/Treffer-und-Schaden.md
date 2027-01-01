@@ -371,7 +371,7 @@ Schmerz aus einem Zauber oder Gift hat sieben Stufen. Jede Stufe erschwert die S
 | höllisch | 35 |
 | unvorstellbar | 42 |
 
-Die [[Spruchmagie|Zauber]] In Pflanze verwandeln, Verwandlung, In Tier verwandeln, Last des Alters und Verjüngung sind qualvoll. Das Ziel würfelt je Minute Effektdauer eine Probe, die erste sofort. Der Zauber Kiemen ist unangenehm und verlangt eine einzige Probe. Ein Artefakt mit einem dieser Zauber wirkt genauso.
+Die [[Spruchmagie|Zauber]] In Pflanze verwandeln, Verwandlung, In Tier verwandeln, Last des Alters und Verjüngung sind qualvoll (erschwert um 14). Das Ziel würfelt je Minute Effektdauer eine Probe, die erste sofort. Der Zauber Kiemen ist unangenehm (ohne Zuschlag) und verlangt eine einzige Probe. Ein Artefakt mit einem dieser Zauber wirkt genauso.
 
 **Erzählhilfe.** Bei jedem Treffer mit Selbstbeherrschungsprobe steht für den Meister neben der Erschwerung das Wort der Schmerzstufe, zum Beispiel „Selbstbeherrschung 16, qualvoll“. Der Meister kann es zum Erzählen benutzen. Maßgeblich ist, um welchen Zahlenwert die Probe tatsächlich erschwert ist: 1–6 unangenehm, 7–13 schmerzhaft, 14–20 qualvoll, 21–27 unerträglich, 28–34 mörderisch, 35–41 höllisch, ab 42 unvorstellbar.
 
