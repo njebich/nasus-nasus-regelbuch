@@ -145,6 +145,8 @@ Es gibt drei unabhängige Auslöser:
 
 Trifft keiner der drei Auslöser zu, gibt es keinen Bruchtest.
 
+**Mehrfacher Bruchtest.** Schilde aus [[Nahkampfwaffen|Diamantspat]] und Faltstahl nehmen beim Bruchtest das beste Ergebnis aus 2 Proben, Schilde aus Adamandit aus 3 Proben.
+
 **Nur ein Wurf je Parade.** Treffen bei derselben Parade mehrere Auslöser zu, zum Beispiel nAT gegen nPA und eine Waffenklassen-Differenz mit Bruchtest, wird nur ein einziger Bruchtest gewürfelt. Mehrere Auslöser ergeben nicht mehrere Würfe und nicht mehrfachen Schaden.
 
 **Ausnahme Klingenbrecher 0 und Klingenschutz 0.** Hat die maßgebliche Waffe oder Ausrüstung einer Seite sowohl den Klingenbrecher-Wert 0 als auch den Klingenschutz-Wert 0, wird für diese Seite kein Bruchtest gewürfelt, welcher Auslöser auch zutrifft. Das betrifft zum Beispiel den normalen unbewaffneten Angriff (Faust, Tritt, Biss). Ist mindestens einer der beiden Werte größer als 0, gilt die Probe normal.

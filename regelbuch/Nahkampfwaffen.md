@@ -65,6 +65,8 @@ Bei 17 der 241 Grundtypen fehlt der Wert für die Rezept-Erschwerung. Für sie i
 
 ### Mindeststärke
 
+Würfel in eckigen Klammern zählen nur mit dem besseren Ergebnis: [2W12] bedeutet, zwei W12 zu würfeln und den höheren zu nehmen.
+
 Jede Waffe hat eine Mindeststärke für den einhändigen und eine für den zweihändigen Griff. Was dem Helden bei zu wenig Stärke geschieht, steht in [[Nahkampf]].
 
 ```text
