@@ -131,7 +131,7 @@ Die Erschwerung oder Erleichterung der Sinnesschärfe-Proben gilt nur, solange d
 
 ## Sinne
 
-Jeder Sinn des Helden hat eine Stufe von 0 bis 10. Stufe 0 heißt keine Wahrnehmung, Stufe 6 ist Normal. Die Optik des Menschen steht auf 6. Der Sinn, mit dem der Held seine Ziele im Kampf erfasst, heißt Zielsinn. Beim Menschen ist das die Optik. Die übrigen Sinne sind Komplementärsinne, zum Beispiel die Akustik. Was für die Optik gilt, gilt im selben Modell für jeden Zielsinn, auch für den anderer Kreaturen, etwa die Thermalsicht eines Grubenorgans.
+Jeder Sinn des Helden hat eine Stufe von 0 bis 10. Stufe 0 heißt keine Wahrnehmung, Stufe 6 ist Normal. Die Optik des Menschen steht auf 6. Der Sinn, mit dem der Held seine Ziele im Kampf erfasst, heißt Zielsinn. Beim Menschen ist das die Optik. Die übrigen Sinne sind Komplementärsinne. Der Mensch hat drei: Hören, Tastsinn sowie Geruch & Geschmack, die zusammen als ein Sinn zählen. Was für die Optik gilt, gilt im selben Modell für jeden Zielsinn, auch für den anderer Kreaturen, etwa die Thermalsicht eines Grubenorgans.
 
 Ein Spieler kann seinen Helden höchstens eine Stufe über Normal ansetzen und höchstens eine Stufe unter Normal oder bis zum Totalausfall (Stufe 0). Die Stufen 4 bis 1 betreffen Kreaturen und Zustände.
 

@@ -93,7 +93,7 @@ Ein Attributs-Artefakt erschafft nur ein Gott.
 Ein Zauber lässt sich in ein Artefakt binden, wenn alle vier Bedingungen gelten:
 
 1. Er ist in der Zauberliste als gültig geführt (Gültig: „Ja“ oder „NN“).
-2. Sein Ziel ist Berührung, Aura, Gegenstand oder Punkt im Raum, nicht „Selbst“.
+2. Sein Ziel ist Aura, Gegenstand oder Punkt im Raum.
 3. Seine Zauberart ist „Einmalig“ oder „Anhaltend“, nicht „Bipolar“. Ein bipolarer Zauber braucht zwei Beteiligte, die aktiv mitwirken, und ein Artefakt wirkt nicht aktiv mit.
 4. Seine Form ist „Aura“, nicht Kugel, Blitz, Strahl oder Wand. Diese Formen verlangen, dass der Zaubernde Richtung, Zielpunkt oder Radius wählt. Ein ausgelöstes Artefakt kann das nicht.
 
@@ -182,6 +182,27 @@ Der Preis setzt sich aus den Materialkosten des Seelensteins und den Arbeitskost
 | | | permanent | 501 | 951 | 1674 | 2648 | 4290 | 7220 | 16040 |
 | Durchsichtiger Gegenstand | 89 | einmalig | 461 | 1384 | 3554 | 5344 | 7752 | 11236 | 19366 |
 | | | permanent | 837 | 1917 | 4030 | 7800 | 15054 | 21572 | 34532 |
+
+### So entsteht der Preis
+
+Der **Rang** des Magiers ist gleich dem Wirkungsgrad, mindestens aber 3 bei einem einmaligen und 5 bei einem permanenten Artefakt.
+
+Das **gebundene Mana** ist gleich der Mana-Basis des Artefakts. Liegt der Rang über dem Wirkungsgrad, wird die Mana-Basis mit einem Faktor verkleinert:
+
+| Rang über Wirkungsgrad | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Faktor | 0,6667 | 0,4444 | 0,2963 | 0,1975 | 0,1317 | 0,0878 | 0,0585 | 0,0390 | 0,0260 | 0,0173 |
+
+| | Einmalig | Permanent |
+|---|---|---|
+| Seelenstein | Mana × 2 × Seelensteinpreis | Mana × 4 × Seelensteinpreis |
+| Arbeit | Gehalt × Wirkungsgrad + Ranggebühr × 20 + 4 × Mana | Gehalt × Wirkungsgrad + Ranggebühr × 40 + 80 × Mana |
+| Arbeit bei Wirkungsgrad 1 | ein Viertel | die Hälfte |
+| Arbeit bei Wirkungsgrad 2 | die Hälfte | drei Viertel |
+
+Der **Seelensteinpreis** sind die Dublonen pro Mana der Zauberstufe, die dem Wirkungsgrad entspricht. **Gehalt** und **Ranggebühr** (Dublonen pro Mana) stehen in [[#Die Ränge der Artefaktmagier|der Tabelle der Ränge]]. Der Preis ist Seelenstein plus Arbeit.
+
+**Beispiel:** „Licht“, permanent, Wirkungsgrad 1. Der Rang ist 5, das gebundene Mana 10 × 0,1975, aufgerundet 2. Der Seelenstein kostet 2 × 4 × 5 = 40. Die Arbeit kostet 90 × 1 + 18 × 40 + 80 × 2 = 970, davon die Hälfte: 485. Der Preis ist 525 Dublonen.
 
 ## Antimagie gegen Artefakte
 

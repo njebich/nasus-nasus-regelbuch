@@ -71,7 +71,7 @@ Er kann es nur aktivieren, solange er überwiegend oberhalb der Flüssigkeitsobe
 
 ### Teleportation
 
-Teleportation wirkt wie der Zauber Verzauberung Grad 5: Warp (siehe [[Spruchmagie]]). Der Held kann ihn einmal pro magischem Tag wirken, mit einer Reichweite von [[Stufe-Kreis-Macht-und-Rerolls|Macht]] × 5 m.
+Teleportation wirkt wie der Zauber Verzauberung Grad 5: Warp (siehe [[Spruchmagie]]). Der Held kann sie einmal pro magischem Tag nutzen. Er braucht keine Probe, die Fähigkeit zählt als normaler Erfolg. Die Vorbereitung dauert 1 Sekunde, sie kostet kein Mana. Alles andere ist wie beim Zauber, die Reichweite ist [[Stufe-Kreis-Macht-und-Rerolls|Macht]] × 10 m.
 
 ## Natürliche Regeneration
 

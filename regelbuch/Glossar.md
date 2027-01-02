@@ -160,6 +160,8 @@ Die Abkürzungen des Regelbuchs, alphabetisch. Jeder Eintrag sagt in einem Satz,
 
 **ZbW (Zeit bis Wirkung).** Die Zeit, bis ein Alchemikum seine volle Wirkung erreicht. Siehe [[Alchemika]].
 
+**ZRW (Zauberreichweite).** Die größte Entfernung, in der die Wirkung eines Zaubers eintritt. Siehe [[Spruchmagie]].
+
 ## Erfolgsstufen
 
 Die Stufen einer Probe heißen n (normaler Erfolg), g (guter Erfolg), m (meisterlicher Erfolg) und f (fröhlicher Erfolg). Die Reihenfolge von schlecht nach gut ist Patzer, Fehlschlag, n, g, m, f. Siehe Probenklassen-Achse.

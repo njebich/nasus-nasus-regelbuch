@@ -69,3 +69,7 @@ Ergebnis = Differenz − Erschwerung
 Ein positives Ergebnis heißt geschafft, ein negatives gescheitert. Es ist eine Einzelprobe, keine Gegenprobe.
 
 Die Erfolgsstufen sind Patzer, Fehlschlag, Erfolg, guter Erfolg, meisterlicher Erfolg und fröhlicher Erfolg. Die Schwellen sind fest bei 1, 21 und 29. Kein Talent verschiebt sie.
+
+## Kaufen
+
+Jeder Punkt einer Grundfertigkeit kostet 9 Entwicklungspunkte. Das Basismaximum ist 12.

@@ -209,10 +209,7 @@ Für den toten Helden gilt der Zustand „außerhalb einer aktiven Session“, a
 
 ### Wieder ins Spiel
 
-Ein Held darf erst wieder gespielt werden, wenn eine von zwei Bedingungen erfüllt ist:
-
-- Er lebt und hat mindestens 0 verfügbare EP.
-- Er ist untot. Untote sind vom EP-Budget ausgenommen und brauchen keine gültige EP-Bilanz.
+Nach dem laufenden Abenteuer darf ein Held erst wieder gespielt werden, wenn er lebt und seine verfügbaren EP mindestens 0 sind. Untote sind nicht spielbar.
 
 ## Beispiele
 

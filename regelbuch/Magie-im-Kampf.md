@@ -1,6 +1,6 @@
 ---
 title: Magie im Kampf
-aliases: [Magie im Kampf, Magie-Ablauf, Zauber im Kampf, Zielwahl bei Zaubern, Verteidigung gegen Zauber, Verteidigung gegen Magie, Zauberspezifische Verteidigung, Löseprobe, Vermeidungsprobe, Zauberformen, Element-Kampfmagie, Deckung gegen Zauber, Antimagisches Feld, Magische Wand, Wand, Zielverlust bei Zaubern, Gegenzauber]
+aliases: [Magie im Kampf, Magie-Ablauf, Zauber im Kampf, Zielwahl bei Zaubern, Verteidigung gegen Zauber, Verteidigung gegen Magie, Zauberspezifische Verteidigung, Beherrschungsprobe, Gegenprobe, Zauberformen, Element-Kampfmagie, Deckung gegen Zauber, Antimagisches Feld, Magische Wand, Wand, Zielverlust bei Zaubern, Gegenzauber]
 status: entwurf
 ---
 
@@ -123,7 +123,7 @@ Ob das Ziel überhaupt reagieren darf und womit, steht im einzelnen Zauber. Es g
 | Ausweichen | Das Ziel weicht der Wirkung körperlich aus. Gewürfelt wird die Ausweichen-Probe ([[Nahkampf]]). |
 | Parieren | Das Ziel pariert mit Waffe oder Schild, nur wo der Zauber es zulässt. Gewürfelt wird die Parade-Probe ([[Nahkampf]]). |
 | Glücksprobe | Ein reiner Glückswurf, um der Wirkung zu entgehen ([[Attribute]]). |
-| Löseprobe | Das Opfer schüttelt eine laufende Wirkung ab (siehe unten). |
+| Beherrschungsprobe | Das Opfer schüttelt eine laufende Wirkung ab (siehe unten). |
 | keine | Der Zauber lässt keine aktive Abwehr zu. Die Wirkung trifft, wenn die Probe gelang. |
 
 Das Ziel würfelt die Verteidigungsprobe selbst, nie der Magus. Sie ist eine Einzelprobe des Ziels.
@@ -152,9 +152,9 @@ Gestufte Ausgänge sind Sache des einzelnen Zaubers. Er darf zum Beispiel halben
 
 ### Die Gegenprobe kommt zuerst
 
-Jede Probe, die der Zauber dem Ziel gegen seine Wirkung gibt, wird vor jeder Wirkung gewürfelt. Das sind Glücksprobe, Ausweichen, Parieren und Löseprobe. Gelingt sie, entfällt die Wirkung vollständig. Bei der Löseprobe endet der Zauber, bevor der aktuelle Wirkungsschritt greift.
+Jede Probe, die der Zauber dem Ziel gegen seine Wirkung gibt, wird vor jeder Wirkung gewürfelt. Das sind Glücksprobe, Ausweichen, Parieren und Beherrschungsprobe. Gelingt sie, entfällt die Wirkung vollständig. Bei der Beherrschungsprobe endet der Zauber, bevor der aktuelle Wirkungsschritt greift.
 
-### Die Löseprobe: eine laufende Beherrschung abschütteln
+### Die Beherrschungsprobe: eine laufende Beherrschung abschütteln
 
 Die Beherrschungs-Zauber geben dem Opfer eine eigene Form der Abwehr. Es vermeidet nicht das Einsetzen der Wirkung, sondern beendet eine bereits laufende. Es würfelt eine Eigenschaftsprobe ([[Eigenschaften]]) auf die Eigenschaft, die der Zauber nennt: Willenskraft, Intelligenz oder Mut. Zu dieser Eigenschaft kommt die eigene Macht des Opfers. Die Probe ist erschwert um die Macht des Magus:
 
@@ -164,7 +164,7 @@ Probenwert = Eigenschaft + Macht des Opfers − Macht des Magus
 
 Macht ist die Summe aus Aura, Magie, Weisheit, Karma, Kreis und dem Eigenschaftsbonus der Willenskraft ([[Stufe-Kreis-Macht-und-Rerolls]]). Die Macht des Opfers zählt nur einmal. Ist sie größer als die Macht des Magus, wird die Probe dadurch erleichtert. Gelingt die Probe, endet der Zauber.
 
-- Die Probe wird im Intervall des Zaubers wiederholt. Es gilt einmalig oder wiederkehrend, alle n Sekunden, alle n Stunden oder umgebungsabhängig, je nach Zauber. Die ersten Schritte der Wirkung treffen also, bis eine Löseprobe gelingt.
+- Die Probe wird im Intervall des Zaubers wiederholt. Es gilt einmalig oder wiederkehrend, alle n Sekunden, alle n Stunden oder umgebungsabhängig, je nach Zauber. Die ersten Schritte der Wirkung treffen also, bis eine Beherrschungsprobe gelingt.
 - Hat der Zauber mehrere Opfer, zählt für jedes Opfer die Summe der Macht-Werte aller Opfer als „Macht des Opfers“. Die Macht des Magus bleibt ein einzelner Wert. Jedes Opfer würfelt trotzdem einzeln.
 - Beim Zauber „Mächtige Tierherrschaft“ gilt eine andere Rechnung: Abgezogen wird das Doppelte der Macht des Magus.
 
@@ -181,13 +181,13 @@ Ein Zauber darf als Teil seiner Wirkung eine eigene Milderungs- oder Erholungspr
 
 Ball, Bolzen, Strahl und ihre Salven sind beschworene Zauberformen der Element-Kampfmagie, die wie ein Fernkampf-Geschoss treffen. Ihr Ablauf:
 
-1. **Vermeidungsprobe.** Das Ziel würfelt sie zuerst, weil sich der Rest erübrigt, wenn sie gelingt. Welche Möglichkeit es hat, hängt von Entfernung und Zauberform ab (Tabelle unten). Das Ergebnis ist zweiteilig, und es gibt genau eine Möglichkeit je Angriff. Gelingt die Probe, gibt es keine Wirkung, und die Schritte 2 und 3 entfallen.
+1. **Gegenprobe.** Das Ziel würfelt sie zuerst, weil sich der Rest erübrigt, wenn sie gelingt. Welche Möglichkeit es hat, hängt von Entfernung und Zauberform ab (Tabelle unten). Das Ergebnis ist zweiteilig, und es gibt genau eine Möglichkeit je Angriff. Gelingt die Probe, gibt es keine Wirkung, und die Schritte 2 und 3 entfallen.
 2. **Deckung prüfen.** Der Meister stellt fest, welche Trefferzonen gedeckt sind oder ob Volldeckung besteht ([[Deckung]]).
 3. **Trefferzone würfeln.** Ist die getroffene Zone gedeckt, wirkt der Deckungs-Rüstungsschutz ([[Glossar#RS|RS]]) als äußerste Schutzschicht ([[Deckung]], [[Treffer-und-Schaden]]).
 
 Das Projektil gehört nicht hierher. Es verzaubert ein echtes Geschoss und läuft als normaler Fernkampf-Angriff (siehe „Die Zauberformen der Element-Kampfmagie“).
 
-### Die Vermeidungsprobe nach Entfernung
+### Die Gegenprobe nach Entfernung
 
 Ball und Bolzen teilen die Entfernung vom Magus zum Ziel in drei Bänder. Die Größe der Bänder hängt von einem Wert des Magus ab, und sie ist bei beiden verschieden. Beim Ball ist es die Magie des Magus, beim Bolzen seine Macht.
 
@@ -219,15 +219,15 @@ Steht das Ziel in Volldeckung, gibt es keine saubere Sichtlinie. Die Erschwerung
 Wie Deckung gegen die Zauberformen der Element-Kampfmagie zählt, hängt von der Form ab. Gemeinsam gilt: Wo eine Form wie ein normaler Angriff läuft, gelten die Regeln der Deckung unverändert, auch die Teildeckung im Nahkampf.
 
 - **Faust** (Ziel: Selbst). Ein normaler Nahkampf-Angriff mit Elementar-Zusatzschaden. Die Deckung gilt wie im Nahkampf. Einen magischen Umgehungsweg gibt es nicht.
-- **Ball** und **Ball-Salve** (Ziel: Aura). Wie ein Fernkampf-Geschoss. Es gilt der Ablauf des vorigen Abschnitts mit der Ball-Spalte der Vermeidungsprobe, danach Deckung und Trefferzone.
-- **Bolzen** und **Bolzen-Salve** (Ziel: Aura). Wie ein Fernkampf-Geschoss, mit der Bolzen-Spalte der Vermeidungsprobe. Rüstungsbrechend mindert auch den Deckungs-RS, spürbar vor allem bei Holzbalken, Holzwänden und Türen. Der Erde-Bolzen hat den Rüstungsbrechend-Wert 6.
+- **Ball** und **Ball-Salve** (Ziel: Aura). Wie ein Fernkampf-Geschoss. Es gilt der Ablauf des vorigen Abschnitts mit der Ball-Spalte der Gegenprobe, danach Deckung und Trefferzone.
+- **Bolzen** und **Bolzen-Salve** (Ziel: Aura). Wie ein Fernkampf-Geschoss, mit der Bolzen-Spalte der Gegenprobe. Rüstungsbrechend mindert auch den Deckungs-RS, spürbar vor allem bei Holzbalken, Holzwänden und Türen. Der Erde-Bolzen hat den Rüstungsbrechend-Wert 6.
 - **Blitz** (Ziel: Aura). Führt im Korridor ein Weg an der Deckung vorbei, gibt es keinen Deckungs-RS. Sonst trifft er das Hindernis. Der Blitz trifft „direkt“, und jede Trefferzone ist frei anvisierbar, mit 2 Rerolls der Trefferzone ([[Treffer-und-Schaden]]). Vermeidung ist nur die Glücksprobe. Der Blitz ist bipolar, also muss die Aura des Ziels beim Beginn der Effektdauer sichtbar sein. Gegenstände in der Aura zählen. Ohne sichtbare Aura gibt es keinen Blitz, es sei denn, der Magus hat einen Körperfokus.
 - **Strahl** (Ziel: Punkt im Raum). Wie ein Fernkampf-Geschoss, aber die Vermeidung ist nur die Glücksprobe, ohne Staffelung nach Entfernung und ohne Schild. Der Strahl verläuft gerade von der Handfläche zum Zielpunkt. Steht Deckung im Weg, trifft der Strahl die Deckung: Eine gedeckte Trefferzone trägt den Deckungs-RS, und SP ab der Höhe des Deckungs-RS zerstören sie. Den Punkt muss der Magus sehen. Ob dahinter ein Ziel sichtbar ist, spielt keine Rolle. Solange der Strahl aufrechterhalten wird, wirkt er jede Sekunde. Jede Sekunde wird eine neue Trefferzone gewürfelt, und auch der Reroll der Trefferzone und die Glücksprobe gelten jede Sekunde neu.
-- **Fläche** (Ziel: Selbst). Keine Deckung. Alles im Umkreis von Macht Metern um den Magus, außer ihm selbst, wird auf jeder Trefferzone getroffen. Es gibt keine Vermeidungsprobe, keinen Wurf der Trefferzone und keinen Deckungs-RS. Ein Deckungsobjekt im Umkreis nimmt selbst Schaden ([[Deckung]]).
+- **Fläche** (Ziel: Selbst). Keine Deckung. Alles im Umkreis von Macht Metern um den Magus, außer ihm selbst, wird auf jeder Trefferzone getroffen. Es gibt keine Gegenprobe, keinen Wurf der Trefferzone und keinen Deckungs-RS. Ein Deckungsobjekt im Umkreis nimmt selbst Schaden ([[Deckung]]).
 - **Aura** (die Zauberform, Ziel: Selbst). Wie die Fläche, ohne Deckung. Sie ist ein anhaltendes Elementarfeld mit dem Radius von Aura durch 3 Meter. Jede Trefferzone jedes Ziels im Radius außer dem Magus wird getroffen. Ein Deckungsobjekt im Feld nimmt selbst Schaden.
 - **Wand** (Ziel: Punkt im Raum). Siehe den Abschnitt „Zwei verschiedene Wände“.
 - **Klinge** (Ziel: Gegenstand, Reichweite: Berührung). Sie verzaubert eine vorhandene Nahkampfwaffe. Der Angriff damit ist ein normaler Nahkampf-Angriff, die Deckung gilt also wie bei der Faust: Teildeckung wie im Nahkampf, Volldeckung ist ein Zielverlust. Einen magischen Umgehungsweg gibt es nicht. Das Verzaubern selbst hat keine Sichtlinienprüfung. Die Erde-Klinge ist rüstungsbrechend und mindert auch den Deckungs-RS. Zusatzwirkungen wie die Behinderung der Frost-Klinge, der Rückstoß der Sturm-Klinge oder die Selbstbeherrschungs-Probe der Blitz- und der Magie-Klinge treten nach dem Treffer ein und haben keine Wechselwirkung mit der Deckung.
-- **Projektil** (früher „Pfeil“, Ziel: Gegenstand, Reichweite: Berührung). Es verzaubert ein vorhandenes Geschoss: Pfeil, Bolzen oder Wurfwaffe. Der Angriff damit ist ein normaler Fernkampf-Angriff mit der Ballistik der echten Waffe. Es gelten die Deckung und die Verteidigung des Fernkampfs ([[Fernkampf-im-Kampf]]), nicht die Vermeidung zuerst, denn das verzauberte Geschoss hat keine eigene Vermeidungsprobe. Der Splitter-Pfeil ist rüstungsbrechend und mindert auch den Deckungs-RS. Zusatzwirkungen treten nach dem Treffer ein, ohne Wechselwirkung mit der Deckung.
+- **Projektil** (früher „Pfeil“, Ziel: Gegenstand, Reichweite: Berührung). Es verzaubert ein vorhandenes Geschoss: Pfeil, Bolzen oder Wurfwaffe. Der Angriff damit ist ein normaler Fernkampf-Angriff mit der Ballistik der echten Waffe. Es gelten die Deckung und die Verteidigung des Fernkampfs ([[Fernkampf-im-Kampf]]), nicht die Vermeidung zuerst, denn das verzauberte Geschoss hat keine eigene Gegenprobe. Der Splitter-Pfeil ist rüstungsbrechend und mindert auch den Deckungs-RS. Zusatzwirkungen treten nach dem Treffer ein, ohne Wechselwirkung mit der Deckung.
 
 ## Zauber ohne Angriffsvektor, andere Schulen, KI und Wunder
 

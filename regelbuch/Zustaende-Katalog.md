@@ -202,7 +202,7 @@ Die Kontrollreichweite ist Macht × 10 m, für Menschen und Tiere gleich. Das Op
 
 **Auslöser.** Vier Quellen lösen denselben Zustand aus:
 
-- der Zauber Stumm (Beherrschung, Grad 2, anhaltend). Wirkungsdauer und Löseprobe gehören zum Zauber ([[Spruchmagie]]);
+- der Zauber Stumm (Beherrschung, Grad 2, anhaltend). Wirkungsdauer und Beherrschungsprobe gehören zum Zauber ([[Spruchmagie]]);
 - das Alchemikum Zungengift ([[Alchemika]]);
 - der Verlust der Zunge im Spiel. Der Held ist dann stumm, bis die Zunge geheilt wird (Heilung, Grad 5; weitere Wege nennt [[Aussehen-Schlaf-Sinne-und-Koerper]]). Das ist kein Kauf: Es gibt keine EP und keine EP-Kosten bei der Entfernung;
 - das Körpermerkmal Stummheit. Es ist dauerhaft und nicht entfernbar.

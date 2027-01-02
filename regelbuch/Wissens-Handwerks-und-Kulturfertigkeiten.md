@@ -209,3 +209,11 @@ Jede Division beim Herstellen und Reparieren rundet auf die nächste ganze Zahl 
 
 - Sind beide Würfe schlecht, entsteht eine große negative Punktesumme. Ohne Pasch ist die Probe dann deutlich gescheitert, und die Hälfte des Materials ist verloren.
 - Das Werkzeug der Stufe 1 (Notbehelf, −12) und eine hohe Rezept-Erschwerung können die Herstellung praktisch unmöglich machen.
+
+## Kaufen
+
+Bei einer Hauptfertigkeit kostet der erste Punkt 10 Entwicklungspunkte. Jeder weitere kostet eins weniger als der neue Wert: der zweite 1, der dritte 2, der vierte 3.
+
+Bei einer Spezialisierung kostet der erste Punkt 4 Entwicklungspunkte. Die Punkte 2 bis 4 kosten je 1, die Punkte 5 bis 7 je 2, die Punkte 8 bis 10 je 3, und so weiter in Dreierschritten.
+
+Das Basismaximum ist 24. Eine Spezialisierung kann nicht höher sein als ihre Hauptfertigkeit.

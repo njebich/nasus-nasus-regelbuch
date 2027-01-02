@@ -130,6 +130,7 @@ Es zählt die Obergrenze der höchsten Stufe, die der Held besitzt, nicht die Su
 **Sonderregeln.** Sie gelten bei jeder besessenen Stufe von 1 bis 4. Nur die Obergrenze ändert sich mit der Stufe.
 
 - Der Held führt Extra-Aktionen mit der Nebenhand aus, bewaffnet und unbewaffnet. Beide verwenden den vollen Probenwert.
+- Eine sonst unbewaffnete Extra-Aktion darf der Held auch dann mit der Waffe in der Linken ausführen, wenn die Waffe in der Rechten den Tag „Schnell“ trägt. Er wählt: unbewaffnet, die Schnell-Waffe oder die linke Waffe. Es bleibt bei höchstens einer Extra-Aktion je Kampfrunde.
 - Die n-Mods und die Mindeststärken beider Waffen addieren sich.
 - Der Held attackiert mit den Werten der Waffe, mit der er gerade zuschlägt. Er pariert immer mit dem besseren Paradewert beider Waffen.
 - Das Talent gilt nicht für Stangenwaffen. Es gilt auch nicht, wenn eine der Waffen ein Schild ist, gleich welche Waffenklasse, welches Material, welche Fertigung und welche Bespannung der Schild hat.
